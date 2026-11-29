@@ -1,13 +1,103 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Alberta&#39;s Smith warns party split will hand power to NDP, meets with divided response",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 2000,
+    "buzzScore": 88,
+    "summary": "CALGARY — Alberta Premier Danielle Smith is warning rank-and-file party members that a conservative split will hand power to the Opposition NDP, but on Saturday was met with a divided response....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/2c64b54077ca403e201843259cf23334f991bad731e1b9c5a9bc8c6fae0d5f82.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/albertas-smith-warns-party-split-will-hand-power-to-ndp-meets-with-divided-response-13071390",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Quebec premier criticizes Wab Kinew over reaction to Supreme Court ruling on Bill 21",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1999,
+    "buzzScore": 95,
+    "summary": "MONTREAL — Quebec Premier Paul St-Pierre Plamondon wants his Manitoba counterpart to retract comments reacting to Friday's Supreme Court decision....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/f3658a19dfa0ef263c0e4505c9f0681117c94dd5aaab137d44fb47f1551d6b69.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/quebec-premier-criticizes-wab-kinew-over-reaction-to-supreme-court-ruling-on-bill-21-13071368",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Nice guys finish last? Leadership coach challenges myth in new book",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1998,
+    "buzzScore": 96,
+    "summary": "‘You can achieve significant success without selling your soul,’ says author...",
+    "image": "https://www.vmcdn.ca/f/files/aurora/20261110-jerome-zeyen-new-book.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/nice-guys-finish-last-leadership-coach-challenges-myth-in-new-book-13047537",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "&#39;Space vegan poutine&#39;: Gravy-soaked fries set to launch to space for Joshua Kutryk",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1997,
+    "buzzScore": 87,
+    "summary": "It wasn't cooked the way Canadians typically make it. But the poutine that's set to launch into space for astronaut Joshua Kutryk on Sunday will surely taste like the classic Canadian dish, says the Quebec-based chef who prepared it....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/dc0e34d1c402ce9d018d0b8681ad5f593da9520f4e6e07c9aa194db3087793a0.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/space-vegan-poutine-gravy-soaked-fries-set-to-launch-to-space-for-joshua-kutryk-13071147",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Simcoe County named among top places to visit in North America",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1996,
+    "buzzScore": 92,
+    "summary": "Condé Nast Traveler highlighted county's natural landscapes, boutique accommodations, growing food scene and year-round tourism experiences...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/transportation/airplanes/2019-12-30-lsra-rb-4.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/simcoe-county-named-among-top-places-to-visit-in-north-america-13059982",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
     "title": "A holistic approach to healthcare: CHIGAMIK programs support overall wellbeing",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Nov 28",
-    "sortOrder": 2000,
-    "buzzScore": 84,
+    "sortOrder": 1995,
+    "buzzScore": 89,
     "summary": "'We have a pulse on what’s happening in the community all the time,' says CHIGAMIK director...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/clp/rooted/20261127_terry_chaplin.jpg;w=960",
     "url": "https://www.midlandtoday.ca/rooted/a-holistic-approach-to-healthcare-chigamik-programs-support-overall-wellbeing-13066898",
@@ -18,21 +108,327 @@
     ]
   },
   {
-    "id": "midlandtoday-1",
+    "id": "barrietoday-0",
+    "title": "South Simcoe police investigating reported shooting near Cookstown",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1980,
+    "buzzScore": 84,
+    "summary": "'As the circumstances remain under investigation, we ask for the public’s assistance and urge everyone to refrain from speculation,' official says...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/south-simcoe-police/2021-04-12-south-simcoe-police-patch.png;w=960",
+    "url": "https://www.barrietoday.com/police-beat/south-simcoe-police-investigating-reported-shooting-near-cookstown-13071386",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Historic Brechin buildings likely facing wrecking ball this spring",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1977,
+    "buzzScore": 87,
+    "summary": "‘The township will continue to monitor the building's condition throughout the winter,’ says staff report after worrisome cracks were found in one of the structures...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/ramara-township/20251031-municipal-buildings-brechin-crop.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/historic-brechin-buildings-likely-facing-wrecking-ball-this-spring-13050031",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "MOVIE REVIEW: Disney’s &#39;Hexed&#39; casts fun, familiar spell",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1976,
+    "buzzScore": 95,
+    "summary": "Mother and daughter shine in this supernatural spectacle for the eyes and ears, says reviewer...",
+    "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/hexed-pic1.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/movie-review-disneys-hexed-casts-fun-familiar-spell-13063370",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "SAKERIS, William &#39;Bill&#39;",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1975,
+    "buzzScore": 88,
+    "summary": "It is with sadness that the family of William 'Bill' Sakeris announces his passing on 23 November 2026...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/william-sakeris.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/sakeris-william-bill-13071197",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Whether you're team plastic or wood, here's how to sanitize your cutting board",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1960,
+    "buzzScore": 80,
+    "summary": "The cutting board might be the hardest working tool in the kitchen yet one thought about least....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/cutting-board-sanitization-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Parents hitting you up for cash? How to help family without sacrificing your future",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1959,
+    "buzzScore": 96,
+    "summary": "For many young Canadians, the monthly budget has a line item their friends never think about: family....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/helping-family-financially-without-sacrifice/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Funeral held at CFB Borden for Ontario soldier killed in Alberta military base fire",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1958,
+    "buzzScore": 85,
+    "summary": "A private funeral service was held at Canadian Forces Base Borden on Saturday for an Ontario soldier who died after being injured in a deadly fire during a military training exercise in Alberta....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/funeral-cfb-borden-soldier-alberta-military-fire/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Why professional networking is a job search asset that AI can’t replace",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1957,
+    "buzzScore": 85,
+    "summary": "Canned rejection emails....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/professional-networking-ai-job-search-asset/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Barrie police say loud vehicles are an everyday problem as Ontario plans tougher fines",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1956,
+    "buzzScore": 95,
+    "summary": "Excessively loud vehicles are an everyday nuisance in Barrie, according to police, who say proposed provincial legislation to increase fines is a step in the right direction but won't solve the problem on its own....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-police-loud-vehicles-ontario-tougher-fines/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "OPP investigating alleged early-morning stabbing in Midland",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1955,
+    "buzzScore": 82,
+    "summary": "Provincial police are investigating an alleged assault that occurred in Midland on Saturday morning that resulted in a hospitalization....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/opp-investigating-midland-assault-king-street/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "Orange you glad they donated? Lodge gives $14K to Alliston hospital",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1937,
+    "buzzScore": 95,
+    "summary": "Loyal Orange Lodge 288 Palgrave sees donation to Stevenson Memorial Hospital as 'investment in the well-being of our entire community'...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/health-fitness/2026-11-26-smhf-palgravephoto.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/orange-you-glad-they-donated-lodge-gives-14k-to-alliston-hospital-13063659",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "LETTER: It’s time we stop looking away from homelessness",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1936,
+    "buzzScore": 93,
+    "summary": "'When we see someone as a problem rather than a person, we may overlook their vulnerability,' says writer...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/housing/05042024homelessmansleeping1.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/letters-to-the-editor/letter-its-time-we-stop-looking-away-from-homelessness-13062176",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "‘I’m more like you than you think’: Drag star shows vulnerable side in new documentary",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1918,
+    "buzzScore": 81,
+    "summary": "The inaugural winner of 'Canada’s Drag Race' is releasing a documentary about her life, including her coming of age as a host on YTV and discovering drag...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/priyanka-documentary/priyanka_01_19_08_10.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/drag-star-priyanka-shows-her-vulnerable-side-in-new-documentary-13070104",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "COLUMN: Apparently the GTA flu had nothing to do with Toronto",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1917,
+    "buzzScore": 84,
+    "summary": "In this week's Everything King, Wendy gets an education in gaming and acronyms, but has decided not to 'yuck anyone's yum'...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/entertainment/gaming/20261124gta6-2.png;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-apparently-the-gta-flu-had-nothing-to-do-with-toronto-13053796",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Expect Innisfil Beach Rd. work to continue into fall 2027: county",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1915,
+    "buzzScore": 93,
+    "summary": "Any small-scale construction over the winter will be off roadways to give snowplows full access, officials say...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/ibrwork.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/expect-innisfil-beach-rd-work-to-continue-into-fall-2027-county-13067404",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Young innovator working to save Lake Simcoe from big issue of tiny plastics",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1898,
+    "buzzScore": 92,
+    "summary": "Conservation authority presents award to Aaryav Srivastava for creating robot that autonomously removes microplastics from water...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/science/2026-11-20-aquabotix-mo001.JPG;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/young-innovator-working-to-save-lake-simcoe-from-big-issue-of-tiny-plastics-13066218",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "GLOW condo developers will be at council Monday to ask for zoning changes",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Nov 28",
+    "sortOrder": 1896,
+    "buzzScore": 81,
+    "summary": "Public meeting on proposed project was held more than three years ago, with council chambers packed at that time...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/development/2023-06-20glowjo-002.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/glow-condo-developers-will-be-at-council-monday-to-ask-for-zoning-changes-13066351",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
     "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
     "timestamp": "Nov 28",
-    "sortOrder": 1999,
-    "buzzScore": 86,
+    "sortOrder": 1895,
+    "buzzScore": 93,
     "summary": "KABUL, Afghanistan (AP) — An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to hav...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/439b2ded753dbf1cbc2e7d700101dd1451ec56652428b6ccfa515e0496204a41.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/world-news/an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wounds-110-13070479",
+    "url": "https://www.collingwoodtoday.ca/world-news/an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wounds-110-13070479",
     "tags": [
-      "Midland",
+      "Collingwood",
       "News",
-      "MidlandToday"
+      "CollingwoodToday"
     ]
   },
   {
@@ -177,60 +573,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Why professional networking is a job search asset that AI can’t replace",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 1960,
-    "buzzScore": 85,
-    "summary": "Canned rejection emails....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/professional-networking-ai-job-search-asset/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Barrie police say loud vehicles are an everyday problem as Ontario plans tougher fines",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 1959,
-    "buzzScore": 85,
-    "summary": "Excessively loud vehicles are an everyday nuisance in Barrie, according to police, who say proposed provincial legislation to increase fines is a step in the right direction but won't solve the problem on its own....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-police-loud-vehicles-ontario-tougher-fines/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "OPP investigating alleged early-morning stabbing in Midland",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 1958,
-    "buzzScore": 90,
-    "summary": "Provincial police are investigating an alleged assault that occurred in Midland on Saturday morning that resulted in a hospitalization....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/opp-investigating-midland-assault-king-street/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -396,24 +738,6 @@
     ]
   },
   {
-    "id": "collingwoodtoday-0",
-    "title": "GLOW condo developers will be at council Monday to ask for zoning changes",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 1900,
-    "buzzScore": 97,
-    "summary": "Public meeting on proposed project was held more than three years ago, with council chambers packed at that time...",
-    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/development/2023-06-20glowjo-002.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/glow-condo-developers-will-be-at-council-monday-to-ask-for-zoning-changes-13066351",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
     "id": "collingwoodtoday-3",
     "title": "Northlander train getting warmed up for return",
     "category": "News",
@@ -447,24 +771,6 @@
       "Collingwood",
       "News",
       "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-0",
-    "title": "COLUMN: Apparently the GTA flu had nothing to do with Toronto",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 2000,
-    "buzzScore": 92,
-    "summary": "In this week's Everything King, Wendy gets an education in gaming and acronyms, but has decided not to 'yuck anyone's yum'...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/entertainment/gaming/20261124gta6-2.png;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/column-apparently-the-gta-flu-had-nothing-to-do-with-toronto-13057192",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
     ]
   },
   {
