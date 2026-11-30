@@ -1,20 +1,380 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "COLUMN: Debate about bird feeding offers plenty of seeds for thought",
+    "title": "Police disrupt, make arrests at Toronto event allegedly organized by terrorist entity",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
-    "timestamp": "Nov 29",
+    "timestamp": "Nov 30",
     "sortOrder": 2000,
-    "buzzScore": 84,
-    "summary": "Columnist weighs the enjoyment of backyard bird feeding against concerns about disease, altered behaviour and disruption of the local ecosystem...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/outdoors/2026-11-27-algonquin-park_hand-feeding-a-canada-jay-hawke.JPG;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/column-debate-about-bird-feeding-offers-plenty-of-seeds-for-thought-13067614",
+    "buzzScore": 94,
+    "summary": "TORONTO — Toronto police said they shut down an event and made arrests after investigators alleged a group recently listed as a terrorist entity in Canada organized the gathering....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/police-disrupt-make-arrests-at-toronto-event-allegedly-organized-by-terrorist-entity-13072370",
     "tags": [
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "New book retraces the life, legacy of Maple Leafs&#39; legend Bill Barilko",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1999,
+    "buzzScore": 97,
+    "summary": "Not wanting to write 'another biography', author Ronnie Shuker approached the endeavour like a pilgrimage...",
+    "image": "https://www.vmcdn.ca/f/files/timminstoday/images/sports/2024-09-16-barilkobillboardsup.png;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/new-book-retraces-the-life-legacy-of-maple-leafs-legend-bill-barilko-12921232",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "World Aquatics pulls two events from Canada over Russia, Belarus restrictions",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1998,
+    "buzzScore": 88,
+    "summary": "World Aquatics has stripped Canada of two 2027 World Cup events over the federal government's refusal to allow Russian and Belarusian athletes to compete under their national flags. The organization said the Feb....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/62e40e97322e4b320911153894e90979eb5621f034f861790e21bd339f42591c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions-13072173",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Know the signs: OPP shares opioid overdose safety advice",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1997,
+    "buzzScore": 84,
+    "summary": "The OPP is urging people to avoid using drugs alone and carry naloxone because the unregulated supply may contain unexpectedly potent fentanyl or other contaminants...",
+    "image": "https://www.vmcdn.ca/f/files/timminstoday/images/stock-images/14-06-2023-naloxone.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/police-beat/know-the-signs-opp-shares-opioid-overdose-safety-advice-13068241",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Anand joins other foreign ministers in call for Palestinian elections early next year",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1996,
+    "buzzScore": 89,
+    "summary": "OTTAWA — Canada has joined seven other countries in expressing \"deep regret\" over the postponement of Palestinian elections, saying they are essential to preserve democratic principles and must take place early next year....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/b638800d4a4dab39a1202d1f0ede09b450a455fdc57b5691b165f5cedfc2b2d8.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/anand-joins-other-foreign-ministers-in-call-for-palestinian-elections-early-next-year-13072253",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "St. Theresa&#39;s High swimmers show ‘a lot of dedication and desire&#39;",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1995,
+    "buzzScore": 95,
+    "summary": "‘It just takes everything off your mind, and it’s just so relaxing. It’s a good workout,’ says student who joined St. Theresa’s swim team in last year of high school...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/clp/success/20261022_sttheresa_swimmers.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/success/st-theresas-high-swimmers-show-a-lot-of-dedication-and-desire-12979724",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Midland at &#39;crest of a wave&#39; with 5,500-plus homes in development pipeline",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1979,
+    "buzzScore": 87,
+    "summary": "Large-scale subdivisions and shift toward higher-density housing could reshape Georgian Bay town, but unfavourable market conditions remain an obstacle...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/development/2026-11-269332countyrd93mr.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/midland-housing-development-growth-5583-homes-13064691",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Call demand ‘high, sustained and growing’ for police in Bradford, Innisfil",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1978,
+    "buzzScore": 92,
+    "summary": "South Simcoe Police Service responded to 33,324 calls for service from January through October 2026, already exceeding all of 2025’s historic 33,171...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/police/2026-06-01-ssps-mo001.JPG;w=960",
+    "url": "https://www.barrietoday.com/local-news/call-demand-high-sustained-and-growing-for-police-in-bradford-innisfil-13062937",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Northlander&#39;s return ties together three generations of family",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1977,
+    "buzzScore": 96,
+    "summary": "'With passenger service scheduled to return on Dec. 10, I am hoping to bring our family's railway story full circle,' says man with deep ties to train service...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/transportation/northlander-first-run.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/northlanders-return-ties-together-three-generations-of-family-13072237",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "Orange you glad they donated? Lodge gives $14K to Alliston hospital",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1976,
+    "buzzScore": 90,
+    "summary": "Loyal Orange Lodge 288 Palgrave sees donation to Stevenson Memorial Hospital as 'investment in the well-being of our entire community'...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/health-fitness/2026-11-26-smhf-palgravephoto.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/orange-you-glad-they-donated-lodge-gives-14k-to-alliston-hospital-13064770",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Local mayor welcomes Ontario&#39;s new e-bike laws, but urges more enforcement",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1939,
+    "buzzScore": 91,
+    "summary": "'What I'm looking for now, in particular, is that we need greater powers for municipal bylaw officers,' Newmarket official says...",
+    "image": "https://www.vmcdn.ca/f/files/shared/transportation/ebikeadobestock_181143387.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/local-mayor-welcomes-ontarios-new-e-bike-laws-but-urges-more-enforcement-13064180",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "COLUMN: Debate about bird feeding offers plenty of seeds for thought",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1938,
+    "buzzScore": 89,
+    "summary": "Columnist weighs the enjoyment of backyard bird feeding against concerns about disease, altered behaviour and disruption of the local ecosystem...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/outdoors/2026-11-27-algonquin-park_hand-feeding-a-canada-jay-hawke.JPG;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/column-debate-about-bird-feeding-offers-plenty-of-seeds-for-thought-13067486",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Singer-songwriter releases &#39;fresh tunes&#39; through Christmas album",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1935,
+    "buzzScore": 89,
+    "summary": "Anne Walker has released My Christmas Treasures, a collection of original seasonal songs...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/entertainment/20260901annewalker.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/singer-songwriter-releases-fresh-tunes-through-christmas-album-13067685",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "Family &#39;sick with worry&#39; 5 days after Gravenhurst teen went missing",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1919,
+    "buzzScore": 84,
+    "summary": "'Emmett is the baby of our family, and he needs our help. We our deeply concerned,' says sister of 15-year-old who went missing Tuesday...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/20261125gravenhurstmissingteencrop.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/family-sick-with-worry-5-days-after-gravenhurst-teen-went-missing-13072286",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Cows, Ice Llamas cruise to victories in SportsKlub hockey action",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1918,
+    "buzzScore": 92,
+    "summary": "Thomas Davidson and Owen Woolhouse combine for 11 goals, while Austin Dyck nets his first two of the season in Orillia hockey action...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/orilliaicehockey-11-21-26-82333.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/cows-ice-llamas-cruise-to-victories-in-sportsklub-hockey-action-13072283",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "OPP looking for public&#39;s help to locate missing Orillia woman",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1917,
+    "buzzScore": 93,
+    "summary": "The 33-year-old was last seen early Sunday morning near West St. North and Borland St. West in Orillia, say OPP...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/20261129-opp-missing-person.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/police-looking-for-missing-women-13072407",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Local pool player becomes first Canadian to win U.S. amateur title",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1916,
+    "buzzScore": 85,
+    "summary": "'Canadians have been playing in it for a very long time, so it's kind of cool to be the first Canadian to get it,' says Dean MacNaughton...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/barriepursuitpooldeanshotnov2026.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/local-pool-player-becomes-first-canadian-to-win-us-amateur-title-13070099",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Tributes pour in for ‘extraordinary’ musician killed in home invasion",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1915,
+    "buzzScore": 95,
+    "summary": "Music community remembered 39-year-old Michael Eckert over the weekend with special performances and moments of reflection...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/entertainment/20261129-eckerttribute.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/tributes-pour-in-toronto-musician-killed-home-invasion-13072265",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "Soldier killed in Burma laid to rest in Ontario 82 years later",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1899,
+    "buzzScore": 97,
+    "summary": "Private Philip J. Geary, killed by a mortar strike in Burma in 1944, was buried Friday by his grandson after a seven-year identification effort...",
+    "image": "https://www.vmcdn.ca/f/files/burlingtontoday/images/burlingtontoday/26-11-20-funeral-ca3.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/soldier-killed-in-burma-laid-to-rest-in-ontario-82-years-later-13066224",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "Music, politics are passions of new Collingwood youth mayor",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1896,
+    "buzzScore": 95,
+    "summary": "People of Collingwood: Sophia Moore, Collingwood Collegiate Institute student and new youth mayor...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/people/2026-11-17moorejo-001.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/music-politics-are-passions-of-new-collingwood-youth-mayor-13068298",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Lock De-Icers recalled due to potential leakage and fire hazard",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1895,
+    "buzzScore": 96,
+    "summary": "Several Lock De-Icer products are being recalled due to potential leakages and fire hazards. Health Canada says this recall involves products packaged in 30 millilitres white plastic bottles with flip-top dispensing caps....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/e0585f379de86b2a59e1ac95ea75dcbf8c360abc16aec4914c6752251608e6f8.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/national-news/lock-de-icers-recalled-due-to-potential-leakage-and-fire-hazard-13072080",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -360,24 +720,6 @@
     ]
   },
   {
-    "id": "orilliamatters-5",
-    "title": "Know the signs: OPP shares opioid overdose safety advice",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Nov 29",
-    "sortOrder": 1915,
-    "buzzScore": 95,
-    "summary": "OPP is urging people to avoid using drugs alone and carry naloxone because the unregulated supply may contain unexpectedly potent fentanyl or other contaminants...",
-    "image": "https://www.vmcdn.ca/f/files/timminstoday/images/stock-images/14-06-2023-naloxone.jpg;w=960",
-    "url": "https://www.orilliamatters.com/police-beat/know-the-signs-opp-shares-opioid-overdose-safety-advice-13068222",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
     "id": "collingwoodtoday-4",
     "title": "Thornbury students learn how to cook a great meal",
     "category": "News",
@@ -663,24 +1005,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-5",
-    "title": "Orange you glad they donated? Lodge gives $14K to Alliston hospital",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Nov 29",
-    "sortOrder": 1935,
-    "buzzScore": 93,
-    "summary": "Loyal Orange Lodge 288 Palgrave sees donation to Stevenson Memorial Hospital as 'investment in the well-being of our entire community'...",
-    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/health-fitness/2026-11-26-smhf-palgravephoto.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/orange-you-glad-they-donated-lodge-gives-14k-to-alliston-hospital-13063659",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
