@@ -1,6 +1,222 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "A truck slams into a bus in India, killing 26 and injuring 12",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 2000,
+    "buzzScore": 87,
+    "summary": "NEW DELHI (AP) — A truck collided with a passenger bus in the central Indian state of Madhya Pradesh on Monday, killing at least 26 people and injuring a dozen others, authorities said....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/a-truck-slams-into-a-bus-in-india-killing-26-and-injuring-12-13072763",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1999,
+    "buzzScore": 81,
+    "summary": "THE HAGUE, Netherlands (AP) — Former Philippines President Rodrigo Duterte pleaded not guilty at the opening of his trial Monday at the International Criminal Court, where he is facing three charges of crimes against humanity linked to his ...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/2e79f80a777b9a539741ce70bc74692ce711784ac622210279a4aff6c8a6945f.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc-13072764",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "In the news today: Toronto arrests, LTC culture loss, GDP figures, World Cup events",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1998,
+    "buzzScore": 87,
+    "summary": "Here is a roundup of stories from The Canadian Press designed to bring you up to speed … Police disrupt, make arrests at Toronto event allegedly organized by terrorist entity Toronto police said they shut down an event and made arrests afte...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/in-the-news-today-toronto-arrests-ltc-culture-loss-gdp-figures-world-cup-events-13072746",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "B.C. charity on CRA radar for decades loses status after failed legal challenge",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1997,
+    "buzzScore": 90,
+    "summary": "VANCOUVER — The Canada Revenue Agency has revoked the charitable status of a B.C. religious charity after multiple audits revealed repeated \"significant and systemic\" breaches of tax legislation dating back to the 1980s....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/ab75f5332d87674001bd1e14dac433f48853d837a9dbba2cfd54e1a1901daa77.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-charity-on-cra-radar-for-decades-loses-status-after-failed-legal-challenge-13072747",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "The fallout of a Lancet study retracted 20 years after linking infant’s death to codeine in breast milk",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1996,
+    "buzzScore": 81,
+    "summary": "TORONTO — One of the world’s leading medical journals has retracted a Canadian study published 20 years ago that linked a baby’s death to codeine passed on through breast milk, devastating the mother and reigniting a decades-old debate in t...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/d1c14d3338e5ae8f59c5fde0d8eefe4c4d0583058b5637d0cfd044ed4c685c28.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/the-fallout-of-a-lancet-study-retracted-20-years-after-linking-infants-death-to-codeine-in-breast-milk-13072748",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Cultural long-term care homes in Ontario are losing the people they were built for",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1995,
+    "buzzScore": 84,
+    "summary": "TORONTO — Some of Ontario's cultural long-term care homes are losing their culture. The province has about 60 long-term care homes dedicated to a variety of communities, including Italian, Ukrainian, Jewish and Indigenous....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/c2a8bc3a233e75ca5288bba7e245fc877b4155181fb9e03d674d1143b4e9b612.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/cultural-long-term-care-homes-in-ontario-are-losing-the-people-they-were-built-for-13072757",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "(Update) Toronto police charge teen in shooting death of Brandon Blake of Barrie",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1960,
+    "buzzScore": 82,
+    "summary": "Toronto police have arrested and charged a 17-year-old in the shooting death of 18-year-old Brandon Blake of Barrie....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/toronto-police-charge-teen-brandon-blake-shooting-death/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "CPKC Holiday Train returning to Springwater on Monday with new viewing site",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1959,
+    "buzzScore": 92,
+    "summary": "All aboard!...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/cpkc-holiday-train-springwater-new-viewing-location/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "OPP advising public of risk of illicit drugs, overdose, and available life-saving measures",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1958,
+    "buzzScore": 89,
+    "summary": "Provincial police are encouraging further awareness regarding the use of illicit drugs, the risk of overdose, and life-saving measures....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/opp-illicit-drug-overdose-risks-nov26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Well-rested Nikonovich stops 45 as Colts blank Frontenacs 2-0",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1957,
+    "buzzScore": 84,
+    "summary": "Matvei Nikonovich turned a well-timed day off into his first career OHL shutout Saturday night, stopping all 45 shots in a 2–0 Barrie Colts win over the Kingston Frontenacs at Sadlon Arena....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-frontenacs-nikonovich-first-ohl-shutout/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Many nicotine pouches, vaping fluids used in Canada may be illegal: study",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1956,
+    "buzzScore": 85,
+    "summary": "Up to 82 per cent of nicotine pouches and 48 per cent of vaping liquid products consumed in Canada may be illegal, a new report suggests....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/illicit-nicotine-product-supply-canada-study/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Mike Love, Beach Boys co-founder who sang lead on 'California Girls' and other hits, dies at 85",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 29",
+    "sortOrder": 1955,
+    "buzzScore": 94,
+    "summary": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s longtime frontman on stage, has died....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/mike-love-beach-boys-death/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Police disrupt, make arrests at Toronto event allegedly organized by terrorist entity",
     "category": "News",
     "source": "MidlandToday",
@@ -537,96 +753,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "CPKC Holiday Train returning to Springwater on Monday with new viewing site",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 29",
-    "sortOrder": 1960,
-    "buzzScore": 92,
-    "summary": "All aboard!...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/cpkc-holiday-train-springwater-new-viewing-location/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "OPP advising public of risk of illicit drugs, overdose, and available life-saving measures",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 29",
-    "sortOrder": 1959,
-    "buzzScore": 87,
-    "summary": "Provincial police are encouraging further awareness regarding the use of illicit drugs, the risk of overdose, and life-saving measures....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/opp-illicit-drug-overdose-risks-nov26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Well-rested Nikonovich stops 45 as Colts blank Frontenacs 2-0",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 29",
-    "sortOrder": 1958,
-    "buzzScore": 81,
-    "summary": "Matvei Nikonovich turned a well-timed day off into his first career OHL shutout Saturday night, stopping all 45 shots in a 2–0 Barrie Colts win over the Kingston Frontenacs at Sadlon Arena....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-frontenacs-nikonovich-first-ohl-shutout/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Many nicotine pouches, vaping fluids used in Canada may be illegal: study",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 29",
-    "sortOrder": 1957,
-    "buzzScore": 92,
-    "summary": "Up to 82 per cent of nicotine pouches and 48 per cent of vaping liquid products consumed in Canada may be illegal, a new report suggests....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/illicit-nicotine-product-supply-canada-study/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Mike Love, Beach Boys co-founder who sang lead on 'California Girls' and other hits, dies at 85",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 29",
-    "sortOrder": 1956,
-    "buzzScore": 80,
-    "summary": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s longtime frontman on stage, has died....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/mike-love-beach-boys-death/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
