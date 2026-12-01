@@ -1,6 +1,402 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Niagara paramedics reach tentative deal to avert strike",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 2000,
+    "buzzScore": 87,
+    "summary": "The union representing paramedics in Ontario's Niagara region says a tentative deal has been reached to avert a strike....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0211ce737eb6b9fe35240137c46113dde585e36392f7ab9f0a2df510bae720fe.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/niagara-paramedics-reach-tentative-deal-to-avert-strike-13077769",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1999,
+    "buzzScore": 82,
+    "summary": "DAKAR, Senegal (AP) — At least 50 people from Senegal died after a boat carrying migrants capsized off the coast of Mauritania, authorities said Tuesday, the latest in a series of deadly incidents involving people leaving West Africa to see...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/70d3effe497f6d57e58813e27ea7ee11f00693cb5488ffd7fe474d4b58413e3a.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/boat-carrying-migrants-capsizes-off-mauritania-with-at-least-50-dead-13077689",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Local pool player becomes first Canadian to win U.S. amateur championship",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1998,
+    "buzzScore": 92,
+    "summary": "'Canadians have been playing in it for a very long time, so it's kind of cool to be the first Canadian to get it,' says Dean MacNaughton...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/barriepursuitpooldeanshotnov2026.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/local-pool-player-becomes-first-canadian-to-win-us-amateur-championship-13072852",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Duterte defense tells International Criminal Court drug war killings aren&#39;t crimes against humanity",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1997,
+    "buzzScore": 94,
+    "summary": "THE HAGUE, Netherlands (AP) — Defense lawyers for former Philippine President Rodrigo Duterte argued Tuesday that killings linked to his anti-drug crackdowns cannot be considered crimes against humanity and should not be prosecuted at the I...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/dec99f6c9386c7c8a6b39488edd6901daec2f3fed64bf2345eab878bfaf1ed11.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/duterte-defense-tells-international-criminal-court-drug-war-killings-arent-crimes-against-humanity-13077650",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "This holiday season, your generosity can be someone’s comfort",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1996,
+    "buzzScore": 83,
+    "summary": "A gift to the Georgian Bay General Hospital Foundation’s Holiday Campaign can bring hope, and compassionate care to patients when they need it most....",
+    "image": "https://www.vmcdn.ca/f/files/miltontoday/images/spotlight/georgian-bay-general-hospital-foundation/gbgh-campaign-1.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/spotlight/this-holiday-season-your-generosity-can-be-someones-comfort-13036796",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1995,
+    "buzzScore": 84,
+    "summary": "GENEVA (AP) — The U.N. human rights office says it has turned up “reasonable grounds to believe” that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2043a4b5a04a96dfbb4a3c101baf1a7e860e086ef279e3a526d73028618ea631.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon-13077612",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "MacLaren Art Centre wins education, changemaker awards",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1980,
+    "buzzScore": 96,
+    "summary": "Ontario Galleries hosted its 49th annual awards yesterday at the Toronto Reference Library...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/arts/2018-08-24-maclaren-art-centre-1-rb.JPG;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/maclaren-art-centre-wins-education-changemaker-awards-13068873",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Motocross community still rallying to help Cookstown&#39;s Brody Craig",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1977,
+    "buzzScore": 95,
+    "summary": "'The amount of community support and how much people reached out was amazing,' restaurant owner says of recent Beyond the Track fundraiser...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-11-27-brody-craig-fundraiser.png;w=960",
+    "url": "https://www.barrietoday.com/local-news/motocross-community-still-rallying-to-help-cookstowns-brody-craig-13076350",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Barrie dermatologist says young people don’t have to wait out acne",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1975,
+    "buzzScore": 83,
+    "summary": "Dr. Megan MacGillivray explains how timely treatment, virtual dermatology visits and medical-grade facials can help young people manage acne....",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/spotlight-images/fullcirclederm/1n5a5056.jpg;w=960",
+    "url": "https://www.barrietoday.com/spotlight/barrie-dermatologist-says-young-people-dont-have-to-wait-out-acne-13062296",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Employee of the Year honour caps remarkable year for Barrie's Gillian Vincent",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1960,
+    "buzzScore": 83,
+    "summary": "Winning one major business award in a year is an achievement....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/employee-of-the-year-honour-caps-remarkable-year-for-barries-gillian-vincent/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Toronto police recover vehicle used in fatal home invasion",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1959,
+    "buzzScore": 92,
+    "summary": "Toronto police say they have recovered the suspect vehicle used in a violent home invasion that left one person dead last week....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/toronto-police-recover-suspect-vehicle-fatal-home-invasion/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Driver charged after fleeing OPP, crashing into backyard fence in Alliston",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1958,
+    "buzzScore": 83,
+    "summary": "A driver is facing several charges after fleeing from police and crashing into a residential backyard fence in Alliston....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/driver-flees-opp-crashes-into-fence-alliston/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "(Update) Data centres to face higher electricity charges under Ontario plan",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1957,
+    "buzzScore": 95,
+    "summary": "New and existing data centres will pay more for electricity than other industrial users, the Ontario government said Monday, unveiling a strategy intended to court major artificial intelligence investments....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ontario-higher-electricity-rates-data-centres/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Hundreds turn out for CPKC Holiday Train in Springwater",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1956,
+    "buzzScore": 82,
+    "summary": "Packed elbow-to-elbow and shoulder-to-shoulder, hundreds of people gathered at Tree Nursery Sports Park in Springwater Township on Monday afternoon to see the CPKC Holiday Train....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/cpkc-holiday-train-springwater-stop-2026/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "(Update) Ontario reversing course on requiring employers to pay for workers' uniforms",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Nov 30",
+    "sortOrder": 1955,
+    "buzzScore": 86,
+    "summary": "Ontario is reversing course on a policy that would have forced employers to pay for their workers' uniforms, citing concerns from the restaurant industry over the proposed changes....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ontario-drops-employer-uniform-payment-plan/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "GREYS FOR GREEN: An experience is the gift that needs no wrapping",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1937,
+    "buzzScore": 86,
+    "summary": "'People remember moments more than things,' says columnist. 'Gifts of shared experiences create lasting memories long after the physical gifts are forgotten'...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/peacefulfamilychristmas.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/greys-for-green-an-experience-is-the-gift-that-needs-no-wrapping-13021817",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1935,
+    "buzzScore": 89,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-11-23-good-morning-innisfil-6.JPG;w=960",
+    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13075185",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Northern MPPs make new push for better snow clearing on Hwy. 11",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1920,
+    "buzzScore": 81,
+    "summary": "'Northern motorists deserve the same level of safety and winter maintenance as those travelling on Highway 401,' says MPP...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/weather/2024-11-30-highway-11-clogged-with-trucks-screen.png;w=960",
+    "url": "https://www.orilliamatters.com/local-news/northern-mpps-make-new-push-for-better-snow-clearing-on-hwy-11-13077050",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "A forest getaway near Orillia where you can sleep beneath the stars",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1916,
+    "buzzScore": 82,
+    "summary": "Glen Oro’s furnished tents and geodesic domes offer a countryside stay with private bathrooms, forest trails and room to slow down...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/spotlight-images/glen-oro/glenorofall_ajho-10.jpg;w=960",
+    "url": "https://www.orilliamatters.com/spotlight/a-forest-getaway-near-orillia-where-you-can-sleep-beneath-the-stars-13062143",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "&#39;Devastating&#39;: Advocates call on all local residents to stand up against gender-based violence",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1915,
+    "buzzScore": 82,
+    "summary": "'We can listen without judging, support without blaming, challenge attitudes that excuse violence and speak up when we see injustice,' says CFUW official...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/20261130endviolence1.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/devastating-advocates-call-on-all-local-residents-to-stand-up-against-gender-based-violence-13075665",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "My Friend&#39;s House expands safe housing across South Georgian Bay",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1897,
+    "buzzScore": 90,
+    "summary": "My Friend's House has purchased a third property, increasing its emergency shelter and second-stage housing capacity from 12 to 42 beds for women and children....",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/spotlight-images/my-friends-house/img_8316.png;w=960",
+    "url": "https://www.collingwoodtoday.ca/spotlight/my-friends-house-expands-safe-housing-across-south-georgian-bay-13066723",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "In the news today: federal cyberattack, Alberta soldier&#39;s recovery, anthem redemption",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1895,
+    "buzzScore": 89,
+    "summary": "Here is a roundup of stories from The Canadian Press designed to bring you up to speed … Federal government detects potential AI-powered cyberthreat The Canadian government says it has detected unauthorized activity in its networks that may...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2ae867f58988801bd81c2a5189f9968c05da70608ebc224b44e2d6568ea9b0ef.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/national-news/in-the-news-today-federal-cyberattack-alberta-soldiers-recovery-anthem-redemption-13077616",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Holiday cheer chugs into Midhurst to help food banks (10 photos)",
     "category": "News",
     "source": "MidlandToday",
@@ -123,78 +519,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Driver charged after fleeing OPP, crashing into backyard fence in Alliston",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 30",
-    "sortOrder": 1960,
-    "buzzScore": 81,
-    "summary": "A driver is facing several charges after fleeing from police and crashing into a residential backyard fence in Alliston....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/driver-flees-opp-crashes-into-fence-alliston/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "(Update) Data centres to face higher electricity charges under Ontario plan",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 30",
-    "sortOrder": 1959,
-    "buzzScore": 87,
-    "summary": "New and existing data centres will pay more for electricity than other industrial users, the Ontario government said Monday, unveiling a strategy intended to court major artificial intelligence investments....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ontario-higher-electricity-rates-data-centres/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Hundreds turn out for CPKC Holiday Train in Springwater",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 30",
-    "sortOrder": 1958,
-    "buzzScore": 80,
-    "summary": "Packed elbow-to-elbow and shoulder-to-shoulder, hundreds of people gathered at Tree Nursery Sports Park in Springwater Township on Monday afternoon to see the CPKC Holiday Train....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/cpkc-holiday-train-springwater-stop-2026/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "(Update) Ontario reversing course on requiring employers to pay for workers' uniforms",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 30",
-    "sortOrder": 1957,
-    "buzzScore": 92,
-    "summary": "Ontario is reversing course on a policy that would have forced employers to pay for their workers' uniforms, citing concerns from the restaurant industry over the proposed changes....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ontario-drops-employer-uniform-payment-plan/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -2171,24 +2495,6 @@
     "summary": "Alliston hospital's Derek Alexander won his first world gold with tonfa at a Spanish tournament featuring about 1,200 competitors, including 315 Canadians...",
     "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/sports/20261125-derek-wins.jpeg;w=960",
     "url": "https://www.innisfiltoday.ca/local-sports/stevenson-security-team-member-strikes-gold-at-world-karate-championships-13059056",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-4",
-    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 1936,
-    "buzzScore": 94,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-11-23-good-morning-innisfil-3.JPG;w=960",
-    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13059338",
     "tags": [
       "Innisfil",
       "News",
