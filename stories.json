@@ -1,6 +1,366 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "At least 7 migrants deported from the US injured in Central African Republic building fire",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 2000,
+    "buzzScore": 85,
+    "summary": "BANGUI, Central African Republic (AP) — A fire broke out in a building housing migrants deported from the U.S. in the Central African Republic, injuring several inmates, residents and two lawyers said Wednesday....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/at-least-7-migrants-deported-from-the-us-injured-in-central-african-republic-building-fire-13082798",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1999,
+    "buzzScore": 92,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-14-0067-tiny-marsh-west.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13080039",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1998,
+    "buzzScore": 97,
+    "summary": "KYIV, Ukraine (AP) — At least six people were killed and 12 injured in a Russian strike on a bus station in the northeastern Ukrainian city of Kharkiv Wednesday morning, local authorities said....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/a-russian-strike-on-kharkiv-bus-station-kills-6-and-wounds-12-13082745",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "In the news today: data breach fallout, Ukraine war fatigue, tree farms adapt",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1997,
+    "buzzScore": 88,
+    "summary": "Here is a roundup of stories from The Canadian Press designed to bring you up to speed … Export data breach affected 4,600 people, organizations and 125,000 documents: Anand About 4,600 people and organizations and some 125,000 documents we...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b638800d4a4dab39a1202d1f0ede09b450a455fdc57b5691b165f5cedfc2b2d8.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/in-the-news-today-data-breach-fallout-ukraine-war-fatigue-tree-farms-adapt-13082729",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Christmas tree farmers adapt to extreme weather to keep trees green",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1996,
+    "buzzScore": 84,
+    "summary": "Elliott Tree Farm is gearing up for the busiest day of the year: the first Saturday of December....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/95ee3791d0523585aa462f67ca94857dbe15bf362134f9b09dfecddf6b711df4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/christmas-tree-farmers-adapt-to-extreme-weather-to-keep-trees-green-13082738",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "MLB locks out its players in salary cap fight that risks 2027 season",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1995,
+    "buzzScore": 82,
+    "summary": "SCOTTSDALE, Ariz....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/aa91eae63596e21ca0799b4e50f902f940c4c3ddcdb33724878ed06614aa9198.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/mlb-locks-out-its-players-in-salary-cap-fight-that-risks-2027-season-13082187",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "COLUMN: Bills for big Barrie projects adding up — with RVH ask yet to come",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1980,
+    "buzzScore": 82,
+    "summary": "'Once again it will be the late, great Sam Cancilla’s 'Little Old Lady on Queen Street' who will bear the burden,' writes Bob Bruton...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/arts/20251212performingartscentre.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/column-bills-for-big-barrie-projects-adding-up-with-rvh-ask-yet-to-come-13071737",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Tax-loss selling: Turning an investment loss into a planning opportunity",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1979,
+    "buzzScore": 87,
+    "summary": "Investment losses are never welcome. But in the right circumstances, a loss in a non-registered portfolio may create an opportunity to improve your overall tax position....",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/spotlight-images/mitch-godard/mitch-and-adi.png;w=960",
+    "url": "https://www.barrietoday.com/spotlight/tax-loss-selling-turning-an-investment-loss-into-a-planning-opportunity-13064475",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1977,
+    "buzzScore": 96,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20260930goodmorningbarrieseedmouse.jpg;w=960",
+    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13081025",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1960,
+    "buzzScore": 97,
+    "summary": "Warren Buffett, the low-key billionaire behind Berkshire Hathaway who followed a steadfast, no-nonsense investment strategy to become one of the world’s wealthiest people and encouraged the super-rich to give more to society through charity...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/warren-buffett-berkshire-hathaway-oracle-of-omaha-dies-96/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Pedestrian struck in a four-vehicle collision in Bradford West Gwillimbury",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1959,
+    "buzzScore": 91,
+    "summary": "A pedestrian has been seriously injured in a four-vehicle collision in Bradford West Gwillimbury....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/pedestrian-seriously-injured-four-vehicle-collision-bradford/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Two pedestrians seriously injured in collision on County Road 10 near Baxter",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1958,
+    "buzzScore": 91,
+    "summary": "Two pedestrians were seriously injured after being struck by a vehicle in Essa Township....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/two-pedestrians-seriously-injured-collision-county-road-10-baxter/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "(Update) Childhood immunization rates down from pre-pandemic levels in Ontario: auditor",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1957,
+    "buzzScore": 89,
+    "summary": "Immunization coverage for all routine childhood vaccines is down compared with pre-pandemic levels and \"philosophical\" exemptions for vaccines required to attend school are on the rise, Ontario's auditor general has found....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ontario-childhood-immunization-rates-down-pre-pandemic-levels/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "(Update) Actor Michael Caine, Oscar-winning star of Alfie and Educating Rita, dies at 93",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1956,
+    "buzzScore": 93,
+    "summary": "Sir Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in “Alfie,” “Educating Rita” and dozens of other films, has died at 93....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/michael-caine-oscar-winning-actor-dies-93/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Georgian College graduate wins 2026 Premier's Award for work supporting grieving families",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 1",
+    "sortOrder": 1955,
+    "buzzScore": 83,
+    "summary": "Georgian College graduate Theresa Morrison has been honoured with a 2026 Premier's Award in recognition of her leadership, community contributions and work as founder and executive director of Bridget's Bunnies, a charity supporting people ...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/georgian-college-graduate-premiers-award-bridgets-bunnies/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Health unit warns of sharp spike in opioid poisonings in region",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1940,
+    "buzzScore": 81,
+    "summary": "Regional health unit has issued a drug alert, saying local hospitals are seeing patients with combination of 'tranqs' and opioids from current street supply...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/overdose-pills-drugs-stock.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/health-unit-warns-of-sharp-spike-in-opioid-poisonings-in-region-13078316",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1938,
+    "buzzScore": 88,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-11-23-good-morning-innisfil-11.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13080051",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Orillia moms launch Christmas network to help children in need",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1920,
+    "buzzScore": 94,
+    "summary": "'There are families that need help, and they're also willing to help. I think that's really awesome,' says one of moms behind Orillia North Pole Network...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/charity/corganhenderson-12-01-26-1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/orillia-moms-launch-christmas-network-to-help-children-in-need-13081164",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1918,
+    "buzzScore": 91,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-11-23-gm-trail-toward-pavilion-at-bass-lake.jpg;w=960",
+    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13079179",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "Jazz legends take the stage in Thornbury for an unforgettable night of music",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1900,
+    "buzzScore": 94,
+    "summary": "Five of Canada's most accomplished jazz musicians are coming together for a special performance that will also help support local student music education...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/spotlight-images/thornbury-jazzworks/barryelmes.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/spotlight/jazz-legends-take-the-stage-in-thornbury-for-an-unforgettable-night-of-music-13048065",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Niagara paramedics reach tentative deal to avert strike",
     "category": "News",
     "source": "MidlandToday",
@@ -281,24 +641,6 @@
     "summary": "'People remember moments more than things,' says columnist. 'Gifts of shared experiences create lasting memories long after the physical gifts are forgotten'...",
     "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/peacefulfamilychristmas.jpeg;w=960",
     "url": "https://www.innisfiltoday.ca/local-news/greys-for-green-an-experience-is-the-gift-that-needs-no-wrapping-13021817",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-5",
-    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 1",
-    "sortOrder": 1935,
-    "buzzScore": 89,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-11-23-good-morning-innisfil-6.JPG;w=960",
-    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13075185",
     "tags": [
       "Innisfil",
       "News",
@@ -2322,24 +2664,6 @@
     ]
   },
   {
-    "id": "midlandtoday-3",
-    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 1997,
-    "buzzScore": 80,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-14-0064tiny-marsh-west.JPG;w=960",
-    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13059274",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
     "id": "midlandtoday-4",
     "title": "An explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
     "category": "News",
@@ -2387,24 +2711,6 @@
     "summary": "On Nov. 10, 1915, recruits from 76th Battalion’s 'A' Company arrived in town, where they stayed for the winter season before disembarking for Western Front...",
     "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/photograph1_x2009_64_1croppedstamped.jpg;w=960",
     "url": "https://www.barrietoday.com/local-news/column-luncheon-mix-up-marred-soldiers-1915-welcome-to-collingwood-13051709",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrietoday-3",
-    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 1977,
-    "buzzScore": 85,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20261123sunriseew2(1).png;w=960",
-    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13062394",
     "tags": [
       "Barrie",
       "News",
@@ -2513,24 +2819,6 @@
     "summary": "'Human rights for one person is human rights for all people,' presenter says as Simon Wiesenthal Centre’s Tour for Humanity bus rolled into local school...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/education/20261127_160030359mp.jpg;w=960",
     "url": "https://www.orilliamatters.com/local-news/hatred-can-affect-anybody-mobile-classroom-visits-local-school-13067860",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-3",
-    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Nov 28",
-    "sortOrder": 1917,
-    "buzzScore": 80,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-11-23-gm-picnic-table-at-bass-lake-dd.jpg;w=960",
-    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13054829",
     "tags": [
       "Orillia",
       "News",
