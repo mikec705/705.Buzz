@@ -1,6 +1,384 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Toronto home sales fall in November, but board optimistic buyers will return in 2027",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 2000,
+    "buzzScore": 84,
+    "summary": "TORONTO — Home sales in the Greater Toronto Area were down in November compared with a year ago as the city's real estate board says lower selling prices partially mitigated the effect of higher mortgage rates....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/1219cf7ba7a20f98f66c955acf14f0bf47278663f678e072fc598ab052d3a651.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/toronto-home-sales-fall-in-november-but-board-optimistic-buyers-will-return-in-2027-13088227",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Carney says Canada \"won&#39;t meet\" climate targets in latest video address",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1999,
+    "buzzScore": 81,
+    "summary": "OTTAWA — Prime Minister Mark Carney says Canada won't meet its climate targets set out under the government of Justin Trudeau....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a56a5bb20182fe8280358b7bebb3807e46a2fd4e5d6fd8f7b0b73aaac9de426e.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/carney-says-canada-wont-meet-climate-targets-in-latest-video-address-13087633",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1998,
+    "buzzScore": 84,
+    "summary": "DAMASCUS, Syria (AP) — At least four Syrian military personnel were killed and a number of others wounded Thursday in a Houthi strike on a military base in Saudi Arabia, three officials told The Associated Press....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/27f35bc498a032af2333cf954d886d8df4c1a6c5e53f51d56d1c0f6dbdae24ca.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say-13087731",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "LETTER: Why official crime stats don&#39;t match the reality on our streets",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1997,
+    "buzzScore": 93,
+    "summary": "'There is a massive disconnect between how crime is tallied on government spreadsheets and what actually happens on the sidewalk,' reader says...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/emergency/20251121-west-street-closed2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/letters-to-the-editor/letter-why-official-crime-stats-dont-match-the-reality-on-our-streets-13077837",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Man accused of sexual assault now faces dozens more charges related to six more women",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1996,
+    "buzzScore": 94,
+    "summary": "OSHAWA — Police have laid dozens of additional charges against an Oshawa, Ont., man accused of sexual assault after they say several more complainants were identified....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/723f252b3370b5bf2159d4db012506bea4ad1b6654addfa56eb2564bd4ef3cdf.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/man-accused-of-sexual-assault-now-faces-dozens-more-charges-related-to-six-more-women-13087965",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Bylaw officer fired for breaching resident’s privacy entitled to $1,500, arbitrator rules",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1995,
+    "buzzScore": 83,
+    "summary": "Arbitrator found municipality violated its collective agreement by refusing to hand over the written complaint or identify the complainant until ordered to do so...",
+    "image": "https://www.vmcdn.ca/f/files/sudbury/images/LocalImages/120521_encampment-bylaw-3.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/bylaw-officer-fired-for-breaching-residents-privacy-entitled-to-1500-arbitrator-rules-13087817",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "&#39;More than books&#39;: 40-plus local authors coming to Barrie market",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1980,
+    "buzzScore": 94,
+    "summary": "Annual Local Author Book Market takes place Saturday at library's downtown branch on Worsley Street...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/bookmarket120221204.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/more-than-books-40-plus-local-authors-coming-to-barrie-market-13085362",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Police dog helps track down teen after alleged sex assault in south Barrie",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1978,
+    "buzzScore": 97,
+    "summary": "Two people reported being assaulted by suspect at gathering they had all attended Wednesday; the accused also reportedly caused damage inside the residence...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/03022025barriepolicepatch.jpg;w=960",
+    "url": "https://www.barrietoday.com/police-beat/police-dog-helps-track-down-teen-after-alleged-sex-assault-in-south-barrie-13088030",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Barrie police arrest suspect connected to gunshot inside downtown residence",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1960,
+    "buzzScore": 97,
+    "summary": "A man accused of discharging a firearm inside a multi-unit residence last week turned himself into police on Thursday morning....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-police-investigate-reported-gunshot-dunlop-street-east/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Wasaga Beach earns international recognition at MarCom Awards",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1959,
+    "buzzScore": 81,
+    "summary": "The Town of Wasaga Beach has earned international recognition for its marketing, tourism promotion and public-sector communications, taking home three awards and four Honourable Mentions at the 2026 MarCom Awards, one of the world's largest...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/wasaga-beach-international-awards/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Severn Township novice driver charged with stunt driving, alcohol violation",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1958,
+    "buzzScore": 94,
+    "summary": "Ontario Provincial Police have charged a 24-year-old Severn Township resident with stunt driving after a traffic stop on Highway 11 in Orillia....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/severn-township-novice-driver-stunt-driving-charge/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Barrie Public Library hosting annual Local Author Book Market Saturday",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1957,
+    "buzzScore": 88,
+    "summary": "The Barrie Public Library is excited to welcome the community to connect with local authors during our annual Local Author Book Market, happening at the Downtown Branch (60 Worsley St) on Saturday, Dec....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-library-local-author-book-market-december-5/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Update (Video) 10 young people arrested in sweeping criminal-for-hire probe tied to Toronto cop's murder",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "Police in Peel region said they have arrested 10 suspects aged 20 and under as part of a sweeping investigation into an alleged criminal-for-hire network linked to a slew of shootings and the murder of a Toronto police officer during a raid...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/10-young-people-arrested-peel-criminal-for-hire-investigation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Barrie police arrest three after drug raid in Innisfil",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 2",
+    "sortOrder": 1955,
+    "buzzScore": 92,
+    "summary": "Two people, including a Barrie woman, were arrested by Barrie police following a drug raid in Innisfil on Monday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/bps-arrest-three-innisfil-drug-raid/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Southlake Health named a top GTA employer for second year",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1940,
+    "buzzScore": 88,
+    "summary": "The hospital is the largest employer in Newmarket and one of the largest in the region...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/health/20261201-southlake-health-top-employer.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/southlake-health-named-a-top-gta-employer-for-second-year-13081134",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "&#39;Getting unstuck&#39;: Author releases children&#39;s book about believing in yourself",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1935,
+    "buzzScore": 88,
+    "summary": "Emily Gets Unstuck, Denise Mabee’s third self-published children’s book, is the first instalment in a planned five-book series...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/people/2026-11-27-denise.png;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/getting-unstuck-author-releases-childrens-book-about-believing-in-yourself-13079368",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Ramara residents can request free fire, CO alarm safety visits",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1920,
+    "buzzScore": 88,
+    "summary": "Alarm for Life program aims to 'provide residents with the education, resources and hands-on assistance they need to make their homes safer'...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/ramara-township/ramara-fire-and-rescue-services/20261201-ramara-alarm-for-life.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/ramara-residents-can-request-free-fire-co-alarm-safety-visits-13080096",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Taps turned off: Award-winning Old Flame Brewery in receivership",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1918,
+    "buzzScore": 86,
+    "summary": "Court documents show Farm Credit Canada was owed about $2.17 million as of Aug. 7, while the Canada Revenue Agency had a claim of nearly $2 million...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/newmarket/2022-01-30-old-flame-event-space.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/taps-turned-off-award-winning-old-flame-brewery-in-receivership-13087062",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Orillia OPP unit recognized for &#39;outstanding work&#39;",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1915,
+    "buzzScore": 87,
+    "summary": "The Community Mobilization Unit aims to reduce calls for service and connect those most vulnerable in our community with appropriate levels of support...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/police/20261203-orillia-opp-community-mobilization-unit.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/orillia-opp-unit-recognized-for-outstanding-work-13087826",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "Have your say on Simcoe County&#39;s next school calendar",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1900,
+    "buzzScore": 97,
+    "summary": "All staff, parents/guardians, students, and members of the school community are invited to provide feedback...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/adobestock_143911224.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/have-your-say-on-simcoe-countys-next-school-calendar-13075889",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Future of Rocklyn arena remains murky",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 3",
+    "sortOrder": 1895,
+    "buzzScore": 83,
+    "summary": "New report suggests it will take $7 million to fully fix/upgrade closed arena facility...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/rocklyn-arena-no-entry-sign.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/future-of-rocklyn-arena-remains-murky-13086253",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "At least 7 migrants deported from the US injured in Central African Republic building fire",
     "category": "News",
     "source": "MidlandToday",
@@ -2729,24 +3107,6 @@
     "summary": "The Supreme Court of Canada has concluded that Quebec did not exceed its powers by banning public servants in positions of authority from wearing religious symbols while on the job....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/supreme-court-upholds-most-of-quebecs-bill-21-secularism-law/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Barrie police issue arrest warrant after shots fired inside downtown residence",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 27",
-    "sortOrder": 1956,
-    "buzzScore": 87,
-    "summary": "Barrie police are seeking a man accused of discharging a firearm inside a multi-unit residence on Thursday....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-police-investigate-reported-gunshot-dunlop-street-east/",
     "tags": [
       "Barrie",
       "Community",
