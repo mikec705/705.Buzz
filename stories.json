@@ -1,6 +1,366 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Data centre moratorium coming to Toronto city council",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 2000,
+    "buzzScore": 87,
+    "summary": "TORONTO — A proposed moratorium on large-scale data centres is coming to Toronto city council. Councillor Alejandra Bravo, a close ally of Mayor Olivia Chow, is set to advance the motion during next week's meetings....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/669d6fcbe4db8fb896ba08214728d5239957c5a9065f28cb6f6afb641f4504db.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/data-centre-moratorium-coming-to-toronto-city-council-13094174",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Bake sale raises over $15K for Georgian Bay General Hospital Foundation",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1999,
+    "buzzScore": 92,
+    "summary": "A fundraiser Melissa Robinson created in memory of her daughter, Celia Marie, has brought in $67,756 since 2020...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/charity/20261204-celias-bake-sale_2026.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/bake-sale-raises-over-15k-for-georgian-bay-general-hospital-foundation-13093584",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Planes drops leaflets over Havana calling for free elections",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1998,
+    "buzzScore": 86,
+    "summary": "HAVANA (AP) — Two small planes dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/planes-drops-leaflets-over-havana-calling-for-free-elections-13093828",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Man ordered to pay $75,000 after threatening B.C. woman with intimate images",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1997,
+    "buzzScore": 83,
+    "summary": "VICTORIA — British Columbia's Civil Resolution Tribunal has ordered a man to pay $75,000 in damages for sharing intimate images of a woman without her consent, then demanding money to remove them....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6637863c874a2a8cf3359a9741b8e88c64d07848b406130ef9d6c3c8d28731f8.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/man-ordered-to-pay-75000-after-threatening-bc-woman-with-intimate-images-13094171",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Unemployment falls to 6.4% amid gain of 24,000 jobs in November: StatCan",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1996,
+    "buzzScore": 85,
+    "summary": "OTTAWA — Statistics Canada says the labour market rebounded in November after a three-month stretch of job losses. The agency said Friday the unemployment rate fell to 6.4 per cent last month, down from 6....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f21e353b53987315409b0dabb64f5d41f6605e8886842bccdad77157fe058376.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/unemployment-falls-to-64-amid-gain-of-24000-jobs-in-november-statcan-13092519",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Private school teachers and staff are impacted by violence, union survey finds",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1995,
+    "buzzScore": 83,
+    "summary": "MONTRÉAL — A union representing private school teachers and staff has found that its members regularly witness acts of violence....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/331436d619089da81abacc441994cbacc3bb03210efa9ac3bcd3eb171340fc6b.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/private-school-teachers-and-staff-are-impacted-by-violence-union-survey-finds-13089762",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Stay active this season with winter recreation, holiday programs",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1980,
+    "buzzScore": 83,
+    "summary": "Residents can register for City of Barrie programming starting Tuesday, Dec. 8 and for non-residents on Tuesday, Dec. 15...",
+    "image": "https://www.vmcdn.ca/f/files/shared/stock-images/skating_stock.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/stay-active-this-season-with-winter-recreation-holiday-programs-13093991",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Ontarians continue to choose Canadian-made booze: LCBO",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1978,
+    "buzzScore": 94,
+    "summary": "Report indicates customers also driven by strong desire for value, with wines priced below $15 making up 40 per cent of overall wine sales...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/57f5a1434b46324b16bdac16dc2693156da002d541315133e21578e5272294e7.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/ontarians-continue-to-choose-canadian-made-booze-lcbo-13093726",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "(Update) Fire at Barrie duplex is not considered suspicious: police",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1960,
+    "buzzScore": 89,
+    "summary": "Barrie police say a fire at a Codrington Street duplex is not considered suspicious....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/three-alarm-fire-barrie-home-codrington-street/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "The Glorious Sons to headline Barrie’s NYE Celebration",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1959,
+    "buzzScore": 81,
+    "summary": "Everything is Alright this New Year's Eve....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/glorious-sons-headlining-barrie-nye26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Pedestrian struck by vehicle in Barrie suffers serious injuries",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1958,
+    "buzzScore": 86,
+    "summary": "Barrie police are investigating a collision involving an 82-year-old pedestrian and a vehicle....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/essa-road-closed-pedestrian-struck-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "50 Stocking Stuffer Ideas for Everyone on Your List",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1957,
+    "buzzScore": 90,
+    "summary": "The stocking is the best part of Christmas morning, and the hardest part of Christmas shopping....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/stocking-stuffer-ideas/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Significant dip in Barrie's unemployment rate; national rate drops amid November job gains: StatCan",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1956,
+    "buzzScore": 89,
+    "summary": "Statistics Canada says the labour market rebounded in November after a three-month stretch of job losses....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-unemployment-rate-drops-national-job-growth-november-2026/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Former Georgian College campus in Bracebridge to become health and wellness hub",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1955,
+    "buzzScore": 94,
+    "summary": "The former Georgian College campus in Bracebridge will be transformed into the Muskoka Health &#38; Wellness Centre....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/health-wellness-hub-bracebridge/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Blue Line names South Simcoe police cruisers best dressed in Canada",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1939,
+    "buzzScore": 97,
+    "summary": "‘Tremendous honour’ reflects local police pride in communities they serve, says fleet coordinator...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/2024-10-23hybridsmo001.JPG;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/blue-line-names-south-simcoe-police-cruisers-best-dressed-in-canada-13093793",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Four Orillia businesses unite to ensure &#39;magic of Christmas&#39; flourishes",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1920,
+    "buzzScore": 93,
+    "summary": "'Christmas has always been super special to me and I think that if you are in a position to give back, you should,' says local realtor of holiday drive...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/charity/20261201foodandtoydrive.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/four-orillia-businesses-unite-to-ensure-magic-of-christmas-flourishes-13080544",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Notice of Study Completion for Sundial Creek Subwatershed Class Environmental Assessment",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1918,
+    "buzzScore": 88,
+    "summary": "Latest update from OrilliaMatters....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/city-of-orillia/city-of-orillia-logo.jpg;w=960",
+    "url": "https://www.orilliamatters.com/cityinfo/notice-of-study-completion-for-sundial-creek-subwatershed-class-environmental-assessment-13094141",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Unresponsive driver call led OPP to counterfeit cash in one of six impaired driving incidents this week",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1917,
+    "buzzScore": 80,
+    "summary": "In another incident, a driver left Highway 11 and his vehicle came to rest on its roof before the driver fled the scene; he was eventually found in Burk's Falls...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/police/20261204-bracebridge-opp-impaired-crash.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/unresponsive-driver-call-led-opp-to-counterfeit-cash-in-one-of-six-impaired-driving-incidents-this-week-13093802",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "Holiday Fire Safety and Beaver Valley Outreach Hamper Drive",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1900,
+    "buzzScore": 90,
+    "summary": "Latest update from CollingwoodToday....",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/town-of-blue-mountains/town-hall-update-generic.png;w=960",
+    "url": "https://www.collingwoodtoday.ca/town-of-blue-mountains/holiday-fire-safety-and-beaver-valley-outreach-hamper-drive-13094188",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Drug dealer who traded places with twin brother in court handed 5.5-year sentence",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1898,
+    "buzzScore": 87,
+    "summary": "Barrie resident Cody Verechaka pleads guilty to trafficking fentanyl and impersonation after court heard he swapped clothes with brother and walked out on bail...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/img_4900.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/court/drug-dealer-who-traded-places-with-twin-brother-in-court-handed-55-year-sentence-13094024",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
     "category": "News",
     "source": "MidlandToday",
@@ -105,24 +465,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Fire rips through Barrie home",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1960,
-    "buzzScore": 89,
-    "summary": "Flames were raging from the second floor of a residence on Codrington Street west of St....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/three-alarm-fire-barrie-home-codrington-street/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
