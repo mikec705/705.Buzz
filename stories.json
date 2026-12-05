@@ -1,6 +1,420 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Pakistan says all attackers are dead in mining camp attack in which 8 hostages died",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 2000,
+    "buzzScore": 84,
+    "summary": "ISLAMABAD (AP) — Pakistan says all attackers are dead following a mining camp attack in which 8 hostages died....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ca01649387557c5bfde61e987d976a02ab98f2948b991cae5b2e13d10caa7012.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/pakistan-says-all-attackers-are-dead-in-mining-camp-attack-in-which-8-hostages-died-13097319",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Man shot multiple times by Toronto police in city&#39;s northwest, watchdog says",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1999,
+    "buzzScore": 87,
+    "summary": "TORONTO — Ontario's police watchdog says a man was shot multiple times by police officers in Toronto early Saturday morning....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/man-shot-multiple-times-by-toronto-police-in-citys-northwest-watchdog-says-13097614",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Discovery Harbour launches Winter Concert Series at King&#39;s Wharf Theatre",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1998,
+    "buzzScore": 95,
+    "summary": "From Dec. 20 through March 26, visitors can enjoy an exciting lineup of tribute concerts, comedy shows and live musical performances...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/entertainment/20260306-kings-wharf-theatre.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/discovery-harbour-launches-winter-concert-series-at-kings-wharf-theatre-13083568",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Libraries are the new triage centres for everything from addiction to homelessness",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1997,
+    "buzzScore": 80,
+    "summary": "But Canadian branches are responding by hiring crisis specialists, remodelling spaces – and building affordable housing on the roof...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/bg1126-ft-libraries_ayoerinle_013.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/libraries-are-the-new-triage-centres-for-everything-from-addiction-to-homelessness-13095449",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "BEYOND LOCAL: ‘Kind of surreal’: Northern Ontario band lands on NHL broadcasts",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1996,
+    "buzzScore": 84,
+    "summary": "The Relic Kings had The Spell That We’re Under air during NHL games...",
+    "image": "https://www.vmcdn.ca/f/files/timminstoday/images/music/2026-12-03-relickings.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/beyond-local-kind-of-surreal-northern-ontario-band-lands-on-nhl-broadcasts-13094783",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "THE PAIKIN PODCAST: Signing trade deals with dictators",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1995,
+    "buzzScore": 83,
+    "summary": "Hosted by one of Canada's most respected journalists, Steve Paikin's podcast is featured here every Saturday morning in cooperation with Village Media...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/paikinpodcast_trade-with-dictators_2000x1333.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/the-paikin-podcast-signing-trade-deals-with-dictators-13097215",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "&#39;Feeling like no other&#39;: Teen cyclist pedals toward World Cup dream",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1979,
+    "buzzScore": 91,
+    "summary": "‘I would like to race at the highest level,’ says young athlete training with the Hardwood Racing Club at world-class Oro-Medonte mountain bike facility...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/clp/bold/20261120_liam_scopis1.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/feeling-like-no-other-teen-cyclist-pedals-toward-world-cup-dream-13067838",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Morning crash closes Hwy. 400 off-ramp at Mapleview",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1978,
+    "buzzScore": 94,
+    "summary": "Police say two-vehicle crash led to closure of the southbound off-ramp for investigation; roadway and ramp have reopened...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/barrie-police-service/20261205hwy400rampclosure.png;w=960",
+    "url": "https://www.barrietoday.com/police-beat/morning-crash-closed-hwy-400-off-ramp-at-mapleview-13097804",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "Barrie chamber taking nominations for 2027 Women in Business Awards",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1976,
+    "buzzScore": 88,
+    "summary": "Nomination window closes Jan. 13 at 2 p.m. across a range of categories; awards gala taking place March 5...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/events/20260306barriechamberwomeninbusiness.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/barrie-chamber-taking-nominations-for-2027-women-in-business-awards-13095150",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "SMDHU launches free text messaging service for new and expectant parents",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1960,
+    "buzzScore": 83,
+    "summary": "The Simcoe Muskoka District Health Unit (SMDHU) has partnered with SmartParent to offer expectant parents and parents of babies under one year old free, evidence-based parenting information delivered directly to their phones through tailore...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/smdhu-text-messging-service-expectant-parents/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "REMINDER: Barrie Public Library hosting annual Local Author Book Market Saturday",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1959,
+    "buzzScore": 83,
+    "summary": "The Barrie Public Library is excited to welcome the community to connect with local authors during our annual Local Author Book Market, happening at the Downtown Branch (60 Worsley St) on Saturday, Dec....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-library-local-author-book-market-december-5/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Ottawa tossed out targets measuring climate success — here's what it's doing instead",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1958,
+    "buzzScore": 96,
+    "summary": "When Prime Minister Mark Carney conceded Thursday that Canada was no longer going to meet its climate targets submitted under the UN climate agreement five years ago, it marked a formal shift in how Canada plans to measure the success of it...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-new-climate-success-measurements/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "How jigsaw puzzles can help you de-stress, focus and even socialize",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1957,
+    "buzzScore": 82,
+    "summary": "When he was young, Nicholas Ebelhack would complete jigsaw puzzles on a card table in his bedroom before catching his school bus....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/jigsaw-puzzles-destressing-tool-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "How moneymaxxing can help you manage your finances",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1956,
+    "buzzScore": 97,
+    "summary": "Social media trends can often be bad for your budget....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/moneymaxxing-managing-personal-finance/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Talk to represent Canada at Eurovision, wants to 'show the world what we're made of'",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1955,
+    "buzzScore": 82,
+    "summary": "Ottawa pop-rocker Talk will represent Canada at the 2027 Eurovision Song Contest....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/talk-representing-canada-eurovision-2027/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "POSTCARD MEMORIES: Christmas cheer — sometimes too much — long defined school concerts",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1937,
+    "buzzScore": 92,
+    "summary": "Teacher's 1938 Christmas concert became unforgettable after homemade dandelion wine prompted a greeting wildly out of character...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/columns/20261126-postcard-memories-bradford1.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/postcard-memories/postcard-memories-christmas-cheer-sometimes-too-much-long-defined-school-concerts-13062729",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "&#39;Authentic&#39; local referee gets in on Heated Rivalry, Shoresy action",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1920,
+    "buzzScore": 92,
+    "summary": "Oro-Medonte native Rob Kennedy’s work as hockey referee opened door to television appearances on pair of popular shows...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/entertainment/2026-11-27-rob-kennedy-heated-rivalry.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/authentic-local-referee-gets-in-on-heated-rivalry-shoresy-action-13075550",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "ATKINSON, Douglas George",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1919,
+    "buzzScore": 88,
+    "summary": "Peacefully at the Soldiers' Memorial Hospital, Orillia, on Tuesday, December 1st, 2026, at the age of 76 years...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/douglas-atkinson.jpg;w=960",
+    "url": "https://www.orilliamatters.com/obituaries/atkinson-douglas-george-13097850",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Orillia trophy makers put their heart into Braestone Winter Classic",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1917,
+    "buzzScore": 86,
+    "summary": "Orillia Trophy and Engraving owners Joe and Brenda Watt have donated every medal and trophy since the Braestone Winter Classic began...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/20261201-img_0461.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/orillia-trophy-makers-put-their-heart-into-braestone-winter-classic-13077890",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "&#39;Generous&#39; donation will support books for babies born in Orillia",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1915,
+    "buzzScore": 97,
+    "summary": "Julia Coey Memorial Foundation recently donated $1,000 to Born to Read, which provides two new children's books to babies born at OSMH...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/2026-12-03-born-to-read.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/generous-donation-will-support-books-for-babies-born-in-orillia-13088843",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "Grey Highlands wants speedier severances for Bruce Trail Conservancy",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1899,
+    "buzzScore": 85,
+    "summary": "Council asks province to consider special Planning Act exemption for Bruce Trail land acquisition...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/bruce-trail.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/grey-highlands-wants-speedier-severances-for-bruce-trail-conservancy-13093854",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "&#39;We&#39;re frankly just surviving;&#39; students feeling the pinch of OSAP pause",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1897,
+    "buzzScore": 86,
+    "summary": "The provincial government has paused the Ontario Student Assistance Program at all private career colleges and post-secondary institutions as it looks into concerns over misuse...",
+    "image": "https://www.vmcdn.ca/f/files/cambridgetoday/120326osapmb.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/were-frankly-just-surviving-students-feeling-the-pinch-of-osap-pause-13097166",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "45-year tradition continues with Christmas concert at Collingwood church",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1895,
+    "buzzScore": 80,
+    "summary": "70-member choir and instrumentalists will perform at First Presbyterian Church Dec. 12-14...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/collingwood/2019-03-05-goodmorning-ee.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/45-year-tradition-continues-with-christmas-concert-at-collingwood-church-13097148",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
     "category": "News",
     "source": "MidlandToday",
@@ -105,24 +519,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "How moneymaxxing can help you manage your finances",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1960,
-    "buzzScore": 86,
-    "summary": "Social media trends can often be bad for your budget....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/moneymaxxing-managing-personal-finance/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -1109,24 +1505,6 @@
     "summary": "Ontario Provincial Police have charged a 24-year-old Severn Township resident with stunt driving after a traffic stop on Highway 11 in Orillia....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/severn-township-novice-driver-stunt-driving-charge/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Barrie Public Library hosting annual Local Author Book Market Saturday",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 2",
-    "sortOrder": 1957,
-    "buzzScore": 88,
-    "summary": "The Barrie Public Library is excited to welcome the community to connect with local authors during our annual Local Author Book Market, happening at the Downtown Branch (60 Worsley St) on Saturday, Dec....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-library-local-author-book-market-december-5/",
     "tags": [
       "Barrie",
       "Community",
