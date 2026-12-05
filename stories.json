@@ -1,6 +1,276 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Canada, N.L. responsible for system that led to Innu kids&#39; deaths in care: Inquiry",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 2000,
+    "buzzScore": 96,
+    "summary": "SHESHATSHIU — A sweeping public inquiry has concluded that failures by the Canadian and Newfoundland and Labrador governments contributed to the deaths of six Innu youth in the province’s child protection system....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a25e8831136383b79a5ece95f58f4ee4380aec3eafc30ed7568501e9d58ee9ca.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canada-nl-responsible-for-system-that-led-to-innu-kids-deaths-in-care-inquiry-13095137",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1999,
+    "buzzScore": 86,
+    "summary": "WASHINGTON (AP) — President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is “fine” and in “great shape....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d34c80b83bb09055108729da7e1f095ae711ee599c17a5eeb985ad109c710645.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/f-16-goes-down-over-strait-of-hormuz-drone-boat-helps-rescue-the-pilot-13096942",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1998,
+    "buzzScore": 92,
+    "summary": "HAVANA (AP) — A Canadian man with his dog in tow flew a small plane over Havana on Friday and dropped leaflets demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-go...",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/canadian-pilot-flying-with-dog-drops-leaflets-over-havana-calling-for-free-elections-13093828",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "ICE officer shoots and badly injures man in San Antonio, police say",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1997,
+    "buzzScore": 97,
+    "summary": "SAN ANTONIO (AP) — An Immigration and Customs Enforcement officer shot and badly wounded a man he was pursuing Friday in a San Antonio strip mall, police said, the latest in a string of shootings since President Donald Trump launched a nati...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f79cb1fea1ed75afef4ec59168b6c2bcfad5fd0c4261b19795a6963d37ff9424.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/ice-officer-shoots-and-badly-injures-man-in-san-antonio-police-say-13096432",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Concern grows over B.C. government cutting off student loans: federation",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1996,
+    "buzzScore": 83,
+    "summary": "VANCOUVER — The British Columbia government and schools have a responsibility to ensure students don't shoulder the burden of an error that led to loans for all post-secondary students being cut off, a representative for the BC Federation o...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0c86eea64a8b90d7ebcb7fd3c5c1eb1959e2efbde6b55ae623f7631e67905445.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/concern-grows-over-bc-government-cutting-off-student-loans-federation-13095872",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Government workers in Yukon vote against tentative collective agreement",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1995,
+    "buzzScore": 80,
+    "summary": "WHITEHORSE — Unionized employees with the Yukon government have rejected a tentative collective agreement....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/eee4135c4d3dbb82e0d9ca85c67a7dc397a81b0718e763603bfe8a1b72ceded2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/government-workers-in-yukon-vote-against-tentative-collective-agreement-13096883",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Four accessory charges now attached to homeless camp murder case",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1978,
+    "buzzScore": 86,
+    "summary": "Tyler Last, 41, was arrested in Saskatchewan earlier this week and charged as an accessory in the 2025 death of William 'Blake' Robinson...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/barrie-police-service/08262025cheesequayrobinsoncomp2.jpg;w=960",
+    "url": "https://www.barrietoday.com/court/four-accessory-charges-now-attached-to-homeless-camp-murder-case-13096640",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "OPP lay 19 charges in Midland, Penetanguishene property crime investigation",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1960,
+    "buzzScore": 97,
+    "summary": "A 27-year-old Penetanguishene man is facing 19 charges following an investigation into a series of property crimes in his hometown and in Midland....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/opp-19-charges-midland-penetanguishene-property-crimes/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "(Update) Fire at Barrie duplex is not considered suspicious: police",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1959,
+    "buzzScore": 82,
+    "summary": "Barrie police say a fire at a Codrington Street duplex is not considered suspicious....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/three-alarm-fire-barrie-home-codrington-street/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "The Glorious Sons to headline Barrie’s NYE Celebration",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1958,
+    "buzzScore": 80,
+    "summary": "Everything is Alright this New Year's Eve....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/glorious-sons-headlining-barrie-nye26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Pedestrian struck by vehicle in Barrie suffers serious injuries",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1957,
+    "buzzScore": 87,
+    "summary": "Barrie police are investigating a collision involving an 82-year-old pedestrian and a vehicle....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/essa-road-closed-pedestrian-struck-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "50 Stocking Stuffer Ideas for Everyone on Your List",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1956,
+    "buzzScore": 84,
+    "summary": "The stocking is the best part of Christmas morning, and the hardest part of Christmas shopping....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/stocking-stuffer-ideas/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Significant dip in Barrie's unemployment rate; national rate drops amid November job gains: StatCan",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1955,
+    "buzzScore": 81,
+    "summary": "Statistics Canada says the labour market rebounded in November after a three-month stretch of job losses....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-unemployment-rate-drops-national-job-growth-november-2026/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "Ticketmaster reveals how it helps event organizers set dynamic prices",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1938,
+    "buzzScore": 84,
+    "summary": "A company official told MPs it allows for dynamic pricing on its platform, but does not engage in algorithmic pricing...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/cp175912504.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/ticketmaster-reveals-how-it-helps-event-organizers-set-dynamic-prices-13086638",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Neighbours, farmers press DND for answers on controversial radar site",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1918,
+    "buzzScore": 95,
+    "summary": "Department of National Defence says site preparation underway; construction expected throughout 2027 and 2028, followed by radar equipment installation in 2029...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/government/federal/20261201radarsiteupdate.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/neighbours-farmers-press-dnd-for-answers-on-controversial-radar-site-13094597",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Data centre moratorium coming to Toronto city council",
     "category": "News",
     "source": "MidlandToday",
@@ -141,96 +411,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "(Update) Fire at Barrie duplex is not considered suspicious: police",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1960,
-    "buzzScore": 89,
-    "summary": "Barrie police say a fire at a Codrington Street duplex is not considered suspicious....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/three-alarm-fire-barrie-home-codrington-street/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "The Glorious Sons to headline Barrie’s NYE Celebration",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1959,
-    "buzzScore": 81,
-    "summary": "Everything is Alright this New Year's Eve....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/glorious-sons-headlining-barrie-nye26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Pedestrian struck by vehicle in Barrie suffers serious injuries",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1958,
-    "buzzScore": 86,
-    "summary": "Barrie police are investigating a collision involving an 82-year-old pedestrian and a vehicle....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/essa-road-closed-pedestrian-struck-barrie/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "50 Stocking Stuffer Ideas for Everyone on Your List",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1957,
-    "buzzScore": 90,
-    "summary": "The stocking is the best part of Christmas morning, and the hardest part of Christmas shopping....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/stocking-stuffer-ideas/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Significant dip in Barrie's unemployment rate; national rate drops amid November job gains: StatCan",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1956,
-    "buzzScore": 89,
-    "summary": "Statistics Canada says the labour market rebounded in November after a three-month stretch of job losses....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-unemployment-rate-drops-national-job-growth-november-2026/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
