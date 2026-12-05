@@ -1,6 +1,222 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 2000,
+    "buzzScore": 87,
+    "summary": "BANJUL, Gambia (AP) — Gambians began voting Saturday, dropping marbles into metal drums to choose a president....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cb74389252b956051911d6301e93b5830dfa0906bd7e4e4af6b134121f7cd76a.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/gambians-vote-with-marbles-for-the-next-president-with-incumbent-barrow-seeking-a-3rd-term-13097386",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1999,
+    "buzzScore": 93,
+    "summary": "ISLAMABAD (AP) — Four civilians and a member of Pakistan’s security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan , a top Pakistani government offic...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ca01649387557c5bfde61e987d976a02ab98f2948b991cae5b2e13d10caa7012.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage-13097319",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1998,
+    "buzzScore": 80,
+    "summary": "WASHINGTON (AP) — President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4a92e17464f5de83d90720aa38f20fe1f8f382f1597db08ee15fb21f21db9af3.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary-13097273",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "ICE officer shoots man near a San Antonio strip mall",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1997,
+    "buzzScore": 97,
+    "summary": "SAN ANTONIO (AP) — An ICE officer shot a man after a traffic stop Friday near a San Antonio strip mall, officials said, the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he re...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/64fbe017ffec7c7950796251bd7641936de69f3af72f36e50b07322b5a984eec.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/ice-officer-shoots-man-near-a-san-antonio-strip-mall-13096432",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Trump renames California national forest after John Wayne days after airport removal",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1996,
+    "buzzScore": 89,
+    "summary": "SIMI VALLEY, Calif. (AP) — President Donald Trump signed an executive order Friday renaming a national forest in Southern California to honor John Wayne, days after the late actor's name was removed from an airport in the state....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/df97d446d07c594171bebfd52ddb28577ab98720743116cce336000d6ac093d1.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal-13097095",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Talk to represent Canada at Eurovision, wants to &#39;show the world what we&#39;re made of&#39;",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1995,
+    "buzzScore": 96,
+    "summary": "OTTAWA — Ottawa pop-rocker Talk will represent Canada at the 2027 Eurovision Song Contest. Chéli Sauvé-Castonguay, a CBC host, announced the news during a concert in the singer-songwriter's hometown....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f9cdd69e38836fa81078d2dc6555b8b8f2d2506cd1fdc71a2a53685932a0ce96.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of-13097217",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "How moneymaxxing can help you manage your finances",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1960,
+    "buzzScore": 86,
+    "summary": "Social media trends can often be bad for your budget....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/moneymaxxing-managing-personal-finance/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "(Update) Amber Alert cancelled in Ontario after girls found safe",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1959,
+    "buzzScore": 85,
+    "summary": "Police in southern Ontario have cancelled an Amber Alert for two girls after they were found safe....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/amber-alert-cancelled-ontario-girls-safe/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Barrie Mayor Alex Nuttall elected Chair of Ontario's Big City Mayors",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1958,
+    "buzzScore": 84,
+    "summary": "Barrie Mayor Alex Nuttall has been elected Chair of Ontario's Big City Mayors (OBCM), an organization representing 29 of Ontario's largest municipalities....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-mayor-alex-nuttall-elected-chair-ontario-big-city-mayors/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "What to say if a holiday meal comes with a side dish of unwelcome career questions",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1957,
+    "buzzScore": 97,
+    "summary": "Evan Reece has a few strategies for handling unwelcome questions about his career when he gathers with family....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/handling-career-questions-holiday-gatherings-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "OPP lay 19 charges in Midland, Penetanguishene property crime investigation",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1956,
+    "buzzScore": 95,
+    "summary": "A 27-year-old Penetanguishene man is facing 19 charges following an investigation into a series of property crimes in his hometown and in Midland....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/opp-19-charges-midland-penetanguishene-property-crimes/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "(Update) Fire at Barrie duplex is not considered suspicious: police",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 4",
+    "sortOrder": 1955,
+    "buzzScore": 92,
+    "summary": "Barrie police say a fire at a Codrington Street duplex is not considered suspicious....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/three-alarm-fire-barrie-home-codrington-street/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Canada, N.L. responsible for system that led to Innu kids&#39; deaths in care: Inquiry",
     "category": "News",
     "source": "MidlandToday",
@@ -123,42 +339,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "OPP lay 19 charges in Midland, Penetanguishene property crime investigation",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1960,
-    "buzzScore": 97,
-    "summary": "A 27-year-old Penetanguishene man is facing 19 charges following an investigation into a series of property crimes in his hometown and in Midland....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/opp-19-charges-midland-penetanguishene-property-crimes/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "(Update) Fire at Barrie duplex is not considered suspicious: police",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1959,
-    "buzzScore": 82,
-    "summary": "Barrie police say a fire at a Codrington Street duplex is not considered suspicious....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/three-alarm-fire-barrie-home-codrington-street/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
