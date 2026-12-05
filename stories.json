@@ -1,6 +1,384 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Another lap coming for Sunset Speedway as four shows slotted in next year",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 2000,
+    "buzzScore": 94,
+    "summary": "Owners now propose to rezone property to build gas station, convenience store, take out restaurant and self-storage facility, spokesperson says...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/sunsetsign.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/another-lap-coming-for-sunset-speedway-as-four-shows-slotted-next-year-13085700",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1999,
+    "buzzScore": 84,
+    "summary": "FORT HOOD, Texas (AP) — Former U.S. Army Maj....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/269dc4fbcd91f35b32c79958ee838322c5e9b6910475200aaf564162374c17c7.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people-13097967",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1998,
+    "buzzScore": 97,
+    "summary": "ISLAMABAD (AP) — An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Pakistan, the government said Saturday....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ca01649387557c5bfde61e987d976a02ab98f2948b991cae5b2e13d10caa7012.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages-13097319",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Montreal protesters urge Quebec government to reopen immigration program",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1997,
+    "buzzScore": 85,
+    "summary": "MONTRÉAL — Nearly 300 people gathered in Montreal on Saturday to call on Quebec's new Parti Québécois government to reopen a popular immigration program whose closure has left many immigrants facing an uncertain future in the province....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/42eb4bb3ce9f632fbee9cb82d973590d4b229b550113cae8a67c09b1d377f568.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/montreal-protesters-urge-quebec-government-to-reopen-immigration-program-13098253",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "U.S. judge orders release of Tumbler Ridge shooter&#39;s ChatGPT conversations",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1996,
+    "buzzScore": 84,
+    "summary": "A California judge has ordered communications between ChatGPT and the Tumbler Ridge shooter be made public in lawsuits filed against the creator of the artificial intelligence chatbot by victims, their families and the British Columbia gove...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/06303ec2bccea5e971c87364cb4b141c9b3500eb7373234c11694f654cdf7314.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/us-judge-orders-release-of-tumbler-ridge-shooters-chatgpt-conversations-13098082",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Local parents launch learning app that puts limits on screen time",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1995,
+    "buzzScore": 93,
+    "summary": "'We just want our kids to be exposed to as many different challenges as possible,' says co-founder of Bento Brain...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/bento-brain-breakfast-1.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/local-parents-launch-learning-app-that-puts-limits-on-screen-time-13094633",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "&#39;I decided to be happy&#39;: From homeless drug addict to life coach",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1980,
+    "buzzScore": 89,
+    "summary": "'All of the people that I started to associate with ... were, unfortunately, drug addicts. And that led to more isolation and eventually becoming homeless'...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/charity/2026-12-01-blake-tomlinson-life-coach.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/i-decided-to-be-happy-from-homeless-drug-addict-to-life-coach-13093753",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Conversion of old Orillia train station into youth centre on track (10 photos)",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1977,
+    "buzzScore": 80,
+    "summary": "'We anticipate the building to be ready for move-in by the end of the year,' official says of project that began with city's purchase of building in 2025...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/city-of-orillia/2026-11-30-council-touring-new-youth-centre.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/conversion-of-old-orillia-train-station-into-youth-centre-on-track-10-photos-13076307",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1960,
+    "buzzScore": 89,
+    "summary": "A California judge has ordered communications between ChatGPT and the Tumbler Ridge shooter be made public in lawsuits filed against the creator of the artificial intelligence chatbot by victims, their families and the British Columbia gove...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/us-judge-orders-release-tumbler-ridge-shooter-chatgpt-conversations/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Why the digital locks protecting modern life may not hold forever",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1959,
+    "buzzScore": 80,
+    "summary": "It’s time to put a new lock on the digital door....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/online-file-decryption-warning-signs/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "SMDHU launches free text messaging service for new and expectant parents",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1958,
+    "buzzScore": 85,
+    "summary": "The Simcoe Muskoka District Health Unit (SMDHU) has partnered with SmartParent to offer expectant parents and parents of babies under one year old free, evidence-based parenting information delivered directly to their phones through tailore...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/smdhu-text-messging-service-expectant-parents/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "REMINDER: Barrie Public Library hosting annual Local Author Book Market Saturday",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1957,
+    "buzzScore": 93,
+    "summary": "The Barrie Public Library is excited to welcome the community to connect with local authors during our annual Local Author Book Market, happening at the Downtown Branch (60 Worsley St) on Saturday, Dec....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-library-local-author-book-market-december-5/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Ottawa tossed out targets measuring climate success — here's what it's doing instead",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1956,
+    "buzzScore": 80,
+    "summary": "When Prime Minister Mark Carney conceded Thursday that Canada was no longer going to meet its climate targets submitted under the UN climate agreement five years ago, it marked a formal shift in how Canada plans to measure the success of it...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-new-climate-success-measurements/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "How jigsaw puzzles can help you de-stress, focus and even socialize",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1955,
+    "buzzScore": 96,
+    "summary": "When he was young, Nicholas Ebelhack would complete jigsaw puzzles on a card table in his bedroom before catching his school bus....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/jigsaw-puzzles-destressing-tool-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "SPCA Home for the Holidays campaign seeks adopters, foster homes",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1938,
+    "buzzScore": 92,
+    "summary": "'Whether you adopt, foster or donate, you can help make the holidays brighter for animals who need us,' York Region Animal Centre manager says...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/animals/20261202-img_4363.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/spca-home-for-the-holidays-campaign-seeks-adopters-foster-homes-13088054",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Man with replica gun shot by Toronto police in city&#39;s northwest, watchdog says",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1935,
+    "buzzScore": 84,
+    "summary": "TORONTO — Toronto police officers responding to reports of a man with a gun in the city's northwest shot a 24-year-old man at least once early Saturday morning, Ontario's police watchdog said Two officers were dispatched to the area of Shep...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/ontario-news/man-with-replica-gun-shot-by-toronto-police-in-citys-northwest-watchdog-says-13097614",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "&#39;Aging well happens together&#39;: Seniors get help to embrace technology",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1920,
+    "buzzScore": 82,
+    "summary": "Three women have become founding members of Techie Nesters' local chapter, which combines technology guidance, social activities and member-to-member assistance...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/20261118_171402893.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/aging-well-happens-together-seniors-get-help-to-embrace-technology-13091249",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Blue Line names South Simcoe police cruisers best dressed in Canada",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1917,
+    "buzzScore": 90,
+    "summary": "‘Tremendous honour’ reflects local police pride in communities they serve, says fleet coordinator...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/2024-10-23hybridsmo001.JPG;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/blue-line-names-south-simcoe-police-cruisers-best-dressed-in-canada-13094049",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "High-scoring brothers combine to help stop Ice Llamas&#39; unbeaten run",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1916,
+    "buzzScore": 89,
+    "summary": "Jacob Hammill records a four-point performance, while Lauren Tanner delivers a highlight-reel goal as the Knights erase a three-goal deficit in Orillia hockey action...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/orilliahockey-12-5-26-8.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/high-scoring-brothers-combine-to-help-stop-ice-llamas-unbeaten-run-13098112",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Tobacco, marijuana, cellphones seized at Beaver Creek",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1915,
+    "buzzScore": 94,
+    "summary": "More than $100,000 in contraband and unauthorized items were seized at the Gravenhurst prison, say officials...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/police/seized-items/2026-12-05-beaver-creek-contraband.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/tobacco-marijuana-cellphones-seized-at-beaver-creek-13098173",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "Simcoe County parents launch learning app that puts limits on screen time",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1900,
+    "buzzScore": 89,
+    "summary": "'We just want our kids to be exposed to as many different challenges as possible,' says co-founder of Bento Brain that aims to bring families together through daily learning...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/bento-brain-breakfast-1.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/simcoe-county-parents-launch-learning-app-that-puts-limits-on-screen-time-13095245",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Pakistan says all attackers are dead in mining camp attack in which 8 hostages died",
     "category": "News",
     "source": "MidlandToday",
@@ -159,78 +537,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "SMDHU launches free text messaging service for new and expectant parents",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1960,
-    "buzzScore": 83,
-    "summary": "The Simcoe Muskoka District Health Unit (SMDHU) has partnered with SmartParent to offer expectant parents and parents of babies under one year old free, evidence-based parenting information delivered directly to their phones through tailore...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/smdhu-text-messging-service-expectant-parents/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "REMINDER: Barrie Public Library hosting annual Local Author Book Market Saturday",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1959,
-    "buzzScore": 83,
-    "summary": "The Barrie Public Library is excited to welcome the community to connect with local authors during our annual Local Author Book Market, happening at the Downtown Branch (60 Worsley St) on Saturday, Dec....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-library-local-author-book-market-december-5/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Ottawa tossed out targets measuring climate success — here's what it's doing instead",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1958,
-    "buzzScore": 96,
-    "summary": "When Prime Minister Mark Carney conceded Thursday that Canada was no longer going to meet its climate targets submitted under the UN climate agreement five years ago, it marked a formal shift in how Canada plans to measure the success of it...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canada-new-climate-success-measurements/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "How jigsaw puzzles can help you de-stress, focus and even socialize",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1957,
-    "buzzScore": 82,
-    "summary": "When he was young, Nicholas Ebelhack would complete jigsaw puzzles on a card table in his bedroom before catching his school bus....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/jigsaw-puzzles-destressing-tool-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -1005,24 +1311,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-1",
-    "title": "Blue Line names South Simcoe police cruisers best dressed in Canada",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 4",
-    "sortOrder": 1939,
-    "buzzScore": 97,
-    "summary": "‘Tremendous honour’ reflects local police pride in communities they serve, says fleet coordinator...",
-    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/2024-10-23hybridsmo001.JPG;w=960",
-    "url": "https://www.innisfiltoday.ca/police-beat/blue-line-names-south-simcoe-police-cruisers-best-dressed-in-canada-13093793",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
