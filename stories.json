@@ -1,6 +1,330 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "BEYOND LOCAL: &#39;Getting unstuck&#39;: Author releases children&#39;s book about believing in yourself",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 2000,
+    "buzzScore": 80,
+    "summary": "Emily Gets Unstuck, Mabee’s third self-published children’s book, is the first instalment in a planned five-book series...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/people/2026-11-27-denise.png;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/beyond-local-getting-unstuck-author-releases-childrens-book-about-believing-in-yourself-13094824",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Israeli strike kills Hamas&#39; military chief in Gaza",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1999,
+    "buzzScore": 80,
+    "summary": "GAZA CITY, Gaza Strip (AP) — An Israeli airstrike killed Hamas' military chief early Sunday in the Gaza Strip , Israel and Hamas said....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/11c456aee3e1893e3f4310d1bad10d8324058a70e869a7a4feafdcefc1947123.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/israeli-strike-kills-hamas-military-chief-in-gaza-13098762",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Senate Democratic leader Chuck Schumer won&#39;t run in 2028, ending a career that&#39;s shaped his party",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1998,
+    "buzzScore": 87,
+    "summary": "WASHINGTON (AP) — New York Sen. Chuck Schumer , after fending off a bid to oust him as the Democratic leader , will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b1f6e806eef1fbffa38e59d6a1f7680ddbb9831d40bf2d5d54eb0debbf5b2148.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/senate-democratic-leader-chuck-schumer-wont-run-in-2028-ending-a-career-thats-shaped-his-party-13098747",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "COLUMN: Band tribute shows past times shouldn&#39;t be forgotten",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1997,
+    "buzzScore": 80,
+    "summary": "Massey Hall is a few thousand kilometres from where The Band ended, but only a few hundred metres from where they started....",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/lw50-5.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/column-band-tribute-shows-past-times-shouldnt-be-forgotten-13077851",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1996,
+    "buzzScore": 97,
+    "summary": "ABUJA, Nigeria (AP) — At least 72 people were killed when gunmen carried out simultaneous attacks on civilians in north-central Nigeria, rights group Amnesty International Nigeria and a local organisation said on Saturday evening....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria-13098763",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Police use of GTA VI trend highlights broader issue with forces&#39; social media: expert",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1995,
+    "buzzScore": 92,
+    "summary": "Some Canadian police services have jumped on a viral online trend referencing the new \"Grand Theft Auto VI\" video game, a move one expert says trivializes the real-world consequences of militarized policing and violence on various communiti...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/207d634eb40f940f869c06dcf01eda7261721140957e4ed01257202e71978c76.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/police-use-of-gta-vi-trend-highlights-broader-issue-with-forces-social-media-expert-13098752",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "LETTER: MP says comments about accountability, not ‘gutter politics’",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1980,
+    "buzzScore": 80,
+    "summary": "Responding to previous letter, John Brassard argues Canadians deserve transparency about the envoy's mandate, international engagements, taxpayer-funded resources and potential conflicts of interest...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/federal/03292025johnbrassard2025.jpg;w=960",
+    "url": "https://www.barrietoday.com/letters-to-the-editor/letter-mp-says-comments-about-accountability-not-gutter-politics-13097940",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "COLUMN: Christmas cheer — sometimes too much — long defined school concerts",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1977,
+    "buzzScore": 81,
+    "summary": "Teacher's 1938 Christmas concert became unforgettable after homemade dandelion wine prompted a greeting wildly out of character...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/columns/20261126-postcard-memories-bradford1.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/column-christmas-cheer-sometimes-too-much-long-defined-school-concerts-13082032",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Colts let two-goal third-period lead slip away in 7-6 OT loss in Ottawa",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1960,
+    "buzzScore": 95,
+    "summary": "The Barrie Colts couldn’t finish what they started in Ottawa on Saturday afternoon, and while they still salvaged a point, it was small consolation for head coach Dylan Smoskowitz....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-blow-lead-overtime-loss-67s-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "How to protect personal digital information amid AI warnings and online outages",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1959,
+    "buzzScore": 87,
+    "summary": "Warnings about artificial intelligence’s threat to circumvent encryption serve as a fresh reminder to tighten your personal digital security....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/protecting-digital-information-tech-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Canadian mathematician finds Beatles' songwriting styles converged over time",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1958,
+    "buzzScore": 93,
+    "summary": "A Halifax university professor and Beatlemaniac has literally done the math to reveal how the songwriting styles of John Lennon and Paul McCartney included increasingly similar elements in the Fab Four’s first seven albums....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-math-beatles-songwriting-styles-converged/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1957,
+    "buzzScore": 95,
+    "summary": "A California judge has ordered communications between ChatGPT and the Tumbler Ridge shooter be made public in lawsuits filed against the creator of the artificial intelligence chatbot by victims, their families and the British Columbia gove...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/us-judge-orders-release-tumbler-ridge-shooter-chatgpt-conversations/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Why the digital locks protecting modern life may not hold forever",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "It’s time to put a new lock on the digital door....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/online-file-decryption-warning-signs/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "SMDHU launches free text messaging service for new and expectant parents",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 5",
+    "sortOrder": 1955,
+    "buzzScore": 82,
+    "summary": "The Simcoe Muskoka District Health Unit (SMDHU) has partnered with SmartParent to offer expectant parents and parents of babies under one year old free, evidence-based parenting information delivered directly to their phones through tailore...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/smdhu-text-messging-service-expectant-parents/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "New Tecumseth Memorial Run/Walk surpasses $87K for hospital foundation",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1938,
+    "buzzScore": 80,
+    "summary": "'For seven years, this event has demonstrated the incredible impact that can be made when people come together for a common cause,' Stevenson Memorial Hospital Foundation official says...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/charity/20261202-new-tec-run-smhf.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/new-tecumseth-memorial-runwalk-surpasses-87k-for-hospital-foundation-13084017",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Spy agency employees complained to ombudsperson about open disrespect, harassment",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1935,
+    "buzzScore": 93,
+    "summary": "OTTAWA — Canadian Security Intelligence Service employees reported \"systemic issues rooted in unprofessional conduct,\" including open disrespect and dismissive communication that at times escalated to harassment or discrimination, says a ne...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e90c7fe60e3ad51f19657345c836fbfd7fe38fd2ea87833e69cedb123f550543.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/national-news/spy-agency-employees-complained-to-ombudsperson-about-open-disrespect-harassment-13098751",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "LETTER: Public deserves say on decisions affecting Lake Simcoe",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1920,
+    "buzzScore": 95,
+    "summary": "'People deserve a chance to speak while their input can still influence the decision,' letter writer says of Bill 140...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/environment/2022-10-08-lakesimcoesatelliteview.jpg;w=960",
+    "url": "https://www.orilliamatters.com/letters-to-the-editor/letter-public-deserves-say-on-decisions-affecting-lake-simcoe-13095389",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Report recommends more employment land at Hwy.&#160;400, Forbes Rd.",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1917,
+    "buzzScore": 80,
+    "summary": "As new council gets up to speed on development, consultant's land-needs assessment concluded township was short 200 acres of employment land...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/employmnet-land.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/report-recommends-more-employment-land-at-hwy-400-forbes-rd-13094594",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Santa Claus brings Christmas cheer to Coldwater (21 photos)",
     "category": "News",
     "source": "MidlandToday",
@@ -159,96 +483,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "How to protect personal digital information amid AI warnings and online outages",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1960,
-    "buzzScore": 95,
-    "summary": "Warnings about artificial intelligence’s threat to circumvent encryption serve as a fresh reminder to tighten your personal digital security....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/protecting-digital-information-tech-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Canadian mathematician finds Beatles' songwriting styles converged over time",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1959,
-    "buzzScore": 89,
-    "summary": "A Halifax university professor and Beatlemaniac has literally done the math to reveal how the songwriting styles of John Lennon and Paul McCartney included increasingly similar elements in the Fab Four’s first seven albums....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-math-beatles-songwriting-styles-converged/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1958,
-    "buzzScore": 96,
-    "summary": "A California judge has ordered communications between ChatGPT and the Tumbler Ridge shooter be made public in lawsuits filed against the creator of the artificial intelligence chatbot by victims, their families and the British Columbia gove...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/us-judge-orders-release-tumbler-ridge-shooter-chatgpt-conversations/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Why the digital locks protecting modern life may not hold forever",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1957,
-    "buzzScore": 92,
-    "summary": "It’s time to put a new lock on the digital door....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/online-file-decryption-warning-signs/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "SMDHU launches free text messaging service for new and expectant parents",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1956,
-    "buzzScore": 91,
-    "summary": "The Simcoe Muskoka District Health Unit (SMDHU) has partnered with SmartParent to offer expectant parents and parents of babies under one year old free, evidence-based parenting information delivered directly to their phones through tailore...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/smdhu-text-messging-service-expectant-parents/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
