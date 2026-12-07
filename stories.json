@@ -1,14 +1,50 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "BEYOND LOCAL: &#39;This is my time&#39;: Ontario boy makes motocross history in Florida",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 2000,
+    "buzzScore": 95,
+    "summary": "Living with Usher syndrome, Kolton Love is chasing his dream of becoming a professional motocross rider after winning at one of North America's biggest amateur events...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/koltonlove-12-1-26-2.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/beyond-local-this-is-my-time-ontario-boy-makes-motocross-history-in-florida-13094816",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Beams of light illuminate Montreal sky on 37th anniversary of Polytechnique massacre",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1999,
+    "buzzScore": 95,
+    "summary": "MONTRÉAL — Beneath beams of light illuminating the Montreal night sky Sunday, Nathalie Provost, a survivor of the 1989 Polytechnique massacre and longtime gun-control advocate, embraced former prime minister Justin Trudeau....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e906f9725c598a28b17bc099cb0f5a7bcff64aba3769183b3396cf7a5933babd.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/beams-of-light-illuminate-montreal-sky-on-37th-anniversary-of-polytechnique-massacre-13099300",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
     "title": "Israel&#39;s Eisenkot says he has formed a new government for parliament approval",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 2000,
-    "buzzScore": 95,
-    "summary": "JERUSALEM (AP) — Israeli opposition leader Gadi Eisenkot said Sunday he has formed a new government for parliament approval, a significant step toward his coalition's goal to unseat Benjamin Netanyahu , the longest-serving prime minister in...",
+    "timestamp": "Dec 7",
+    "sortOrder": 1998,
+    "buzzScore": 84,
+    "summary": "JERUSALEM (AP) — Israeli opposition leader Gadi Eisenkot said Sunday he has formed a new government for parliament's approval, a significant step toward his coalition's goal to unseat Benjamin Netanyahu , the longest-serving prime minister ...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/35a49cb32b6475a1fdf72097fdce0a1bb05984a40913ef7d84fd2f3c1c1c2468.jpg;w=960",
     "url": "https://www.midlandtoday.ca/world-news/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval-13099385",
     "tags": [
@@ -18,13 +54,31 @@
     ]
   },
   {
-    "id": "midlandtoday-1",
+    "id": "midlandtoday-3",
+    "title": "Conservative voters in Brantford torn in crucial test for the party",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1997,
+    "buzzScore": 95,
+    "summary": "Brantford voters tell The Trillium what matters to them in Monday’s high-stakes federal byelection...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/whatsapp-image-2026-12-06-at-42222-pm.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/the-trillium/conservative-voters-in-brantford-torn-in-crucial-test-for-the-party-13099741",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
     "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 6",
-    "sortOrder": 1999,
+    "sortOrder": 1996,
     "buzzScore": 80,
     "summary": "The U.S. military said Sunday that an F-16 fighter jet went down in the Middle East two days ago after “incorrect targeting” by another American aircraft and that the pilot made an emergency ejection. U.S....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d34c80b83bb09055108729da7e1f095ae711ee599c17a5eeb985ad109c710645.jpg;w=960",
@@ -36,14 +90,14 @@
     ]
   },
   {
-    "id": "midlandtoday-2",
+    "id": "midlandtoday-5",
     "title": "Canadian man missing for days in Latvia found dead in Riga canal: state police",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 6",
-    "sortOrder": 1998,
-    "buzzScore": 97,
+    "sortOrder": 1995,
+    "buzzScore": 85,
     "summary": "Latvia's state police said a Canadian citizen who went missing in the country's capital last week was found dead in a city canal on Sunday....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a9356064a147f0c1f08e09967ac75909ae5fe1fa448fc7d98ae2e062f800ec1e.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/canadian-man-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police-13099243",
@@ -51,6 +105,276 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Midhurst tree-lighting tradition brings community together",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1980,
+    "buzzScore": 92,
+    "summary": "Despite light rain, residents gathered at Spence Avenue outdoor rink and pavilion for tonight's eighth annual Midhurst Community Tree Lighting...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12062026ncmidhursttreelighting11.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/midhurst-tree-lighting-tradition-brings-community-together-for-the-holidays-13099742",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Truck used in smash-and-grab robbery at Bayfield St. jewelry store",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1977,
+    "buzzScore": 83,
+    "summary": "Thieves reportedly smashed a U-Haul truck through the window at D.C. Taylor Jewellers in city’s north end before making off with unspecified quantity of merchandise, say police...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/barrie-police-service/20261206dctaylorscrop.jpg;w=960",
+    "url": "https://www.barrietoday.com/police-beat/barrie-police-investigating-smash-and-grab-robbery-at-bayfield-street-jewelry-store-13099819",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "Former Barrie woman among opposition to proposed data centre",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1976,
+    "buzzScore": 85,
+    "summary": "'I changed my whole life to move here because I was having health issues with living in the city,' says Jacqueline Lovely Perras, who relocated to Atikokan in northern Ontario...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/environment/20261202truenorthsustainableinfrastructure.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/former-barrie-woman-among-opposition-to-proposed-data-centre-13083598",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "(Update) Barrie jewellery store robbed after U-Haul truck smashes through front window",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1960,
+    "buzzScore": 93,
+    "summary": "Barrie police are investigating a robbery at a jewellery store after a U-Haul truck was used to smash through the front window of the business Sunday afternoon....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-jewellery-store-robbery-uhaul-truck/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Baycats sign pitcher Geronimo, list Vasquez as inactive",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1959,
+    "buzzScore": 95,
+    "summary": "The Barrie Baycats are adding another recent MLB-affiliated arm....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/baycats-sign-geronimo-vasquez-inactive/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "From seedling to living room: Adjala-Tosorontio Christmas tree producer facing rising costs and climate challenges",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1958,
+    "buzzScore": 81,
+    "summary": "For many families, picking out a Christmas tree is a holiday tradition....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-tree-growth-challenges-somerville-nurseries/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Colts let two-goal third-period lead slip away in 7-6 OT loss in Ottawa",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1957,
+    "buzzScore": 89,
+    "summary": "The Barrie Colts couldn’t finish what they started in Ottawa on Saturday afternoon, and while they still salvaged a point, it was small consolation for head coach Dylan Smoskowitz....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-blow-lead-overtime-loss-67s-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "How to protect personal digital information amid AI warnings and online outages",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1956,
+    "buzzScore": 85,
+    "summary": "Warnings about artificial intelligence’s threat to circumvent encryption serve as a fresh reminder to tighten your personal digital security....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/protecting-digital-information-tech-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Canadian mathematician finds Beatles' songwriting styles converged over time",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1955,
+    "buzzScore": 85,
+    "summary": "A Halifax university professor and Beatlemaniac has literally done the math to reveal how the songwriting styles of John Lennon and Paul McCartney included increasingly similar elements in the Fab Four’s first seven albums....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-math-beatles-songwriting-styles-converged/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "Health unit offering &#39;practical&#39; tips to new and expecting parents via text",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1937,
+    "buzzScore": 80,
+    "summary": "The messages cover topics such as feeding, sleep, development, immunization and mental health...",
+    "image": "https://www.vmcdn.ca/f/files/shared/cellphone_stock2.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/health-unit-offering-practical-tips-to-new-and-expecting-parents-via-text-13073222",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Donation to support MRI plans at Stevenson Memorial Hospital",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1935,
+    "buzzScore": 82,
+    "summary": "The Maxwell and Ruth Leroy Foundation has given $152,000 toward groundwork for a new MRI machine at Stevenson Memorial Hospital as part of its redevelopment...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/announcements/hospital-main-entrance.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/donation-to-support-mri-plans-at-stevenson-memorial-hospital-13088470",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "&#39;We can&#39;t let them die in vain&#39;: Candles illuminate a sombre night of remembrance in Orillia (8 photos)",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1919,
+    "buzzScore": 97,
+    "summary": "'We can honour the women we have lost by helping others in the future, and with the compassion and kindness we show others,' says vigil participant...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/2026-12-06-vigil-16-candles-two.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/we-cant-let-them-die-in-vain-candles-illuminate-a-sombre-night-of-remembrance-in-orillia-8-photos-13099838",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Community meal in Brechin warms hearts and bellies (8 photos)",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1917,
+    "buzzScore": 92,
+    "summary": "The Brechin Lions and the Brechin United Church hosted their second annual community meal to bring people together and raise donations for local charity...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/ramara-township/20261206_brechin_community_dinner3.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/community-meal-in-brechin-warms-hearts-and-bellies-8-photos-13099654",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "World-travelling Emsdale consultant launches Parry Sound—Muskoka Conservative nomination bid",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1915,
+    "buzzScore": 84,
+    "summary": "Charles Grin, a 29-year-old business consultant and Emsdale summer camp operations director, is seeking the post vacated by Scott Aitchison...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/2026-parry-soundmuskoka-emsdale-native-charles-grin-conservative.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/world-travelling-emsdale-consultant-launches-parry-soundmuskoka-conservative-nomination-bid-13097180",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "&#39;I decided to be happy&#39;: From homeless drug addict to life coach",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1897,
+    "buzzScore": 89,
+    "summary": "In jail for drug-related crimes, man inspired by the story of Viktor Frankl...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/charity/2026-12-01-blake-tomlinson-life-coach.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/i-decided-to-be-happy-from-homeless-drug-addict-to-life-coach-13097175",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -159,114 +483,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Baycats sign pitcher Geronimo, list Vasquez as inactive",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1959,
-    "buzzScore": 81,
-    "summary": "The Barrie Baycats are adding another recent MLB-affiliated arm....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/baycats-sign-geronimo-vasquez-inactive/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "From seedling to living room: Adjala-Tosorontio Christmas tree producer facing rising costs and climate challenges",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1958,
-    "buzzScore": 82,
-    "summary": "For many families, picking out a Christmas tree is a holiday tradition....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/christmas-tree-growth-challenges-somerville-nurseries/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Colts let two-goal third-period lead slip away in 7-6 OT loss in Ottawa",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1957,
-    "buzzScore": 84,
-    "summary": "The Barrie Colts couldn’t finish what they started in Ottawa on Saturday afternoon, and while they still salvaged a point, it was small consolation for head coach Dylan Smoskowitz....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-blow-lead-overtime-loss-67s-26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "How to protect personal digital information amid AI warnings and online outages",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1956,
-    "buzzScore": 84,
-    "summary": "Warnings about artificial intelligence’s threat to circumvent encryption serve as a fresh reminder to tighten your personal digital security....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/protecting-digital-information-tech-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Canadian mathematician finds Beatles' songwriting styles converged over time",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1955,
-    "buzzScore": 91,
-    "summary": "A Halifax university professor and Beatlemaniac has literally done the math to reveal how the songwriting styles of John Lennon and Paul McCartney included increasingly similar elements in the Fab Four’s first seven albums....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-math-beatles-songwriting-styles-converged/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-0",
-    "title": "Donation to support MRI plans at Stevenson Memorial Hospital",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1940,
-    "buzzScore": 82,
-    "summary": "The Maxwell and Ruth Leroy Foundation has given $152,000 toward groundwork for a new MRI machine at Stevenson Memorial Hospital as part of its redevelopment...",
-    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/announcements/hospital-main-entrance.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/donation-to-support-mri-plans-at-stevenson-memorial-hospital-13088470",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
@@ -731,24 +947,6 @@
     "summary": "Living with Usher syndrome, Kolton Love chasing his dream of becoming pro motocross rider after winning at one of North America's biggest amateur events...",
     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/koltonlove-12-1-26-2.jpeg;w=960",
     "url": "https://www.barrietoday.com/local-sports/this-is-my-time-local-boy-makes-motocross-history-in-florida-13082040",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrietoday-2",
-    "title": "&#39;I decided to be happy&#39;: From homeless drug addict to life coach",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1978,
-    "buzzScore": 97,
-    "summary": "'All of the people that I started to associate with ... were, unfortunately, drug addicts. And that led to more isolation and eventually becoming homeless'...",
-    "image": "https://www.vmcdn.ca/f/files/baytoday/images/charity/2026-12-01-blake-tomlinson-life-coach.jpeg;w=960",
-    "url": "https://www.barrietoday.com/local-news/i-decided-to-be-happy-from-homeless-drug-addict-to-life-coach-13093753",
     "tags": [
       "Barrie",
       "News",
