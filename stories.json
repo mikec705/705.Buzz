@@ -1,6 +1,384 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "A Gravenhurst Christmas Carol returning to Muskoka Discovery Centre",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 2000,
+    "buzzScore": 89,
+    "summary": "Performances take place on Friday, Dec. 18 and Saturday, Dec. 19...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/holidays/pexels-brett-sayles-1656564.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/a-gravenhurst-christmas-carol-returning-to-muskoka-discovery-centre-13091051",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "&#39;History made new&#39;: Conversion of old train station into youth centre on track (10 photos)",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1999,
+    "buzzScore": 82,
+    "summary": "'We anticipate the building to be ready for move-in by the end of the year,' said city official of project that began with city's purchase of building in 2025...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/city-of-orillia/2026-11-30-council-touring-new-youth-centre.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/history-made-new-conversion-of-old-train-station-into-youth-centre-on-track-10-photos-13075457",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Mortgage rates are on the move. Should you renew now, or wait?",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1998,
+    "buzzScore": 94,
+    "summary": "Picking the right time to lock in can be a nail-biter — here’s what you should know....",
+    "image": "https://www.vmcdn.ca/f/files/sootoday/spotlight-photos/true-north-mortgages/adobestock_243116533.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/spotlight/mortgage-rates-are-on-the-move-should-you-renew-now-or-wait-13092948",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Quebec premier wants concrete results from meeting with fellow premiers",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1997,
+    "buzzScore": 85,
+    "summary": "QUÉBEC — Quebec Premier Paul St-Pierre Plamondon wants Tuesday's meeting of Canada's premiers in Toronto to deliver concrete results....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/69486d6ca590c6f8b1dfc244e50abe5f1ce25ddae6167d94247febfc639c3f3f.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/quebec-premier-wants-concrete-results-from-meeting-with-fellow-premiers-13100310",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Nigerian government declares the country Ebola-free after 42 days with no new infections",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1996,
+    "buzzScore": 87,
+    "summary": "LAGOS, Nigeria (AP) — The Nigerian government declared the country Ebola-free on Monday after reaching 42 days with no new infections. Health Minister Muhammad Pate announced the milestone at an event in the capital, Abuja....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/nigerian-government-declares-the-country-ebola-free-after-42-days-with-no-new-infections-13100305",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1995,
+    "buzzScore": 94,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-18-0003-wye-marsh.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13085840",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Security measures foil robbery at north-Barrie jewelry store",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1980,
+    "buzzScore": 84,
+    "summary": "Hammer-wielding suspects caused significant damage inside D.C. Taylor Jewellers before fleeing in second vehicle without taking any merchandise, police say...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/barrie-police-service/20261206dctaylorscrop.jpg;w=960",
+    "url": "https://www.barrietoday.com/police-beat/security-measures-foil-robbery-at-north-barrie-jewelry-store-13100556",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Barrie police searching for witnesses in south-end crash",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1979,
+    "buzzScore": 81,
+    "summary": "Incident happened at Big Bay Point Road and Sandringham Drive just before 6 p.m. on Friday...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/071220261single.png;w=960",
+    "url": "https://www.barrietoday.com/police-beat/barrie-police-searching-for-witnesses-in-south-end-crash-13100459",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "COLUMN: Wild turkeys have to tame cliques, rules and pushy attitude",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1978,
+    "buzzScore": 96,
+    "summary": "Columnist turns daily bird watching into lively study of pushy hens, posturing males and one unhappy ginger cat forced to cross through the flock...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/outdoors/2026-12-04-valk-valley_turkeys-in-back-yard-hawke-20.JPG;w=960",
+    "url": "https://www.barrietoday.com/columns/outdoors/column-wild-turkeys-have-to-tame-cliques-rules-and-pushy-attitude-13094544",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Frontenacs exact their revenge, blank Colts in Limestone City",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1960,
+    "buzzScore": 87,
+    "summary": "A week after holding the Kingston Frontenacs off the scoreboard on home ice, the Barrie Colts were dealt a little payback in the Limestone City on Sunday afternoon....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-colts-lose-kingston/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Canadian slang explained: From double-double to toque",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1959,
+    "buzzScore": 82,
+    "summary": "Order a double-double in Barrie and nobody blinks.&#160; Ask for one on vacation and the person behind the counter might ask, “Double what?”&#160; If you can understand someone who says they’re grabbing a two-four from the Beer Store before...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-slang/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Barrie's December starts mild as El Niño keeps snow at bay",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1958,
+    "buzzScore": 81,
+    "summary": "Dreaming of a white Christmas?...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-december-mild-weather-el-nino-snowfall/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "(Update) Barrie jewellery store robbed after U-Haul truck smashes through front window",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1957,
+    "buzzScore": 97,
+    "summary": "Barrie police are investigating a robbery at a jewellery store after a U-Haul truck was used to smash through the front window of the business Sunday afternoon....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-jewellery-store-robbery-uhaul-truck/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Baycats sign pitcher Geronimo, list Vasquez as inactive",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "The Barrie Baycats are adding another recent MLB-affiliated arm....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/baycats-sign-geronimo-vasquez-inactive/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "From seedling to living room: Adjala-Tosorontio Christmas tree producer facing rising costs and climate challenges",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 6",
+    "sortOrder": 1955,
+    "buzzScore": 86,
+    "summary": "For many families, picking out a Christmas tree is a holiday tradition....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-tree-growth-challenges-somerville-nurseries/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Truck used in smash-and-grab robbery at Barrie jewelry store",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1940,
+    "buzzScore": 86,
+    "summary": "Thieves reportedly smashed a U-Haul truck through the window at D.C. Taylor Jewellers in city’s north end before making off with unspecified quantity of merchandise, say police...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/barrie-police-service/20261206dctaylorscrop.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/barrie-police-investigating-smash-and-grab-robbery-at-bayfield-street-jewelry-store-13100588",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "&#39;Win-win opportunity&#39;: Essa, CFB Borden could join forces on sewage solution",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1938,
+    "buzzScore": 90,
+    "summary": "Officials exploring integration of military base's wastewater servicing requirements with expanded Angus wastewater treatment plant...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/borden-sign.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/win-win-opportunity-essa-cfb-borden-could-join-forces-on-sewage-solution-13091453",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Up to 80km/h winds possible through this afternoon",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1935,
+    "buzzScore": 82,
+    "summary": "Winds are expected to ease by early this evening, Environment Canada says...",
+    "image": "https://www.vmcdn.ca/f/files/shared/weather/windy-scarf-adobestock_91066.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/up-to-80kmh-winds-possible-through-this-afternoon-13100275",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "LETTER: MP says comments about accountability, not ‘gutter politics’",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1920,
+    "buzzScore": 81,
+    "summary": "Responding to previous letter, John Brassard argues Canadians deserve transparency about the envoy's mandate, international engagements, taxpayer-funded resources and potential conflicts of interest...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/federal/03292025johnbrassard2025.jpg;w=960",
+    "url": "https://www.orilliamatters.com/letters-to-the-editor/letter-mp-says-comments-about-accountability-not-gutter-politics-13099113",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "Township urges Hydro One to rethink transmission line route",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1919,
+    "buzzScore": 82,
+    "summary": "'I don’t claim to be an expert in the field, but there is (a route) option that is being overlooked here,' says local councillor; open house on tap Thursday...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/pxl_20260209_135347446.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/township-urges-hydro-one-to-rethink-transmission-line-route-13098237",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Backyard birdwatchers invited to join Orillia&#39;s annual count",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 7",
+    "sortOrder": 1916,
+    "buzzScore": 97,
+    "summary": "Bird enthusiasts can join a field patrol or submit backyard feeder observations during the Orillia Naturalists' Club's annual count...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/animals/20261205cardinalonc.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/backyard-birdwatchers-invited-to-join-orillias-annual-count-13097936",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "BEYOND LOCAL: &#39;This is my time&#39;: Ontario boy makes motocross history in Florida",
     "category": "News",
     "source": "MidlandToday",
@@ -159,60 +537,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "(Update) Barrie jewellery store robbed after U-Haul truck smashes through front window",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1960,
-    "buzzScore": 93,
-    "summary": "Barrie police are investigating a robbery at a jewellery store after a U-Haul truck was used to smash through the front window of the business Sunday afternoon....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-jewellery-store-robbery-uhaul-truck/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Baycats sign pitcher Geronimo, list Vasquez as inactive",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1959,
-    "buzzScore": 95,
-    "summary": "The Barrie Baycats are adding another recent MLB-affiliated arm....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/baycats-sign-geronimo-vasquez-inactive/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "From seedling to living room: Adjala-Tosorontio Christmas tree producer facing rising costs and climate challenges",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1958,
-    "buzzScore": 81,
-    "summary": "For many families, picking out a Christmas tree is a holiday tradition....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/christmas-tree-growth-challenges-somerville-nurseries/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -663,24 +987,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-0",
-    "title": "LETTER: MP says comments about accountability, not ‘gutter politics’",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 6",
-    "sortOrder": 1980,
-    "buzzScore": 80,
-    "summary": "Responding to previous letter, John Brassard argues Canadians deserve transparency about the envoy's mandate, international engagements, taxpayer-funded resources and potential conflicts of interest...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/federal/03292025johnbrassard2025.jpg;w=960",
-    "url": "https://www.barrietoday.com/letters-to-the-editor/letter-mp-says-comments-about-accountability-not-gutter-politics-13097940",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
@@ -2855,24 +3161,6 @@
     "summary": "BANGUI, Central African Republic (AP) — A fire broke out in a building housing migrants deported from the U.S. in the Central African Republic, injuring several inmates, residents and two lawyers said Wednesday....",
     "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
     "url": "https://www.midlandtoday.ca/world-news/at-least-7-migrants-deported-from-the-us-injured-in-central-african-republic-building-fire-13082798",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-1",
-    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 2",
-    "sortOrder": 1999,
-    "buzzScore": 92,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-14-0067-tiny-marsh-west.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13080039",
     "tags": [
       "Midland",
       "News",
