@@ -1,6 +1,330 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "CP NewsAlert: Carney government releases new foreign policy focused on economy",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 2000,
+    "buzzScore": 96,
+    "summary": "OTTAWA — Foreign Affairs Minister Anita Anand has released Canada's new foreign policy, which puts an emphasis on Canada's sovereignty and economic resilience....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0239ba4c05fb5d3a6f3fa30aa0e15841bd8a7706387e2684280a33f8e2f32ba5.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/cp-newsalert-carney-government-releases-new-foreign-policy-focused-on-economy-13110007",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1999,
+    "buzzScore": 97,
+    "summary": "JERUSALEM (AP) — Israeli opposition leader Gadi Eisenkot struck a deal Wednesday with an ultra-Orthodox party that significantly increases the odds that his bid to become prime minister succeeds....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d7b017a1745aebe9ee70a20e238d459294c483346a8915d4dcafd842af38d73e.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-become-prime-minister-13110210",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "&#39;Let&#39;s get to work&#39;: Reduced county council sworn in for new term under McIsaac",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1998,
+    "buzzScore": 86,
+    "summary": "'In this job, yes is the easy word. Every one of you knows the hardest word is no, especially to a good idea from a good person,' provincially appointed chair says in opening remarks...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/municipal/202601208mcisaacnc.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/lets-get-to-work-reduced-county-council-sworn-in-for-new-term-under-mcisaac-13107973",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Spain’s Supreme Court upholds acquittal of ex-Brazil defender Alves after sexual-assault conviction",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1997,
+    "buzzScore": 82,
+    "summary": "MADRID (AP) — Spain’s Supreme Court has upheld the acquittal of former Brazil international Dani Alves after a sexual-assault conviction in 2024....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/spains-supreme-court-upholds-acquittal-of-ex-brazil-defender-alves-after-sexual-assault-conviction-13110128",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "North Korea resumes missile tests, days after leader Kim&#39;s visit to China",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1996,
+    "buzzScore": 87,
+    "summary": "SEOUL, South Korea (AP) — North Korea launched multiple short-range ballistic missiles toward the sea on Wednesday, South Korea's military said, days after North Korean leader Kim Jong Un wrapped up his state visit to China meant to deepen ...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ec0e98d58e04ebc42f5b47ff0e2d90b7e9c9d2ecc475b25a4c99c6b2ae0ff771.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china-13109975",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "British-Iranian national charged with carrying out surveillance on UK Foreign Office staff",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1995,
+    "buzzScore": 86,
+    "summary": "LONDON (AP) — Tensions between the U.K. and Iran deepened Wednesday after a British-Iranian dual national was charged with conducting surveillance on workers at Britain's Foreign Office. The U.K....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2b7b0eb91c89cd0c16ae7c6118c206475fb4ef6a4a9a35c2ff2e0f41681d78bf.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/british-iranian-national-charged-with-carrying-out-surveillance-on-uk-foreign-office-staff-13109980",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Retired Barrie teacher guides cast through &#39;A Cookstown Christmas Carol&#39;",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1978,
+    "buzzScore": 95,
+    "summary": "Show runs Dec. 10 to 13, with performances on Thursday, Friday and Saturday evening at 7 p.m., plus Saturday and Sunday matinees at 2 p.m....",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/holidays/christmas/2026-12-04-accc.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/retired-barrie-teacher-guides-cast-through-a-cookstown-christmas-carol-13102568",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Orillia Fire Department completes transition to Next Generation 9-1-1",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1960,
+    "buzzScore": 94,
+    "summary": "The Orillia Fire Department has transitioned to the Next Generation 9-1-1 (NG9-1-1) network, a major technological upgrade designed to improve how emergency calls are processed and how information is delivered to dispatchers and first respo...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/orillia-fire-911-upgrade/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Dunlop Street West, Highway 400 ramps closing this weekend for bridge work in Barrie",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1959,
+    "buzzScore": 86,
+    "summary": "Drivers in Barrie will face significant traffic disruptions this weekend as Dunlop Street West and two Highway 400 ramps close to accommodate work on the ongoing Dunlop Street bridge replacement project....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/dunlop-street-highway-400-ramp-closures/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Pink files for divorce from Carey Hart after nearly 21 years of marriage",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1958,
+    "buzzScore": 97,
+    "summary": "Pink filed for divorce Tuesday from former pro motocross racer Carey Hart nearly 21 years after they were married....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/pink-files-for-divorce-from-carey-hart-after-nearly-21-years-of-marriage/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1957,
+    "buzzScore": 95,
+    "summary": "NEW YORK (AP) — Frank Miller, the prolific and influential comic book artist and filmmaker who was a creative force behind such hard-edged favorites as “300,” “Sin City” and “Batman: The Dark Knight Returns,” has died at age 69....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/comic-book-frank-miller/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "US film archive adds ‘9 to 5,’ ‘Coming to America’ and ‘Blair Witch Project’",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1956,
+    "buzzScore": 80,
+    "summary": "LOS ANGELES (AP) — Dolly Parton’s workplace rebellion in “9 to 5” and the found-footage horror of “The Blair Witch Project” are among 25 films selected for preservation in the National Film Registry....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/film-archive-blair-witch/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Lewis says the NDP comeback starts now after pair of byelection wins in Montreal",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 8",
+    "sortOrder": 1955,
+    "buzzScore": 81,
+    "summary": "NDP Leader Avi Lewis says his party's comeback is underway after a pair of byelection wins in Montreal — but there's still a long road ahead for the progressive party....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/avi-lewis-ndp-comeback-montreal-byelection-wins/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "Local parents launch learning app that puts limits on screen time",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1937,
+    "buzzScore": 87,
+    "summary": "'We just want our kids to be exposed to as many different challenges as possible,' says co-founder of Bento Brain that aims to bring families together through daily learning...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/bento-brain-breakfast-1.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/local-parents-launch-learning-app-that-puts-limits-on-screen-time-13094795",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Dunlop West closure will impact Hwy. 400 ramps this weekend",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1918,
+    "buzzScore": 91,
+    "summary": "Closures required for grading, paving and staging reconfiguration to bring Dunlop Street traffic onto the south half of new bridge...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/construction-projects/20260505hwy400dunlopbridgeconstructiondrone3.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/dunlop-west-closure-will-impact-hwy-400-ramps-this-weekend-13107689",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "&#39;Absolutely amazing:&#39; Big crowd shows up for menorah lighting (9 photos)",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1916,
+    "buzzScore": 80,
+    "summary": "'It’s so wonderful to see so many Orillians of such diverse backgrounds gathering and celebrating here together,' says city councillor...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/religion/2026-12-08-menorah-lighting-fredson-speaks.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/absolutely-amazing-big-crowd-shows-up-for-menorah-lighting-9-photos-13109583",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Cloud Gallery’s innovative business model drives exceptional sales and customer service",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1915,
+    "buzzScore": 85,
+    "summary": "Family art gallery surpasses expectations, ships paintings world-wide, and supports creativity in Orillia schools...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/spotlight-images/cloud-gallery/cloud-1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/spotlight/cloud-gallerys-innovative-business-model-drives-exceptional-sales-and-customer-service-13100413",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "A win worth celebrating: Collingwood Celebrity Hockey Classic raises over $140,000 for Easter Seals kids",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 9",
+    "sortOrder": 1897,
+    "buzzScore": 80,
+    "summary": "From the excitement of Draft Night to the action on the ice, local hockey enthusiasts, businesses and community members came together to make a meaningful difference for children with physical disabilities...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/spotlight-images/easter-seals/img_1811.JPG;w=960",
+    "url": "https://www.collingwoodtoday.ca/spotlight/a-win-worth-celebrating-collingwood-celebrity-hockey-classic-raises-over-140000-for-easter-seals-kids-13102739",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Filings depict Tumbler Ridge killer&#39;s ChatGPT logs, with graphic stories and advice",
     "category": "News",
     "source": "MidlandToday",
@@ -141,24 +465,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Lewis says the NDP comeback starts now after pair of byelection wins in Montreal",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 8",
-    "sortOrder": 1960,
-    "buzzScore": 86,
-    "summary": "NDP Leader Avi Lewis says his party's comeback is underway after a pair of byelection wins in Montreal — but there's still a long road ahead for the progressive party....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/avi-lewis-ndp-comeback-montreal-byelection-wins/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -2337,24 +2643,6 @@
       "Collingwood",
       "News",
       "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-5",
-    "title": "Local parents launch learning app that puts limits on screen time",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 5",
-    "sortOrder": 1995,
-    "buzzScore": 93,
-    "summary": "'We just want our kids to be exposed to as many different challenges as possible,' says co-founder of Bento Brain...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/education/bento-brain-breakfast-1.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/local-parents-launch-learning-app-that-puts-limits-on-screen-time-13094633",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
     ]
   },
   {
