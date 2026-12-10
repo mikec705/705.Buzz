@@ -1,6 +1,276 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 2000,
+    "buzzScore": 82,
+    "summary": "JERUSALEM (AP) — Gadi Eisenkot, a retired general, will be the next Israeli prime minister after winning a confidence vote in parliament to form a new government....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a9522749e0b23df706ef3e6029f1e80d535d3455d1f8cda0d5d3a0778d85c3bb.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu-13116143",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1999,
+    "buzzScore": 80,
+    "summary": "WASHINGTON (AP) — The House blocked a sweeping overhaul of college sports Thursday, most likely torpedoing a yearslong effort backed by President Donald Trump that represented Congress' best attempt yet to establish national rules governing...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e8fbecff9b9d82cf1cb0f278f93dda1277166fb10b87b2f243c3200ddd4448a8.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/house-blocks-a-bill-aiming-to-overhaul-college-sports-most-likely-dooming-the-trump-backed-effort-13118024",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Anne Carson accepts Nobel Prize in Literature at ceremony in Sweden",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1998,
+    "buzzScore": 93,
+    "summary": "Anne Carson, the Canadian poet-scholar known for eschewing convention, accepted her Nobel Prize on Thursday wearing cowboy boots with her tailcoat....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/eed14823cec3ba4dbaa3c1113229ee5a0f8463ad95ffc36ef67785d34a677e8c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/anne-carson-accepts-nobel-prize-in-literature-at-ceremony-in-sweden-13115139",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Carney says AI poses existential risk that must be managed",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1997,
+    "buzzScore": 89,
+    "summary": "OTTAWA — Prime Minister Mark Carney says artificial intelligence poses an existential risk to humanity. But he says it is possible to manage that risk....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8df835877cbe8eacb41754136abefca65e59192c4612e2d9083eb2a1e8e9022e.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/carney-says-ai-poses-existential-risk-that-must-be-managed-13118163",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "B.C. nursing students worried about future amid student loan pause",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1996,
+    "buzzScore": 93,
+    "summary": "VANCOUVER — Nursing students at a British Columbia college say the province's decision to pause student loans for all private online and hybrid post-secondary institutions is too broad and leaves them unsure whether they will be able to com...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/74f980f28cb8ce59245940762d7fbcfd45f5bbce9412e1aba5f3f91359b73f11.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-nursing-students-worried-about-future-amid-student-loan-pause-13117890",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Canada has quietly launched a full-fledged foreign spy service",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1995,
+    "buzzScore": 96,
+    "summary": "OTTAWA — Canada has quietly created a full-fledged foreign intelligence service, Prime Minister Mark Carney revealed Thursday....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/193d64b4b7950a12163d242bde6142077a81a5c968e2fe14cfe744b3c2554767.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canada-has-quietly-launched-a-full-fledged-foreign-spy-service-13116030",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Crossing the border this holiday season? Leave gifts unwrapped",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1979,
+    "buzzScore": 94,
+    "summary": "Whether you’re heading home for the holidays, visiting loved ones or enjoying a festive getaway, here are some travel tips to help you plan your trip...",
+    "image": "https://www.vmcdn.ca/f/files/sootoday/images/government/federal/cbsa/20160921-cbsa-international-brisge-ka-02.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/crossing-the-border-this-holiday-season-leave-gifts-unwrapped-13116428",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "WALDEN, Anne Elizabeth",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1976,
+    "buzzScore": 94,
+    "summary": "In Loving Memory of Anne Elizabeth Walden October 23, 1960 – December 9, 2026 It is with heavy hearts and profound sadness that we announce the peaceful passing of Anne Walden after a courageous battle with ALS, surrounded by her children....",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261210anne-waldon.png;w=960",
+    "url": "https://www.barrietoday.com/obituaries/walden-anne-elizabeth-13118092",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Canada quietly launched a new full-fledged foreign spy service",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1960,
+    "buzzScore": 93,
+    "summary": "Canada has quietly created a full-fledged foreign intelligence service, Prime Minister Mark Carney revealed Thursday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-launches-new-foreign-intelligence-spy-service-carney/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "(Updated) Girl, 16, charged in murder of Toronto musician during home invasion",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1959,
+    "buzzScore": 90,
+    "summary": "A 16-year-old girl has been charged in the fatal shooting of a Toronto musician during a home invasion last month, as police noted a troubling trend of youth being accused in such violent crimes....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/teen-charged-murder-toronto-musician-michael-eckert/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "OPP charge three drivers with stunt driving in Essa, Adjala-Tosorontio",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1958,
+    "buzzScore": 95,
+    "summary": "Three drivers have been charged with stunt driving and speeding following a traffic enforcement initiative by Nottawasaga OPP on Wednesday in Essa Township and Adjala-Tosorontio Township....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/three-drivers-charged-stunt-driving-essa-adjala-tosorontio/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "OPP from Orillia, Quinte West seize dozen guns during search warrant",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1957,
+    "buzzScore": 82,
+    "summary": "A firearms investigation by the Orillia OPP Community Street Crime Unit (CSCU) in October has resulted in charges against two suspects from Quinte West in eastern Ontario....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/orillia-opp-quinte-west-search-12-firearms-seized/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Severn Township man charged with impaired driving after rollover in Tay Township",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1956,
+    "buzzScore": 97,
+    "summary": "A 20-year-old Severn Township man is facing multiple charges following a vehicle rollover in Tay Township....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/severn-township-man-charged-impaired-driving-tay-rollover/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Lock your vehicles, say Barrie police, after owner loses smokes, sunglasses and cash in overnight theft",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1955,
+    "buzzScore": 87,
+    "summary": "Barrie Police are reminding residents to lock their vehicles after a thief was caught on home security video checking car door handles in a southwest neighbourhood....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-police-warn-thefts-unlocked-vehicles/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Three charged with stunt driving in one day: Nottawasaga OPP",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1939,
+    "buzzScore": 91,
+    "summary": "As a result of these investigations, all three drivers received an immediate 30-day driver's licence suspension, and their vehicles were impounded for 14...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/police/2026-12-10-opp-stunt.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/three-charged-with-stunt-driving-in-one-day-nottawasaga-opp-13117749",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Military counter-intelligence officer Matthew Robar pleads guilty in court martial",
     "category": "News",
     "source": "MidlandToday",
