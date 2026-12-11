@@ -1,20 +1,218 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+    "title": "Human connection on menu at B.C. caf&#233;, where customers order conversation with coffee",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
-    "timestamp": "Dec 10",
+    "timestamp": "Dec 11",
     "sortOrder": 2000,
-    "buzzScore": 82,
-    "summary": "JERUSALEM (AP) — Gadi Eisenkot, a retired general, will be the next Israeli prime minister after winning a confidence vote in parliament to form a new government....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a9522749e0b23df706ef3e6029f1e80d535d3455d1f8cda0d5d3a0778d85c3bb.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/world-news/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu-13116143",
+    "buzzScore": 88,
+    "summary": "NEW WESTMINSTER — Coffee, tea — or perhaps a conversation? A B.C. café has added chats with its staff to its menu. It’s not therapy, or counselling, it’s the thing a neighbour use to do over a fence....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/66ae0e64c0d01de0c1fab8400c998861dd182411aae12247c4c6e05bcfa02645.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/human-connection-on-menu-at-bc-cafe-where-customers-order-conversation-with-coffee-13120126",
     "tags": [
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Stellantis agrees to reverse sale of idled Ontario assembly plant, says union",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 11",
+    "sortOrder": 1999,
+    "buzzScore": 83,
+    "summary": "Stellantis has agreed not to sell its idled auto assembly plant in Brampton, Ont., ending weeks of uncertainty over its future and a dispute largely centred on protecting hundreds of workers....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/02fbebdd41efa56007be321b5f8edc10514e4e757e2392e17fae59595af1ac9e.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/stellantis-agrees-to-reverse-sale-of-idled-ontario-assembly-plant-says-union-13120064",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Deadly fire at CFB Wainwright to be investigated by public board of inquiry",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 11",
+    "sortOrder": 1998,
+    "buzzScore": 93,
+    "summary": "OTTAWA — Officials with the Defence Department and the Canadian Armed Forces are set to brief reporters today about the convening of a public board of inquiry into the deadly fire at an Alberta military base....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2da4293a18b6f917337ab5b22fbf78d482419efaec918d16d263acb72d023b67.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/deadly-fire-at-cfb-wainwright-to-be-investigated-by-public-board-of-inquiry-13120086",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Surge in last-resort trucking insurance raises safety questions, sector says",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 11",
+    "sortOrder": 1997,
+    "buzzScore": 80,
+    "summary": "Trucking groups say a last-resort insurance pool for higher-risk drivers has become a safety problem, offering a backdoor into the transport market for those with a checkered history behind the wheel....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/5593713eb348682a3a274d26f1db58a9cf84a30358629676e328e2b80634c2f4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/surge-in-last-resort-trucking-insurance-raises-safety-questions-sector-says-13120103",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "From arms deals to interference: 7 things to watch for during Modi&#39;s visit to Canada",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 11",
+    "sortOrder": 1996,
+    "buzzScore": 80,
+    "summary": "OTTAWA — Indian Prime Minister Narendra Modi makes an official visit to Toronto and Ottawa this week as he looks to finalize a trade deal with Prime Minister Mark Carney....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cd34851b28c17b586ba2bce352c8d9f1d208a3a5c8327786cb7342b7733b88d3.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada-13120087",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Thousands expected to attend rally for Indian PM Modi at Toronto&#39;s Rogers Centre",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 11",
+    "sortOrder": 1995,
+    "buzzScore": 82,
+    "summary": "TORONTO — Tens of thousands are expected to attend a rally for Indian Prime Minister Narendra Modi at Toronto's Rogers Centre today, despite strong opposition from Sikh groups and some political leaders....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cd34851b28c17b586ba2bce352c8d9f1d208a3a5c8327786cb7342b7733b88d3.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/thousands-expected-to-attend-rally-for-indian-pm-modi-at-torontos-rogers-centre-13120088",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1960,
+    "buzzScore": 92,
+    "summary": "Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations, died Thursday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/don-mclean-american-pie-singer-songwriter-dies-at-81/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1959,
+    "buzzScore": 90,
+    "summary": "Gadi Eisenkot, a retired general, became Israel's new prime minister Thursday after winning a narrow confidence vote in parliament to form a new government, sending Benjamin Netanyahu into the opposition and disbanding the most nationalist ...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/gadi-eisenkot-replaces-benjamin-netanyahu-israel-prime-minister/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Innisfil raises over $57,000 in 12 years of giving through the 'Scrooge the Ticket' campaign",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1958,
+    "buzzScore": 81,
+    "summary": "The Town of Innisfil is excited to announce that this year’s ‘Scrooge the Ticket’ campaign raised $7570....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/innisfil-scrooge-the-ticket-campaign-raises-7570/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Orillia OPP lay 24 charges during distracted driving blitz",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1957,
+    "buzzScore": 93,
+    "summary": "Orillia OPP laid 24 charges during a distracted driving enforcement blitz on Wednesday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/orillia-opp-distracted-driving-blitz-24-charges/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Canada quietly launched a new full-fledged foreign spy service",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1956,
+    "buzzScore": 81,
+    "summary": "Canada has quietly created a full-fledged foreign intelligence service, Prime Minister Mark Carney revealed Thursday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-launches-new-foreign-intelligence-spy-service-carney/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "(Updated) Girl, 16, charged in murder of Toronto musician during home invasion",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 10",
+    "sortOrder": 1955,
+    "buzzScore": 85,
+    "summary": "A 16-year-old girl has been charged in the fatal shooting of a Toronto musician during a home invasion last month, as police noted a troubling trend of youth being accused in such violent crimes....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/teen-charged-murder-toronto-musician-michael-eckert/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
     ]
   },
   {
@@ -141,42 +339,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Canada quietly launched a new full-fledged foreign spy service",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 10",
-    "sortOrder": 1960,
-    "buzzScore": 93,
-    "summary": "Canada has quietly created a full-fledged foreign intelligence service, Prime Minister Mark Carney revealed Thursday....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canada-launches-new-foreign-intelligence-spy-service-carney/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "(Updated) Girl, 16, charged in murder of Toronto musician during home invasion",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 10",
-    "sortOrder": 1959,
-    "buzzScore": 90,
-    "summary": "A 16-year-old girl has been charged in the fatal shooting of a Toronto musician during a home invasion last month, as police noted a troubling trend of youth being accused in such violent crimes....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/teen-charged-murder-toronto-musician-michael-eckert/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
