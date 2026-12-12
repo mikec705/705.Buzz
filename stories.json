@@ -1,6 +1,402 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Ontario&#39;s consumption site buffer deemed unconstitutional, province to appeal",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 2000,
+    "buzzScore": 88,
+    "summary": "An Ontario judge has declared the province’s ban on supervised consumption sites that are within 200 metres of schools and daycares to be unconstitutional....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3b134b873effbf8d5b9071cbeb1adcdb7ca5798b1b0156897134f435a72ad59d.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/ontarios-consumption-site-buffer-deemed-unconstitutional-province-to-appeal-13124937",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1999,
+    "buzzScore": 97,
+    "summary": "BELGRADE, Serbia (AP) — A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,770, ripping through houses and forcing evacuations....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9261298a30c6cc8dab5251c9574e5bb87578416708b310ede630b607973c55e9.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-more-than-1770-13124563",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Indian Prime Minister Narendra Modi set to visit Parliament Hill, Rideau Hall today",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1998,
+    "buzzScore": 85,
+    "summary": "OTTAWA — Indian Prime Minister Narendra Modi has arrived in Ottawa for an official visit that will bring him to the most important rooms in the capital....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4e824ebd6ee2a62e7d143386594b3028cdd201b1d5cef518a3e4a656aa49b6b2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today-13124672",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Midland Curling Club launches Six Week Ice Fling league",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1997,
+    "buzzScore": 92,
+    "summary": "'Winter can be long, and having something fun in your schedule can help make the winter blues slide away,' club manager says...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/events/20230217-midland-curling-club.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/midland-curling-club-launches-six-week-ice-fling-league-13058453",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Even the world’s healthiest kids scroll",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1996,
+    "buzzScore": 80,
+    "summary": "A study of more than half a million teens shows well-adjusted kids sleep, exercise — and spend some time glued to their devices...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/bg1226-ft-rinaldi-phone-excerpt01.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/even-the-worlds-healthiest-kids-scroll-13124549",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Teacher&#39;s murals spark creativity, conversations about Indigenous culture",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1995,
+    "buzzScore": 90,
+    "summary": "'It was amazing because it really did what I was hoping for it to do,' says Barrie teacher Rana Halwani...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12052026ranahalwani3.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/teachers-murals-spark-creativity-conversations-about-indigenous-culture-13120595",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "THORNHILL, Dianne",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1980,
+    "buzzScore": 92,
+    "summary": "Passed away peacefully on Monday, December 7th, 2026, in Barrie at the age of 85 years...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/diane-thornhill.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/thornhill-dianne-13125072",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Barrie considering municipal services corporation for water, sewer",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1979,
+    "buzzScore": 80,
+    "summary": "‘We have to provide clean drinking water and this is not privatization of water in any way, shape or form,’ says Barrie's deputy mayor...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/11022022ncbarriewatertreatmentplant2.JPG;w=960",
+    "url": "https://www.barrietoday.com/local-news/barrie-considering-municipal-services-corporation-for-water-sewer-13121396",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "&#39;Room for movement&#39;: Innisfil looking at 3.9% property tax bump",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1976,
+    "buzzScore": 87,
+    "summary": "Consultant will also be hired to look for efficiencies at town hall; budget to resume at Jan. 20 meeting...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-11-03-innisfil-town-hall-4.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/room-for-movement-innisfil-looking-at-39-property-tax-bump-13119475",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "From 'love contracts' to legal risks, Nvidia’s CEO saga puts a spotlight on workplace romances",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1960,
+    "buzzScore": 80,
+    "summary": "At many companies, having an intimate relationship with a subordinate can put a manager's job at risk....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/nvidia-ceo-saga-workplace-relationship-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "'A deadly serious business': What the new Canadian foreign spy service might do",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1959,
+    "buzzScore": 97,
+    "summary": "Canadians learned this week the Liberal government has quietly set up a foreign intelligence service....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/csis-foreign-spy-agency-explainer/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Buy now, pay later can spread out holiday spending, but knowing your limit is key",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1958,
+    "buzzScore": 89,
+    "summary": "Getting your friends and family something special this holiday season without footing the bill all at once can be a blessing....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/instalment-loans-holiday-spending-limits/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "What is known about AI psychosis and who is vulnerable?",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1957,
+    "buzzScore": 95,
+    "summary": "A teen’s conversations with ChatGPT in the years before she executed a mass shooting in Tumbler Ridge, B.C., lay bare a disturbing example of a technological relationship that experts say is designed to indulge, reflect, adapt and amplify t...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/tumbler-ridge-ai-psychosis-vulnerability/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety'",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1956,
+    "buzzScore": 96,
+    "summary": "Gotye sued Doechii and her record labels on Friday, alleging that he has received no payment for her sampling of his hit song “Somebody That I Used to Know,” which serves as the musical basis for her hit “Anxiety.” The lawsuit, which was fi...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/gotye-sues-doechii-10m-sampling/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "(Update) Stellantis cancels Brampton plant sale in exchange for up to $477M in government aid",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 11",
+    "sortOrder": 1955,
+    "buzzScore": 85,
+    "summary": "Stellantis has agreed not to sell its idled auto assembly plant in Brampton, Ont., to defence contractor Roshel in exchange for up to $477 million in government funding....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/stellantis-keeping-brampton-plant/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Radiothon raises &#39;powerful&#39; $75K in one day to support RVH",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1940,
+    "buzzScore": 87,
+    "summary": "'What makes Radiothon so special is seeing our community come together for something that touches all of us,' says Barrie hospital foundation official...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/health/2026-12-11-rvh-radiothon-image.png;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/radiothon-raises-powerful-75k-in-one-day-to-support-rvh-13121779",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "Festive sparkle returns to Midhurst park with Magic of Lights (16 photos)",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1938,
+    "buzzScore": 83,
+    "summary": "'On a good night, we probably have between five and eight hundred vehicles come through,' says front of house manager for event at Springwater Provincial Park...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/lghts-blue.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/festive-sparkle-returns-to-midhurst-park-with-magic-of-lights-16-photos-13120669",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "POSTCARD MEMORIES: Carpenter-farmer helped build hamlet from its earliest days",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1935,
+    "buzzScore": 95,
+    "summary": "Mahlon Srigley used woodworking skills to help construct Holly's log church in 1859 and a school the following year...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/images/columns/20261204-postcard-memories-innisfil.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/postcard-memories/postcard-memories-carpenter-farmer-helped-build-hamlet-from-its-earliest-days-13096089",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "COLUMN: Old Boys gathering helped keep &#39;Orillia Spirit&#39; alive and well",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1920,
+    "buzzScore": 89,
+    "summary": "Columnist revisits an evening of hometown pride that celebrated Orillia’s sporting, political and civic achievements while strengthening bonds among ex-pats...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/columns/david-town/2026-12-10-ymca-toronto-1923.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-old-boys-gathering-helped-keep-orillia-spirit-alive-and-well-13114823",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Crown seeks decade-long sentence for first defendant in pimp ring",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1915,
+    "buzzScore": 93,
+    "summary": "Oneil Hopkinson among four people convicted by Barrie jury on all 32 counts following 10-week trial arising from Project Chameleon investigation...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/south-simcoe-police/11032023hopkinson.jpg;w=960",
+    "url": "https://www.orilliamatters.com/court/crown-seeks-decade-long-sentence-for-first-defendant-in-pimp-ring-13123782",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "LETTER: Scrap buses and partner with UBER, suggests resident",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1897,
+    "buzzScore": 91,
+    "summary": "'There is a better way forward,' claims letter writer...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/transportation/20230417_141711.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/letters-to-the-editor/letter-scrap-buses-and-partner-with-uber-suggests-resident-13119823",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "HULTON, Ken",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 12",
+    "sortOrder": 1896,
+    "buzzScore": 91,
+    "summary": "With great sadness we share that Ken Hulton died on December 5, 2026...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/announcements/obituaries/ken-hulton.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/obituaries/hulton-ken-13124880",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Indian PM Modi praises &#39;visionary&#39; Carney at Toronto rally in kickoff to Canada visit",
     "category": "News",
     "source": "MidlandToday",
@@ -159,24 +555,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "(Update) Stellantis cancels Brampton plant sale in exchange for up to $477M in government aid",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 11",
-    "sortOrder": 1960,
-    "buzzScore": 86,
-    "summary": "Stellantis has agreed not to sell its idled auto assembly plant in Brampton, Ont., to defence contractor Roshel in exchange for up to $477 million in government funding....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/stellantis-keeping-brampton-plant/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
