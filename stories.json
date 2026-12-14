@@ -1,6 +1,294 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Penetang Kings win sixth straight game",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 2000,
+    "buzzScore": 87,
+    "summary": "Penetang battling Allison Hornets for first place in Provincial Junior Hockey League’s Carruthers Division...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/sports/20261213-brody-coe-alex-sajan-forecheck-bears-dec-4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-sports/penetang-kings-win-sixth-straight-game-13126254",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Inflation falls sharply to 2.4% in November thanks to lower gas prices",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1999,
+    "buzzScore": 96,
+    "summary": "OTTAWA — A major break for consumers at the gas pumps brought the annual rate of inflation down sharply to 2.4 per cent in November, Statistics Canada said Monday. That’s well below the 3.1 per cent recorded in October and lower than the 2....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f871a87827c4b5e534cb710ac416c9a1e34a4cd44f382242ade5a5bc9a7d51db.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices-13127254",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Olympic figure skating champion Alysa Liu is voted AP Female Athlete of the Year",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1998,
+    "buzzScore": 83,
+    "summary": "American figure skater Alysa Liu made history when she stood atop the Olympic podium last February in Milan, ending a more than two-decade drought for U.S. women in one of the marquee events of the Winter Games. She made more history on Mon...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8c51e34c0ca693694a768a9d80d90449a8b7bdc31d69ac53643f3fadc14bfa72.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/olympic-figure-skating-champion-alysa-liu-is-voted-ap-female-athlete-of-the-year-13127402",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Carney meeting one-on-one with several world leaders at G20 — but not Trump",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1997,
+    "buzzScore": 91,
+    "summary": "DORAL — Prime Minister Mark Carney has sit-down meetings scheduled with several world leaders at the G20 summit in Miami on Monday but has no plans at this point to meet one-on-one with U.S. President Donald Trump....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/95cf525ea35ad68a8cb06d2f9d82363699328aece04842c42b88284bdbb68b51.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/carney-meeting-one-on-one-with-several-world-leaders-at-g20-but-not-trump-13126977",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Israel&#39;s new government approves official inquiry into security failures around the Oct. 7 attack",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1996,
+    "buzzScore": 80,
+    "summary": "JERUSALEM (AP) — Israel’s new government on Monday unanimously approved a state commission of inquiry into the security and policy failures surrounding Hamas' Oct. 7, 2023, attack , fulfilling a major campaign pledge....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/33f4b35db8e9f258fa4bf1974ac8234b5bf7ec17396a01335b86936ea1ead968.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attack-13126995",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Here&#39;s a list of November inflation rates for selected Canadian cities",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1995,
+    "buzzScore": 96,
+    "summary": "OTTAWA — Canada's annual inflation rate was 2.4 per cent in November, Statistics Canada says....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/national-news/heres-a-list-of-november-inflation-rates-for-selected-canadian-cities-13127252",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Couple fined $2K for building structure on public land",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1980,
+    "buzzScore": 82,
+    "summary": "Judge also ordered the unauthorized 18-square-metre building to be removed from the property...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/outdoors/2025-08-15-mnr-truck.JPG;w=960",
+    "url": "https://www.barrietoday.com/court/couple-fined-2k-for-building-structure-on-public-land-13127427",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Barrie woman&#39;s story of resilience could help &#39;amplify&#39; her message",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1975,
+    "buzzScore": 93,
+    "summary": "Voting opens today for the Unstoppable Project and Candice Combdon hopes her experience resonates with area residents; winner to be featured in Rolling Stone...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/pxl_20261211_160426861.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/barrie-womans-story-of-resilience-could-help-amplify-her-message-13122862",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Merriam-Webster declares ‘agency’ its word of the year",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1959,
+    "buzzScore": 85,
+    "summary": "It was a year of AI doomsday scenarios, prompting some people to stockpile food, water and generators....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/agency-word-of-year/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Five workouts, one day: Barrie women take on gruelling fitness challenge for local shelters",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1958,
+    "buzzScore": 88,
+    "summary": "Five workouts....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/sweat-for-shelter-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "(Update) Former PM Martin remembered as generous man who paved way for modern Canada",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1957,
+    "buzzScore": 84,
+    "summary": "Paul Martin, Canada's 21st prime minister, is being remembered in death as a statesman with a sharp fiscal eye and a generous heart....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/former-pm-martin-remembered-as-generous-man-who-paved-way-for-modern-canada/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Remembering the Six Million Dollar Man: Lee Majors dies at 87",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 13",
+    "sortOrder": 1956,
+    "buzzScore": 86,
+    "summary": "&#160;Lee Majors, who as “ The Six Million Dollar Man ” and “ The Fall Guy ” was among the biggest stars in American television and pop culture in the 1970s and '80s, has died....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lee-majors-six-million-dollar-man-dies-at-87/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Colts drop fourth straight with 4-1 loss at home to Windsor",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 13",
+    "sortOrder": 1955,
+    "buzzScore": 95,
+    "summary": "The Windsor Spitfires have been one of the OHL’s top teams over the first half of the season, and they showed the Barrie Colts exactly why on Saturday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-fourth-straight-loss-spitfires-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Here&#39;s a list of November inflation rates for Canadian provinces",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1935,
+    "buzzScore": 86,
+    "summary": "OTTAWA — Canada's annual inflation rate was 2.4 per cent in November, Statistics Canada says. Here's what happened in the provinces (previous month in brackets): — Newfoundland and Labrador: 3.7 per cent (4.9) — Prince Edward Island: 4....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.innisfiltoday.ca/national-news/heres-a-list-of-november-inflation-rates-for-canadian-provinces-13127253",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "‘You belong here’: Para-athlete champions inclusion through contest",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1920,
+    "buzzScore": 89,
+    "summary": "'I feel like this is an opportunity for people with physical disabilities, with other disabilities, to be able to hear somebody speak on their behalf,' says advocate...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/pxl_20261211_160426861.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/you-belong-here-para-athlete-champions-inclusion-through-contest-13125545",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "LETTER: Town &#39;completely missed the plot&#39; on homelessness",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 14",
+    "sortOrder": 1915,
+    "buzzScore": 97,
+    "summary": "'Government doesn’t have to operate at a snail’s pace. But it chooses to, at the expense of others,' says letter writer...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/landmarks/2026-11-23townhalljo-001.jpg;w=960",
+    "url": "https://www.orilliamatters.com/letters-to-the-editor/letter-town-completely-missed-the-plot-on-homelessness-13126590",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Former PM Martin remembered as generous man who paved way for modern Canada",
     "category": "News",
     "source": "MidlandToday",
@@ -137,42 +425,6 @@
     "summary": "Former Liberal prime minister Paul Martin has died at the age of 88....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/paul-martin-canada-prime-minister-dies-88/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Remembering the Six Million Dollar Man: Lee Majors dies at 87",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 13",
-    "sortOrder": 1959,
-    "buzzScore": 97,
-    "summary": "&#160;Lee Majors, who as “ The Six Million Dollar Man ” and “ The Fall Guy ” was among the biggest stars in American television and pop culture in the 1970s and '80s, has died....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/lee-majors-six-million-dollar-man-dies-at-87/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Colts drop fourth straight with 4-1 loss at home to Windsor",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 13",
-    "sortOrder": 1958,
-    "buzzScore": 89,
-    "summary": "The Windsor Spitfires have been one of the OHL’s top teams over the first half of the season, and they showed the Barrie Colts exactly why on Saturday....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-fourth-straight-loss-spitfires-26/",
     "tags": [
       "Barrie",
       "Community",
