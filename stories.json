@@ -1,6 +1,240 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Report calls out &#39;whack-a-mole&#39; approach to online disinformation networks",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 2000,
+    "buzzScore": 85,
+    "summary": "OTTAWA — A new report is calling on Ottawa and social media platforms to do more to shut down disinformation networks targeting Canadians....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/1fb7c2ed4e2372cce07a4bce6166ccfedca48846eed277330ca8a2598cda63f5.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/report-calls-out-whack-a-mole-approach-to-online-disinformation-networks-13131844",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "&#39;One step at a time’: Quadruple amputee rebuilds her life",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1999,
+    "buzzScore": 84,
+    "summary": "Life has been drastically different for Jocelyne Bridle since a rare bacterial infection led to sepsis and the amputation of all four limbs...",
+    "image": "https://www.vmcdn.ca/f/files/guelphtoday/images/miscellaneous-feature-images/tp1207262-1.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/one-step-at-a-time-quadruple-amputee-rebuilds-her-life-13128232",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1998,
+    "buzzScore": 87,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-18-0027-wye-marsh.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13128849",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "New B.C. time zone brings concerns as Vancouver experiences first 9 a.m. dawn",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1997,
+    "buzzScore": 94,
+    "summary": "Postal worker Stephen Gale admits that \"things are a little bit off-kilter\" for colleagues and others as British Columbians get used to the latest sunrises the province has ever known. Vancouver residents are experiencing their first 9 a.m....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a6ac020ba257a7ae8a703c21de72cf72ef4fb61d8b33c9d28eba40b9e1b1f8b5.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/new-bc-time-zone-brings-concerns-as-vancouver-experiences-first-9-am-dawn-13131802",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "In the news today: Porter strike notice, Carney wraps G20, Coalhurst vigil",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1996,
+    "buzzScore": 93,
+    "summary": "Here is a roundup of stories from The Canadian Press designed to bring you up to speed … Porter pilots issue 72-hour strike warning as holiday travel season kicks off The Porter Airlines pilots' union issued a 72-hour strike notice after ta...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ab25e59ada85286a803ef917434921ec50fb31437f7cf29082a209945406aead.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/in-the-news-today-porter-strike-notice-carney-wraps-g20-coalhurst-vigil-13131794",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Carney concluding G20 summit meeting with Mexican, Brazilian and Korean counterparts",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1995,
+    "buzzScore": 92,
+    "summary": "DORAL — Prime Minister Mark Carney will see his last day at the G20 Summit in Miami include meetings with the leaders of Mexico, Brazil and South Korea, in keeping with his focus on middle powers....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e88bb8b9d4aa7414d5c578b43b3c53e63f8f5b3ffe54f24f024563015f47f434.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/carney-concluding-g20-summit-meeting-with-mexican-brazilian-and-korean-counterparts-13131783",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1979,
+    "buzzScore": 80,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20261212goodmorningbarrieseagull.jpg;w=960",
+    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13129372",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "There are many views but little agreement on how to abolish the Indian Act",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1975,
+    "buzzScore": 95,
+    "summary": "OTTAWA — Manitoba Premier Wab Kinew caused some jaws to drop back in October when — during a landmark meeting of First Nations chiefs with the premiers and Prime Minister Mark Carney — he called the Indian Act a racist law that should be ab...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cd91772f8a1ace36ef4a455f4efc429db220a20b68c5ea242637e6eeb6b63cc3.jpg;w=960",
+    "url": "https://www.barrietoday.com/national-news/there-are-many-views-but-little-agreement-on-how-to-abolish-the-indian-act-13131784",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "‘Family and friendships’: Snow Valley prepares for 75th season",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1939,
+    "buzzScore": 83,
+    "summary": "Resort's 200-acre property on former shoreline of glacial Lake Algonquin has grown from grassroots ski club project into one of the region's best-known ski destinations...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12042026ncsnowvalleyjohnball.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-sports/family-and-friendships-snow-valley-prepares-for-75th-season-13128431",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1938,
+    "buzzScore": 82,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-12-14-good-morning-innisfil-1.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13128858",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "‘Nothing changes’: Area woman seeks justice reform",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1919,
+    "buzzScore": 86,
+    "summary": "Collingwood's Erin Small says apology from Crown attorney does little to restore her trust in justice system...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-08erinsmallmr.jpg;w=960",
+    "url": "https://www.orilliamatters.com/court/collingwood-erin-small-seeks-justice-system-reform-13128388",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1918,
+    "buzzScore": 95,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-12-14-gm-ducks-at-boathouse-in-december-margot.jpg;w=960",
+    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13128734",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "Career resolutions for 2027 that build real momentum",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1899,
+    "buzzScore": 90,
+    "summary": "Tracks Employment Services recommends setting clear employment goals, researching employer expectations and dividing the journey into manageable milestones before beginning a 2027 job search....",
+    "image": "https://www.vmcdn.ca/f/files/villagelife/images/life/careersprofessions/adobestock_472179153.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/spotlight/career-resolutions-for-2027-that-build-real-momentum-13128209",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Penetang Kings win sixth straight game",
     "category": "News",
     "source": "MidlandToday",
@@ -3024,24 +3258,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-5",
-    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 8",
-    "sortOrder": 1935,
-    "buzzScore": 91,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-12-07-good-morning-bradford-1.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13102546",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "orilliamatters-0",
     "title": "Made-in-Quebec hockey comedy screens Wednesday in Orillia",
     "category": "News",
@@ -3395,24 +3611,6 @@
     "summary": "LAGOS, Nigeria (AP) — The Nigerian government declared the country Ebola-free on Monday after reaching 42 days with no new infections. Health Minister Muhammad Pate announced the milestone at an event in the capital, Abuja....",
     "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
     "url": "https://www.midlandtoday.ca/world-news/nigerian-government-declares-the-country-ebola-free-after-42-days-with-no-new-infections-13100305",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-5",
-    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 7",
-    "sortOrder": 1995,
-    "buzzScore": 94,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-18-0003-wye-marsh.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13085840",
     "tags": [
       "Midland",
       "News",
@@ -6534,24 +6732,6 @@
     ]
   },
   {
-    "id": "barrietoday-3",
-    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 2",
-    "sortOrder": 1977,
-    "buzzScore": 96,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20260930goodmorningbarrieseedmouse.jpg;w=960",
-    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13081025",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrie-360-0",
     "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
     "category": "Community",
@@ -6689,24 +6869,6 @@
     "summary": "'There are families that need help, and they're also willing to help. I think that's really awesome,' says one of moms behind Orillia North Pole Network...",
     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/charity/corganhenderson-12-01-26-1.jpg;w=960",
     "url": "https://www.orilliamatters.com/local-news/orillia-moms-launch-christmas-network-to-help-children-in-need-13081164",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-2",
-    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 2",
-    "sortOrder": 1918,
-    "buzzScore": 91,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-11-23-gm-trail-toward-pavilion-at-bass-lake.jpg;w=960",
-    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13079179",
     "tags": [
       "Orillia",
       "News",
