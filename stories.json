@@ -1,6 +1,222 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Orillia OPP lay 36 charges during highway blitz",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 2000,
+    "buzzScore": 95,
+    "summary": "The distracted driving blitz was conducted today on Highway 11 and Highway 400, say police...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/22060326-opp.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/police-beat/orillia-opp-lay-36-charges-during-highway-blitz-13140954",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Decline in Ontario overdose deaths reversed after consumption sites closed: study",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1999,
+    "buzzScore": 97,
+    "summary": "Opioid overdose deaths and emergency department visits had been on the decline in Ontario until the trend reversed in early 2025, coinciding with the closure of numerous supervised consumption sites, according to a new study by the Ontario ...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/16c279027fb5228c04f2c0974620b5a30a67216babbf3f09fb21a32edd49242a.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/decline-in-ontario-overdose-deaths-reversed-after-consumption-sites-closed-study-13139617",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Military honours review panel finds no new evidence to merit awarding Victoria Cross",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1998,
+    "buzzScore": 88,
+    "summary": "OTTAWA — An independent military honours review panel has concluded that no new information has emerged to justify awarding the Canadian Victoria Cross or changing previous medals granted to soldiers from the Afghanistan war....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/36151cad03b9b20d23ef4b1a084abedabd662e4f09088b11ade120232d1558d0.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/military-honours-review-panel-finds-no-new-evidence-to-merit-awarding-victoria-cross-13140391",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Singapore to open high commission in Ottawa, says country&#39;s prime minister",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1997,
+    "buzzScore": 92,
+    "summary": "OTTAWA — Singapore is set to open a high commission office in Ottawa as Canada continues its efforts to build closer ties in the Indo-Pacific region....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/20ae8dc2e6e4ee704345d007c3a2be413189eb7cc12beb69f469c57d14213109.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/singapore-to-open-high-commission-in-ottawa-says-countrys-prime-minister-13136521",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Botched probe into CFB Edmonton fire brings call for review of military police powers",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1996,
+    "buzzScore": 96,
+    "summary": "EDMONTON — Canada’s military police watchdog is calling for Defence Minister David McGuinty to order an independent review into whether military police should investigate serious crimes in light of a botched investigation into a house fire ...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8b700b879b4b141b5c344e30ef35dcd8f37afabc656523b61fee78e8d939a1b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/botched-probe-into-cfb-edmonton-fire-brings-call-for-review-of-military-police-powers-13140580",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "CSIS director links Toronto synagogue, U.S. consulate shootings to Iran",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1995,
+    "buzzScore": 84,
+    "summary": "OTTAWA — Recent shootings targeting synagogues, Jewish businesses and the U.S. consulate in Toronto \"bear the hallmarks of Iranian tradecraft,\" says Canadian Security Intelligence Service director Dan Rogers....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d0acaea40fcbc885ce329f3d24d741b405761bf9c0c75a98598323eb5f0c73ff.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/csis-director-links-toronto-synagogue-us-consulate-shootings-to-iran-13138833",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "NVCA warns residents to stay away from icy waterways",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1980,
+    "buzzScore": 80,
+    "summary": "Slippery banks and near-freezing water pose serious winter hazards...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/2021-01-12-frozen-bay-rb.png;w=960",
+    "url": "https://www.barrietoday.com/local-news/nvca-warns-residents-to-stay-away-from-icy-waterways-13139850",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "OHL standardizes ice monitoring with league-wide technology pact",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1978,
+    "buzzScore": 96,
+    "summary": "League has signed three-year agreement making Sub-Zero ice management software available at all 20 venues while each arena retains control of operations...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/barrie-colts/02102024coltsfrontsrb4.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/ohl-standardizes-ice-monitoring-with-league-wide-technology-pact-13138293",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Major projects legislation C-39 passes Senate, receives royal assent",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1935,
+    "buzzScore": 90,
+    "summary": "OTTAWA — Prime Minister Mark Carney's signature legislation to quicken the pace of major projects in Canada is now law. The Senate on Wednesday passed Bill C-39 without amendments by a vote of 58 to 21, with four abstentions....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/50bf20a6cf2e8719140240563ba43c6527b591503cadaf434ac7805960db836e.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/national-news/major-projects-legislation-c-39-passes-senate-receives-royal-assent-13138102",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Controversy around memorial tree prompts councillor to seek changes",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1920,
+    "buzzScore": 86,
+    "summary": "'I think that any parent can understand what actions they've taken to memorialize their son,' says councillor...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/city-of-north-bay/20261210-vigars-tree-2-turl.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/controversy-around-memorial-tree-prompts-councillor-to-seek-changes-13138278",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "COLUMN: Orillia choirs and bands set stage for festive weekend",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1919,
+    "buzzScore": 87,
+    "summary": "Last-minute shoppers can support area artists at local galleries, a downtown vintage market and the Red Dot Gallery pop-up at Orillia Square mall...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/arts/2026-12-16-ove.jpg;w=960",
+    "url": "https://www.orilliamatters.com/arts-and-entertainment/column-orillia-choirs-and-bands-set-stage-for-festive-weekend-13137336",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "Top doc worried about youth turning to AI for mental health support",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1899,
+    "buzzScore": 95,
+    "summary": "'AI can sound empathetic, but it doesn't feel, it doesn't think, it doesn't have empathy,' says VP of Kids' Help Phone...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3fcd1a554febbf171a55b42794f01664f6d28beb26a67d1be1c236fec443f515.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/top-doc-worried-about-youth-turning-to-ai-for-mental-health-support-13138028",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
     "category": "News",
     "source": "MidlandToday",
@@ -83,24 +299,6 @@
     "summary": "Police west of Toronto say four men are facing criminal charges after an investigation led to the recovery of 40 stolen vehicles worth more than $1.7 million....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6ef5066b82ec88e5d44c98d2fd96a953dd970c971a02769f8a92261f4fb43261.jpg;w=960",
     "url": "https://www.midlandtoday.ca/ontario-news/four-charged-with-auto-theft-after-40-vehicles-recovered-in-ontario-13137864",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-5",
-    "title": "Top doc worried about youth turning to AI for mental health support",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 16",
-    "sortOrder": 1995,
-    "buzzScore": 93,
-    "summary": "'The problem is that you never know whether or not the information you're getting is accurate or not,' says Dr. Joss Reimer...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3fcd1a554febbf171a55b42794f01664f6d28beb26a67d1be1c236fec443f515.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/top-doc-worried-about-youth-turning-to-ai-for-mental-health-support-13137352",
     "tags": [
       "Midland",
       "News",
