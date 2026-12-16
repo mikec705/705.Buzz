@@ -1,6 +1,384 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 2000,
+    "buzzScore": 82,
+    "summary": "JERUSALEM (AP) — Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two U.N. peacekeepers from Nepal and injuring 12 other people, U.N....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/834e5d5c7cfe43a59744dadb646205a3d49189af4bfbb9bb6fbffe307e394348.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/israeli-artillery-hits-a-un-facility-in-syria-killing-2-nepalese-peacekeepers-13137315",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Federal offender can&#39;t stay away from drugs, denied release",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1999,
+    "buzzScore": 82,
+    "summary": "Derek Powell has long history of violence crimes and was declared dangerous offender by Barrie judge more than 10 years ago...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/mugshots/powell.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/court/federal-offender-cant-stay-away-from-drugs-denied-release-13138136",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "CP NewsAlert: Senate passes major projects bill C-39",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1998,
+    "buzzScore": 80,
+    "summary": "OTTAWA — The Senate has passed the government's Bill C-39, paving the way for Prime Minister Mark Carney's signature legislation to become law before the end of the year....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/50bf20a6cf2e8719140240563ba43c6527b591503cadaf434ac7805960db836e.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/cp-newsalert-senate-passes-major-projects-bill-c-39-13138102",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1997,
+    "buzzScore": 88,
+    "summary": "KYIV, Ukraine (AP) — Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f3efb98daaa839c2591fcb95e7fcb0745759e86a51b05e3f1999d0e0d876c74c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch-13136502",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Four charged with auto theft after 40 vehicles recovered in Ontario",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1996,
+    "buzzScore": 87,
+    "summary": "Police west of Toronto say four men are facing criminal charges after an investigation led to the recovery of 40 stolen vehicles worth more than $1.7 million....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6ef5066b82ec88e5d44c98d2fd96a953dd970c971a02769f8a92261f4fb43261.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/four-charged-with-auto-theft-after-40-vehicles-recovered-in-ontario-13137864",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Top doc worried about youth turning to AI for mental health support",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1995,
+    "buzzScore": 93,
+    "summary": "'The problem is that you never know whether or not the information you're getting is accurate or not,' says Dr. Joss Reimer...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3fcd1a554febbf171a55b42794f01664f6d28beb26a67d1be1c236fec443f515.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/top-doc-worried-about-youth-turning-to-ai-for-mental-health-support-13137352",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "&#39;Symbol of disrespect&#39;: School vandalism comes at a cost far beyond broken toilets",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1979,
+    "buzzScore": 97,
+    "summary": "'Students and staff cannot focus on learning when they don't feel safe at school,' says board official...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/education/2026-12-14bathroommr.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/symbol-of-disrespect-school-vandalism-comes-at-a-cost-far-beyond-broken-toilets-13137256",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Barrie police warn of telecom scam after reported incidents",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1977,
+    "buzzScore": 94,
+    "summary": "Customers say there were contacted by callers offering discounted service plans, free cellphones or other promotional gifts...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/phone-scam-fraud.jpg;w=960",
+    "url": "https://www.barrietoday.com/police-beat/barrie-police-warn-of-telecom-scam-after-reported-incidents-13137959",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "ADOPT ME: &#39;Middle-aged gentleman&#39; looking for peaceful home",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1975,
+    "buzzScore": 81,
+    "summary": "Khan would make a lovely companion for someone who appreciates a quieter lifestyle and the company of a sweet, friendly, affectionate kitty...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/animals/2026-12-15-khan-pet-of-the-week.jpg;w=960",
+    "url": "https://www.barrietoday.com/columns/adopt-me/adopt-me-middle-aged-gentleman-looking-for-peaceful-home-13134442",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Barrie police warn of fraud involving fake cellphone offers and device returns",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1960,
+    "buzzScore": 97,
+    "summary": "Barrie police are warning residents about a fraud involving scammers posing as representatives of telecommunications companies, including Rogers and Fido....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-police-warn-telecommunications-impersonation-scam/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Collingwood completes $8.8-million purchase of land for proposed recreation facility",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1959,
+    "buzzScore": 92,
+    "summary": "The Town of Collingwood has finalized an $8.8-million purchase of land for a proposed multi-use recreation facility....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-police-reunite-woman-with-bicycle-christmas-2/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Early Christmas gift finds its way home thanks to Barrie police",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1958,
+    "buzzScore": 80,
+    "summary": "A bicycle recovered by Barrie police last month has been reunited with its rightful owner, just in time for Christmas....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-police-reunite-woman-with-bicycle-christmas/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1957,
+    "buzzScore": 86,
+    "summary": "Drought and wildfire that led to the destruction of 500 buildings in British Columbia, drenching rain that doused Edmonton's summer and the snowiest day on record in Toronto are among Canada's top 10 weather events this year....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-top-10-wildest-weather-events-2026/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "$1-million lottery ticket sold in Barrie is about to expire",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "The Ontario Lottery and Gaming Corporation (OLG) says a $1-million MAXMILLIONS prize from the December 30, 2025, LOTTO MAX draw remains unclaimed....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/1m-lotto-ticket-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Ottawa wants Canadians to prepare for digital disruptions — here's a checklist",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 15",
+    "sortOrder": 1955,
+    "buzzScore": 80,
+    "summary": "The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ottawa-canadians-prepare-digital-disruptions-checklist/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Santa Claus on a fire truck? Firefighters taking St. Nick to Innisfil neighbourhoods",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1939,
+    "buzzScore": 91,
+    "summary": "The Jolly Old Elf will be collecting donations for charity in Alcona, Big Bay Point, Lefroy and Stroud...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-11-22-santa-parade-15.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/santa-claus-on-a-fire-truck-firefighters-taking-st-nick-to-innisfil-neighbourhoods-13137142",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Youth are turning to AI for mental health support. Here&#39;s what parents need to know",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1935,
+    "buzzScore": 84,
+    "summary": "TORONTO — Canada's chief public health officer is worried about youth turning to AI chatbots for mental health support. The technology has both benefits and risks, Dr. Joss Reimer said in a year-end interview with The Canadian Press....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3fcd1a554febbf171a55b42794f01664f6d28beb26a67d1be1c236fec443f515.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/national-news/youth-are-turning-to-ai-for-mental-health-support-heres-what-parents-need-to-know-13136520",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Sold-out ugly sweater bowling party returns to Orillia Friday",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1918,
+    "buzzScore": 82,
+    "summary": "The 12th annual Ugly Sweater Bowling Party takes over Orillia Bowl Friday, with money and support collected for local toy drives and families...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/charity/2018-11-23-ugly-sweater-bowling-derick-lehmann.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/sold-out-ugly-sweater-bowling-party-returns-to-orillia-friday-13137640",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "&#39;Small&#39; fire doused at abandoned garage in downtown Orillia",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1915,
+    "buzzScore": 82,
+    "summary": "The abandoned building was recently in the news as part of a kidnapping and torture case that continues to wend its way though the court process...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/fire/2026-12-16-fire-at-downtown-gas-station.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/small-fire-doused-at-abandoned-garage-in-downtown-orillia-13137796",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Trillium grant helps local arts group host year of events",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1898,
+    "buzzScore": 86,
+    "summary": "Fifth Street Creative received $39,500 from the Ontario Trillium Fund...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/event-recognition-group-shot.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/trillium-grant-helps-local-arts-group-host-year-of-events-13134095",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "&#128155; In just one day, our community came together to donate over $3,000 to the Collingwood Salvation Army Food Bank",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1896,
+    "buzzScore": 95,
+    "summary": "Your kindness brought our food bank’s shelves from empty to stocked in record time...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/collingwoodtoday-cares/collingwoodtoday_2026match_2000x1333.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/cares/news/-in-just-one-day-our-community-came-together-to-donate-over-3000-to-the-collingwood-salvation-army-food-bank-13134446",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Manslaughter charges filed over 2010 New Zealand mine explosion that killed 29",
     "category": "News",
     "source": "MidlandToday",
@@ -123,24 +501,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Ottawa wants Canadians to prepare for digital disruptions — here's a checklist",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 15",
-    "sortOrder": 1960,
-    "buzzScore": 85,
-    "summary": "The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ottawa-canadians-prepare-digital-disruptions-checklist/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
