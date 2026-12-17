@@ -1,6 +1,294 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 2000,
+    "buzzScore": 85,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-18-0030-wye-marsh.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13138222",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "How much bigger is Canada than the United States? Your answer may depend on your map",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1999,
+    "buzzScore": 96,
+    "summary": "Canada is bigger than the United States — but by how much? Gabi Sipos from Germany should know....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ec83005e9927151aa7f7da154318c911573de07cd23cd955df756861bce64115.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/how-much-bigger-is-canada-than-the-united-states-your-answer-may-depend-on-your-map-13141612",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "In the news today: Porter strike averted, Carney-Singapore talks, Epstein bill vetoed",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1998,
+    "buzzScore": 93,
+    "summary": "Here is a roundup of stories from The Canadian Press designed to bring you up to speed … Porter pilots union reaches deal with airline, averting strike in peak travel season Porter Airlines and its pilots' union have struck a tentative deal...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/02fb5a87831afc6c9e358f0eeaa492bca624f56c494f1bbd0256acbb0445768a.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/in-the-news-today-porter-strike-averted-carney-singapore-talks-epstein-bill-vetoed-13141601",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Transport Canada to issue Lac-M&#233;gantic bypass decision amid citizen opposition",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1997,
+    "buzzScore": 82,
+    "summary": "A coalition of Lac-Mégantic, Que., residents opposing a railway bypass route says the government is unfairly excluding evidence published by its own agencies from its risk evaluations....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8d72a41ff65d869336bd07f61e3ded728690fac1e920411d5b1437822b3afdb4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/transport-canada-to-issue-lac-megantic-bypass-decision-amid-citizen-opposition-13141573",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Singapore&#39;s PM to host &#39;fireside chat&#39; with Carney today during official visit",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1996,
+    "buzzScore": 80,
+    "summary": "OTTAWA — Singapore's Prime Minister Lawrence Wong is set to hold a public discussion with Prime Minister Mark Carney today as Canada looks to deepen ties with the Indo-Pacific region....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/65d7dee46161ce0bf783f20f479237a064abff75d6a78ea3616eaa9c45156f14.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/singapores-pm-to-host-fireside-chat-with-carney-today-during-official-visit-13141571",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Police faced major allegations in 2026. One expert says it&#39;s the &#39;tip of the iceberg&#39;",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1995,
+    "buzzScore": 93,
+    "summary": "TORONTO — Just days into the year, a former Winnipeg police constable who had been part of the force for more than two decades pleaded guilty to trafficking drugs to friends and colleagues over roughly the last third of his tenure....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ff077fad4c173e9bef80c5adcaf214cc15e665ab6f3a77229a2343e06993ad92.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/police-faced-major-allegations-in-2026-one-expert-says-its-the-tip-of-the-iceberg-13141572",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1980,
+    "buzzScore": 93,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20261212goodmorningbarriedog.jpg;w=960",
+    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13139650",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Barrie eyeing higher fines as overnight winter parking impedes snow clearing",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1960,
+    "buzzScore": 86,
+    "summary": "Even with no snow on the ground, Barrie is looking at ways to tackle it when it returns....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-winter-parking-fines-towing-rules-review26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Mississauga man charged after reported gunfire in Georgian Bay Township",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1959,
+    "buzzScore": 89,
+    "summary": "A 35-year-old Mississauga man is facing three firearms charges following an investigation into reported gunfire in Georgian Bay Township....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/mississauga-man-firearms-charges-georgian-bay-township/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "China poses less of a cyber threat to Canada than Russia, Iran, North Korea: Carney",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1958,
+    "buzzScore": 93,
+    "summary": "Russia, Iran and North Korea represent the biggest threats to Canada's cybersecurity because Ottawa has no dialogue or leverage with them, Prime Minister Mark Carney said Wednesday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/carney-canada-cyber-threats-china-russia-iran-north-korea/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Decline in Ontario overdose deaths reversed after consumption sites closed: study",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1957,
+    "buzzScore": 91,
+    "summary": "Opioid overdose deaths and emergency department visits had been on the decline in Ontario until the trend reversed in early 2025, coinciding with the closure of numerous supervised consumption sites, according to a new study by the Ontario ...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ontario-overdose-deaths-rise-consumption-sites-close/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "‘I Love Lucy’ celebrates its 75th birthday with a CBS special, 2 episodes and, of course, chocolate",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1956,
+    "buzzScore": 97,
+    "summary": "NEW YORK (AP) — One of the most beloved and memorable episodes of “I Love Lucy” was very sweet indeed....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/i-love-lucy-birthday/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "(Update) CSIS director links Toronto synagogue, U.S. consulate shootings to Iran",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 16",
+    "sortOrder": 1955,
+    "buzzScore": 92,
+    "summary": "Recent shootings targeting synagogues, Jewish businesses and the U.S....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/csis-director-links-toronto-shootings-to-iran/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1940,
+    "buzzScore": 97,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-12-14-good-morning-innisfil-3.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13138298",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1920,
+    "buzzScore": 92,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-12-14-gm-grey-morning-at-port-joella.jpg;w=960",
+    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13133268",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1895,
+    "buzzScore": 94,
+    "summary": "WASHINGTON (AP) — President Donald Trump on Wednesday vetoed a bill that had sought to compel his administration to release more records on Jeffrey Epstein , refusing to bow for a second time to bipartisan demands for further transparency a...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/7dc58ff5d65cca27aa9a89fe8ad818a5e426bdf5916bcce59919e0a3cb6bbb39.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/world-news/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override-13141458",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Porter pilots union reaches deal with airline, averting strike in peak travel season",
     "category": "News",
     "source": "MidlandToday",
@@ -141,96 +429,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Mississauga man charged after reported gunfire in Georgian Bay Township",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 16",
-    "sortOrder": 1960,
-    "buzzScore": 85,
-    "summary": "A 35-year-old Mississauga man is facing three firearms charges following an investigation into reported gunfire in Georgian Bay Township....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/mississauga-man-firearms-charges-georgian-bay-township/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "China poses less of a cyber threat to Canada than Russia, Iran, North Korea: Carney",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 16",
-    "sortOrder": 1959,
-    "buzzScore": 94,
-    "summary": "Russia, Iran and North Korea represent the biggest threats to Canada's cybersecurity because Ottawa has no dialogue or leverage with them, Prime Minister Mark Carney said Wednesday....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/carney-canada-cyber-threats-china-russia-iran-north-korea/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Decline in Ontario overdose deaths reversed after consumption sites closed: study",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 16",
-    "sortOrder": 1958,
-    "buzzScore": 97,
-    "summary": "Opioid overdose deaths and emergency department visits had been on the decline in Ontario until the trend reversed in early 2025, coinciding with the closure of numerous supervised consumption sites, according to a new study by the Ontario ...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ontario-overdose-deaths-rise-consumption-sites-close/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "‘I Love Lucy’ celebrates its 75th birthday with a CBS special, 2 episodes and, of course, chocolate",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 16",
-    "sortOrder": 1957,
-    "buzzScore": 94,
-    "summary": "NEW YORK (AP) — One of the most beloved and memorable episodes of “I Love Lucy” was very sweet indeed....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/i-love-lucy-birthday/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "(Update) CSIS director links Toronto synagogue, U.S. consulate shootings to Iran",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 16",
-    "sortOrder": 1956,
-    "buzzScore": 81,
-    "summary": "Recent shootings targeting synagogues, Jewish businesses and the U.S....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/csis-director-links-toronto-shootings-to-iran/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -1116,24 +1314,6 @@
     ]
   },
   {
-    "id": "midlandtoday-2",
-    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 15",
-    "sortOrder": 1998,
-    "buzzScore": 87,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-18-0027-wye-marsh.JPG;w=960",
-    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13128849",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
     "id": "midlandtoday-3",
     "title": "New B.C. time zone brings concerns as Vancouver experiences first 9 a.m. dawn",
     "category": "News",
@@ -1188,24 +1368,6 @@
     ]
   },
   {
-    "id": "barrietoday-1",
-    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 15",
-    "sortOrder": 1979,
-    "buzzScore": 80,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20261212goodmorningbarrieseagull.jpg;w=960",
-    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13129372",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrietoday-5",
     "title": "There are many views but little agreement on how to abolish the Indian Act",
     "category": "News",
@@ -1242,24 +1404,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-2",
-    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 15",
-    "sortOrder": 1938,
-    "buzzScore": 82,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-12-14-good-morning-innisfil-1.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13128858",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "orilliamatters-1",
     "title": "‘Nothing changes’: Area woman seeks justice reform",
     "category": "News",
@@ -1271,24 +1415,6 @@
     "summary": "Collingwood's Erin Small says apology from Crown attorney does little to restore her trust in justice system...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-08erinsmallmr.jpg;w=960",
     "url": "https://www.orilliamatters.com/court/collingwood-erin-small-seeks-justice-system-reform-13128388",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-2",
-    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 15",
-    "sortOrder": 1918,
-    "buzzScore": 95,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-12-14-gm-ducks-at-boathouse-in-december-margot.jpg;w=960",
-    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13128734",
     "tags": [
       "Orillia",
       "News",
