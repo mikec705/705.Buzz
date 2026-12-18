@@ -1,6 +1,330 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 2000,
+    "buzzScore": 93,
+    "summary": "OTTAWA — France's national counterterrorism prosecutor's office says Canada has refused an extradition request for Hassan Diab, three years after the Ottawa man was found guilty of a 1980 bombing in Paris. A Dec....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9d4e3e2b018af6c608ac4b9cae72d9ba450f6c179b52c90c66b91b77122f94c9.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-13149414",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Supreme Court says traffic stops unconstitutional and lead to racial profiling",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1999,
+    "buzzScore": 86,
+    "summary": "MONTREAL — The Supreme Court of Canada has ruled that a Quebec law allowing police to arbitrarily stop motorists is unconstitutional and leads to racial profiling....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6c52d083d045351416de5477b5035dcb8d538194f76b0651f6d6f28b3ac528a4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling-13148193",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "&#39;It boggles my mind&#39;: MADD Simcoe president urges sober rides",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1998,
+    "buzzScore": 82,
+    "summary": "'Everyone that gets into a car with a driver knows the message, so why impaired driving continues to occur is beyond me,' says Wendy McLaughlin...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12152026maddcanada2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/it-boggles-my-mind-madd-simcoe-president-urges-sober-rides-13147148",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Creation of new &#39;centrist coalition&#39; shakes up the Senate",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1997,
+    "buzzScore": 91,
+    "summary": "OTTAWA — More than 30 senators have banded together to create a new 'centrist' coalition in the upper chamber, leaving one group without members and leading several senators to join other groups....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/13e5a233ed09ccec639b0212a4e50ca7ca3a7d189b435216e6972c7edbe1d99d.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/creation-of-new-centrist-coalition-shakes-up-the-senate-13149124",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Toronto Transit Commission CEO fired amid contract scandal",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1996,
+    "buzzScore": 88,
+    "summary": "TORONTO — Toronto Transit Commission CEO Mandeep Lali is out of a job amid a growing controversy about his ties to well-paid consultants. The chair of the TTC board says chief operating officer Fort Monaco will serve as acting CEO....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e5a77070a46e37673025777685daa33173c5967bc462900ac7d8aeab9e5ae3f5.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/toronto-transit-commission-ceo-fired-amid-contract-scandal-13148656",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Indigenous Bar Association warns Bill C-39 could end up delaying major projects",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1995,
+    "buzzScore": 84,
+    "summary": "OTTAWA — The Indigenous Bar Association is warning that the federal government's major projects law could end up delaying development by triggering lawsuits and further eroding the relationship between Indigenous Peoples and the Crown....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3d5e2b7db39ec1d25b9d06a3108a6ec7333b0a6e8a6e380bb4a1a0fe22f2c90d.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/indigenous-bar-association-warns-bill-c-39-could-end-up-delaying-major-projects-13147873",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Happy Holidays Christopher Townend & Everyone...",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1979,
+    "buzzScore": 94,
+    "summary": "Wishing you in heaven and every soul a happy holiday with all our love. Townend family....",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20231023-towneend-christopher-denison.jpg;w=960",
+    "url": "https://www.barrietoday.com/in-memoriam/happy-holidays-christopher-townend-everyone-13149192",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "VIDEO: driver charged for running red light, leading to Barrie crash",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1960,
+    "buzzScore": 86,
+    "summary": "A man has been charged after his alleged failure to stop for a red light caused a three-vehicle crash in Barrie on Thursday morning....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-crash-red-light-charge-video/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "CBL expands playoffs to six teams for 2027 season",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1959,
+    "buzzScore": 83,
+    "summary": "The road to the Dominico Cup is getting a little longer for some teams and potentially a little easier for others....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/cbl-expands-playoff-format/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "From fireworks to family fun, Barrie finalizes New Year's Eve celebration plans",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1958,
+    "buzzScore": 93,
+    "summary": "The countdown to 2027 is on, and Barrie has put the finishing touches on its New Year's Eve celebration, unveiling the full schedule of free entertainment, family activities and two fireworks displays, including a quieter option for those s...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/from-fireworks-to-family-fun-barrie-finalizes-new-years-eve-celebration-plans/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Ramara residents raise more than $8,400 to help families over the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1957,
+    "buzzScore": 96,
+    "summary": "Residents, businesses and community organizations in Ramara have come together to help families struggling with rising living costs, raising thousands of dollars and collecting hundreds of pounds of food ahead of the holidays....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ramara-feeding-families-campaign/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Police investigating reports a Barrie bus driver was assaulted",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1956,
+    "buzzScore": 82,
+    "summary": "Barrie Police are investigating reports of an assault on a Barrie Transit driver....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-bus-driver-assaulted/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Lowe’s hat trick sparks third-period surge as Colts snap skid against Brampton",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1955,
+    "buzzScore": 93,
+    "summary": "A little extra motivation in practice can go a long way....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lowe-hat-trick-helps-barrie-win/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Nantyr Shores captures boys, girls crowns at Kempenfelt Cup",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1939,
+    "buzzScore": 90,
+    "summary": "Annual hockey tournament also collected more than $30,000 for local charities...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/education/2026-12-18-scdsb-kempenfelt.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/nantyr-shores-captures-boys-girls-crowns-at-kempenfelt-cup-13148305",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Red-light cameras get the green light in Barrie starting next month",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1935,
+    "buzzScore": 84,
+    "summary": "Beginning Jan. 18, cameras will be at Mapleview-Bayview, Mapleview-Barrie View, Essa-Veterans, Yonge-Little and Duckworth-Bell Farm intersections...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/driving/09252025redlightrunnercamerastory.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/red-light-cameras-get-the-green-light-barrie-starting-next-month-13147139",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Sharing Place &#39;deeply grateful&#39; for $25K from Holiday Smile cookies",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1915,
+    "buzzScore": 84,
+    "summary": "'These funds will help us keep nutritious food on their tables well past the holidays,' says Sharing Place official of important fundraiser...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/charity/20261218-sharing-place-smile-cookies.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/sharing-place-deeply-grateful-for-25k-from-holiday-smile-cookies-13148684",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Here&#39;s how the holidays will impact services in Collingwood",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1898,
+    "buzzScore": 92,
+    "summary": "All transit services will be free starting at 6 p.m. on New Year's Eve...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/closed-for-christmas-adobestock_97364414.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/heres-how-the-holidays-will-impact-services-in-collingwood-13120850",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "RAE, Susan (nee Hart, Cowan)",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1895,
+    "buzzScore": 80,
+    "summary": "Susan Rae (nee Hart, Cowan) 86 of Collingwood, Ontario passed away the evening of December 7th, 2026 Born in Sudbury, Ontario August 22nd 1940 to her loving parents Robert and Marion Hart....",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/announcements/obituaries/20261218rae.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/obituaries/rae-susan-nee-hart-cowan-13148741",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Police trying to locate man last seen leaving Penetanguishene on Tuesday",
     "category": "News",
     "source": "MidlandToday",
@@ -195,24 +519,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Lowe’s hat trick sparks third-period surge as Colts snap skid against Brampton",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1960,
-    "buzzScore": 88,
-    "summary": "A little extra motivation in practice can go a long way....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/lowe-hat-trick-helps-barrie-win/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -555,24 +861,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-5",
-    "title": "Red-light cameras get the green light in Barrie starting next month",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1975,
-    "buzzScore": 88,
-    "summary": "Beginning Jan. 18, cameras will be at Mapleview-Bayview, Mapleview-Barrie View, Essa-Veterans, Yonge-Little and Duckworth-Bell Farm intersections...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/driving/09252025redlightrunnercamerastory.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-news/red-light-cameras-get-the-green-light-barrie-starting-next-month-13145093",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
