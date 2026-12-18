@@ -1,6 +1,456 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Police trying to locate man last seen leaving Penetanguishene on Tuesday",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 2000,
+    "buzzScore": 86,
+    "summary": "Maxwell Stamper may be wearing a black winter coat and carrying a red backpack, police say...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/police/maxwell-stamper.png;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/police-trying-to-locate-man-last-seen-leaving-penetanguishene-on-tuesday-13147001",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Police faced major allegations in 2026. Is it the &#39;tip of the iceberg?&#39;",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1999,
+    "buzzScore": 87,
+    "summary": "'For people who already have a strained perception of the police … these stories are further evidence confirming that position'...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ff077fad4c173e9bef80c5adcaf214cc15e665ab6f3a77229a2343e06993ad92.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/police-faced-major-allegations-in-2026-is-it-the-tip-of-the-iceberg-13145070",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan&#39;s weather agency says",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1998,
+    "buzzScore": 86,
+    "summary": "TOKYO (AP) — A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/a-quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-weather-agency-says-13146962",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Literary scholarship opens doors for aspiring Midland author",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1997,
+    "buzzScore": 94,
+    "summary": "‘My dream since I was younger has been to become a writer, so I definitely am looking to become a published author in the future,’ says Giller Mantella Scholarship recipient...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/clp/inspire/20261214_audrey_gignac_scholarship.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/inspire/literary-scholarship-opens-doors-for-aspiring-midland-author-13119341",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "At least 14 migrants, including 6 children, die in shipwreck off Italian island of Lampedusa",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1996,
+    "buzzScore": 97,
+    "summary": "ROME (AP) — A dinghy apparently struck rocks off the Italian island of Lampedusa, killing at least 14 migrants, including six children, the Italian coast guard said Friday, as rescuers searched for three people still missing....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/7027ffc0974c11b27c15666b554541cea06cc8452af166751b8055fe958a637d.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/at-least-14-migrants-including-6-children-die-in-shipwreck-off-italian-island-of-lampedusa-13146804",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Why one room in your house is always too hot in summer",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1995,
+    "buzzScore": 90,
+    "summary": "The windows that brighten a favourite room may also deserve a closer look when it becomes uncomfortable on sunny days....",
+    "image": "https://www.vmcdn.ca/f/files/villagelife/images/life/weatherseasonal/adobestock_528175233.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/spotlight/why-one-room-in-your-house-is-always-too-hot-in-summer-12929843",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "&#39;Agitated, belligerent&#39; man attacks city bus driver in south Barrie",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1980,
+    "buzzScore": 84,
+    "summary": "While leaving the scene, police say suspect dropped some documents, which helped identify him as a 26-year-old Barrie man...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/transportation/barrie-transit/2018-05-22-barrie-transit-rb-crop.png;w=960",
+    "url": "https://www.barrietoday.com/police-beat/agitated-belligerent-man-attacks-city-bus-driver-in-south-barrie-13147082",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Missing man may be walking north along Hwy. 400: OPP",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1979,
+    "buzzScore": 81,
+    "summary": "Police say 32-year-old Penetanguishene man, last seen Tuesday, may be wearing black winter coat and carrying red backpack...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/police/maxwell-stamper.png;w=960",
+    "url": "https://www.barrietoday.com/police-beat/missing-man-may-be-walking-north-along-hwy-400-opp-13147042",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "COLUMN: Routine vaccines can help protect hearts, brains",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1978,
+    "buzzScore": 87,
+    "summary": "'Our immune systems naturally become less effective as we age, making us more vulnerable to infections and serious complications,' says Dr. Colin Lee...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/health/simcoe-muskoka-district-health-unit/2020-09-21-drlee-jo-001.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/column-routine-vaccines-can-help-protect-hearts-brains-13137073",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Holiday Smile Cookie campaign brings in $59K for Barrie Food Bank",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1977,
+    "buzzScore": 84,
+    "summary": "'Never underestimate the difference a small act of kindness can make,' says official...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/charity/tim-hortons/20261217-bfb-smile-cookies.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/holiday-smile-cookie-campaign-brings-in-59k-for-barrie-food-bank-13145953",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Barrie animal centre benefits from donation just in time for adoption drive",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1975,
+    "buzzScore": 83,
+    "summary": "'These toys and treats will continue to help our centres provide adopters with everything they need when bringing home their new furry friend,' says OSPCA official...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/barriepetsspcavaludec2026.jpg;w=960",
+    "url": "https://www.barrietoday.com/pets-animals/barrie-animal-centre-benefits-from-donation-just-in-time-for-adoption-drive-13123788",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Lowe’s hat trick sparks third-period surge as Colts snap skid against Brampton",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1960,
+    "buzzScore": 88,
+    "summary": "A little extra motivation in practice can go a long way....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lowe-hat-trick-helps-barrie-win/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "County of Simcoe reports 22% drop in Barrie homelessness, but can you notice?",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1959,
+    "buzzScore": 94,
+    "summary": "The County of Simcoe is reporting a 22 per cent year-over-year decline in the number of people experiencing homelessness in Barrie, while officials say more resources are needed to continue addressing the issue at the same pace....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-homelessness-decline-hart-hub-update-outreach-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Big bucks raised for Barrie Food Bank during Tim Hortons Holiday Smile Cookie campaign",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1958,
+    "buzzScore": 91,
+    "summary": "A little cookie with a big smile has once again brought the Barrie community together in an extraordinary show of kindness and generosity....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-food-bank-tim-hortons-holiday-smile-cookie-campaign/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1957,
+    "buzzScore": 91,
+    "summary": "A bill designed to force the release of more Jeffrey Epstein records became law Thursday as the Senate swiftly followed House action to easily override U.S....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/congress-overrides-trump-veto-epstein-records-bill-law/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Barrie City Hall outdoor ice rink now open for skating",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1956,
+    "buzzScore": 93,
+    "summary": "The Circle at the Centre Ice Rink, located at City Hall (70 Collier Street), is now open for pleasure skating....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-city-hall-outdoor-ice-rink-open-skating/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Arson probe after structure fire in Orillia",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 17",
+    "sortOrder": 1955,
+    "buzzScore": 87,
+    "summary": "A structure fire at a building on Peter Street in Orillia is being treated as arson....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/orillia-structure-fire-treated-as-arson/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Weather drives website to temporarily cut bait on list of top ice-fishing locales",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1940,
+    "buzzScore": 95,
+    "summary": "Lake Simcoe had topped the ranking for 2027, but concerns expressed over warm temperatures and open water caused the FishingBooker platform to re-evaluate its plans...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/02262023goodmorningkl14.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/weather-drives-website-to-temporarily-cut-bait-on-list-of-top-ice-fishing-locales-13144777",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Here&#39;s what town services are affected by the holidays",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1939,
+    "buzzScore": 82,
+    "summary": "Innisfil Town Hall will close at noon Dec. 24 and reopen at 8:30 a.m. Jan. 4, while other town facilities follow modified schedules; municipality is also lifting on-street parking restrictions on Christmas Eve and New Year's Day, to encoura...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/closed-for-christmas-adobestock_97364414.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/heres-what-town-services-are-affected-by-the-holidays-13142322",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "&#39;Growing demands&#39;: AMO calls on Ontario for $53M to unlock federal housing funds",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1936,
+    "buzzScore": 82,
+    "summary": "'Investing in the supports people need before they reach a point of crisis makes both social and financial sense,' association's president says...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/miscellaneous-feature-photos/2024-08-20amojo-001.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/growing-demands-amo-calls-on-ontario-for-53m-to-unlock-federal-housing-funds-13137009",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Sold-out stadium, fan march, ticket woes: World Cup d&#233;j&#224; vu for Vancouver&#39;s MLS final",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1935,
+    "buzzScore": 80,
+    "summary": "VANCOUVER — With a sellout crowd of 50,000-plus soccer fans at BC Place, and a scheduled march of enthusiastic supporters to the stadium, you could be forgiven for thinking World Cup fever was back in Vancouver....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/70fddce02469474e248652b050ce30ee063fe412c076592472493758653cf7eb.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/national-news/sold-out-stadium-fan-march-ticket-woes-world-cup-deja-vu-for-vancouvers-mls-final-13146795",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "LETTER: Losing Washago vet clinic would be &#39;a significant loss&#39;",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1919,
+    "buzzScore": 86,
+    "summary": "'A community's growth should include protecting and supporting the valuable local services that make it a better place to live,' says letter writer of clinic...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/ramara-township/20261207_drjill_gordon_washago_vet.jpg;w=960",
+    "url": "https://www.orilliamatters.com/letters-to-the-editor/letter-losing-washago-vet-clinic-would-be-a-significant-loss-13144546",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Miller Health welcomes Amanda Earhart for child and family therapy",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1915,
+    "buzzScore": 80,
+    "summary": "Working alongside colleagues across disciplines at Miller Health at 300 Peter Street location, lets Earhart connect families with broader support when needed....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/spotlight-images/miller-health/img_8412.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/spotlight/miller-health-welcomes-amanda-earhart-for-child-and-family-therapy-13142398",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "Plunge! Aquatic Centre reopens after renovations",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1900,
+    "buzzScore": 90,
+    "summary": "Mayor and MPP officially cut the ribbon to celebrate reopening of Plunge...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/plunge-ribbon-cutting.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/plunge-aquatic-centre-reopens-after-renovations-13145401",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "In the news today: racial profiling ruling, corrections injuries, indoor farming",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1895,
+    "buzzScore": 94,
+    "summary": "Here is a roundup of stories from The Canadian Press designed to bring you up to speed … Supreme Court of Canada set to rule on traffic stops and racial profiling The Supreme Court of Canada is expected to rule this morning on a racial prof...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e2b4ff55125b77a9f3da117ba9a4a195c065e3da6a2b96303d442406b3cd6cca.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/national-news/in-the-news-today-racial-profiling-ruling-corrections-injuries-indoor-farming-13146776",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
     "category": "News",
     "source": "MidlandToday",
@@ -126,96 +576,6 @@
     ]
   },
   {
-    "id": "barrie-360-0",
-    "title": "County of Simcoe reports 22% drop in Barrie homelessness, but can you notice?",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1960,
-    "buzzScore": 83,
-    "summary": "The County of Simcoe is reporting a 22 per cent year-over-year decline in the number of people experiencing homelessness in Barrie, while officials say more resources are needed to continue addressing the issue at the same pace....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-homelessness-decline-hart-hub-update-outreach-26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Big bucks raised for Barrie Food Bank during Tim Hortons Holiday Smile Cookie campaign",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1959,
-    "buzzScore": 90,
-    "summary": "A little cookie with a big smile has once again brought the Barrie community together in an extraordinary show of kindness and generosity....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-food-bank-tim-hortons-holiday-smile-cookie-campaign/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1958,
-    "buzzScore": 86,
-    "summary": "A bill designed to force the release of more Jeffrey Epstein records became law Thursday as the Senate swiftly followed House action to easily override U.S....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/congress-overrides-trump-veto-epstein-records-bill-law/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Barrie City Hall outdoor ice rink now open for skating",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1957,
-    "buzzScore": 90,
-    "summary": "The Circle at the Centre Ice Rink, located at City Hall (70 Collier Street), is now open for pleasure skating....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-city-hall-outdoor-ice-rink-open-skating/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Arson probe after structure fire in Orillia",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1956,
-    "buzzScore": 95,
-    "summary": "A structure fire at a building on Peter Street in Orillia is being treated as arson....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/orillia-structure-fire-treated-as-arson/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
     "id": "barrie-360-5",
     "title": "19-year-old charged after Barrie police respond to report of possibly armed person at residence",
     "category": "Community",
@@ -231,24 +591,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-5",
-    "title": "Weather drives website to temporarily cut bait on list of top ice-fishing locales",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1935,
-    "buzzScore": 84,
-    "summary": "Lake Simcoe had topped the ranking for 2027, but concerns expressed over warm temperatures and open water caused the FishingBooker platform to re-evaluate its plans...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/02262023goodmorningkl14.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/weather-drives-website-to-temporarily-cut-bait-on-list-of-top-ice-fishing-locales-13144777",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
