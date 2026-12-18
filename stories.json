@@ -1,6 +1,276 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 2000,
+    "buzzScore": 88,
+    "summary": "NEW YORK (AP) — An Army soldier on the team that captured ex-Venezuelan President Nicolás Maduro has been convicted of wire fraud in a case involving accusations that he used inside knowledge to win $400,000 in Polymarket bets involving Mad...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4ff797808eeb17049885e25961145b4801ac94e20f63707abdb5f734229f7106.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela-13151081",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Creation of new centrist coalition has caused &#39;a rift,&#39; says senator",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1999,
+    "buzzScore": 87,
+    "summary": "OTTAWA — More than 30 senators have banded together to create a new \"centrist\" coalition in the upper chamber, leaving one group without members and leading several senators to join other groups....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/13e5a233ed09ccec639b0212a4e50ca7ca3a7d189b435216e6972c7edbe1d99d.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/creation-of-new-centrist-coalition-has-caused-a-rift-says-senator-13149124",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "OpenAI wants Tumbler Ridge lawsuits moved from California to B.C.",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1998,
+    "buzzScore": 94,
+    "summary": "SAN FRANCISCO — Lawyers for OpenAI say the father and stepfather of Tumbler Ridge shooter Jesse Van Rootselaar have not agreed to take part in California court cases against the artificial intelligence firm as it tries to get the lawsuits d...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cc2f1feac1b9bf3ca4610e473faacf3ac5fdaa091fe2dbdc7c566a99bdb12367.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-bc-13151016",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Supreme Court says traffic stops unconstitutional and lead to racial profiling",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1997,
+    "buzzScore": 86,
+    "summary": "MONTREAL — Civil rights groups are applauding the Supreme Court of Canada for striking down a section of a Quebec law that allows police to make arbitrary traffic stops....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6c52d083d045351416de5477b5035dcb8d538194f76b0651f6d6f28b3ac528a4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling-13148193",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1996,
+    "buzzScore": 94,
+    "summary": "WASHINGTON (AP) — House Democratic Leader Hakeem Jeffries on Friday unveiled the first 100 hours agenda for the new Congress — reversing the Republican cuts to the Medicaid healthcare program, ending the war in Iran and repealing President ...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/1316ec2c9cc4628b4a3d159f5326334289cc037edfad9e7b1542408609cd97d8.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress-13150012",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "B.C. elementary test scores on the decline since COVID: study",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1995,
+    "buzzScore": 97,
+    "summary": "A study that analyzed more than one million test scores from British Columbia elementary school students found their math and reading skills have declined significantly since the COVID-19 pandemic....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e23babfaf7b18d479e397daf98ac45134bad26976d6a9d5d05812e201e129fbb.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-elementary-test-scores-on-the-decline-since-covid-study-13148655",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Former policeman guilty of murder in ex-wife&#39;s shooting death",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1977,
+    "buzzScore": 93,
+    "summary": "Ahmet Duzguner, the jilted ex-husband, plotted to have his ex-wife killed in Alliston because 'he could not accept she had a new life and new partner,' says judge...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/court/20260914sibelcrop.jpg;w=960",
+    "url": "https://www.barrietoday.com/court/former-policeman-guilty-of-murder-in-ex-wifes-shooting-death-13150854",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "VIDEO: driver charged for running red light, leading to Barrie crash",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1960,
+    "buzzScore": 91,
+    "summary": "A man has been charged after his alleged failure to stop for a red light caused a three-vehicle crash in Barrie on Thursday morning....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-crash-red-light-charge-video/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "CBL expands playoffs to six teams for 2027 season",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1959,
+    "buzzScore": 80,
+    "summary": "The road to the Dominico Cup is getting a little longer for some teams and potentially a little easier for others....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/cbl-expands-playoff-format/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "From fireworks to family fun, Barrie finalizes New Year's Eve celebration plans",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1958,
+    "buzzScore": 92,
+    "summary": "The countdown to 2027 is on, and Barrie has put the finishing touches on its New Year's Eve celebration, unveiling the full schedule of free entertainment, family activities and two fireworks displays, including a quieter option for those s...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/from-fireworks-to-family-fun-barrie-finalizes-new-years-eve-celebration-plans/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Ramara residents raise more than $8,400 to help families over the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1957,
+    "buzzScore": 97,
+    "summary": "Residents, businesses and community organizations in Ramara have come together to help families struggling with rising living costs, raising thousands of dollars and collecting hundreds of pounds of food ahead of the holidays....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ramara-feeding-families-campaign/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Police investigating reports a Barrie bus driver was assaulted",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1956,
+    "buzzScore": 89,
+    "summary": "Barrie Police are investigating reports of an assault on a Barrie Transit driver....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-bus-driver-assaulted/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Lowe’s hat trick sparks third-period surge as Colts snap skid against Brampton",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1955,
+    "buzzScore": 94,
+    "summary": "A little extra motivation in practice can go a long way....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lowe-hat-trick-helps-barrie-win/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Town wants more ammunition to battle invasive phragmites",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1920,
+    "buzzScore": 95,
+    "summary": "Proposed designation would allow use of herbicides to limit spread of two problematic plants...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/environment/2026-12-16-phragmites.png;w=960",
+    "url": "https://www.orilliamatters.com/local-news/town-wants-more-ammunition-to-battle-invasive-phragmites-13148873",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "TBM makes changes to committee of the whole meeting format",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1900,
+    "buzzScore": 80,
+    "summary": "Council approves appointments to town’s library and police boards...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/tbm-2026-inaugural-1.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/tbm-makes-changes-to-committee-of-the-whole-meeting-format-13147099",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
     "category": "News",
     "source": "MidlandToday",
@@ -11,24 +281,6 @@
     "summary": "OTTAWA — France's national counterterrorism prosecutor's office says Canada has refused an extradition request for Hassan Diab, three years after the Ottawa man was found guilty of a 1980 bombing in Paris. A Dec....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9d4e3e2b018af6c608ac4b9cae72d9ba450f6c179b52c90c66b91b77122f94c9.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-13149414",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-1",
-    "title": "Supreme Court says traffic stops unconstitutional and lead to racial profiling",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1999,
-    "buzzScore": 86,
-    "summary": "MONTREAL — The Supreme Court of Canada has ruled that a Quebec law allowing police to arbitrarily stop motorists is unconstitutional and leads to racial profiling....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6c52d083d045351416de5477b5035dcb8d538194f76b0651f6d6f28b3ac528a4.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling-13148193",
     "tags": [
       "Midland",
       "News",
@@ -123,114 +375,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "VIDEO: driver charged for running red light, leading to Barrie crash",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1960,
-    "buzzScore": 86,
-    "summary": "A man has been charged after his alleged failure to stop for a red light caused a three-vehicle crash in Barrie on Thursday morning....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-crash-red-light-charge-video/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "CBL expands playoffs to six teams for 2027 season",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1959,
-    "buzzScore": 83,
-    "summary": "The road to the Dominico Cup is getting a little longer for some teams and potentially a little easier for others....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/cbl-expands-playoff-format/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "From fireworks to family fun, Barrie finalizes New Year's Eve celebration plans",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1958,
-    "buzzScore": 93,
-    "summary": "The countdown to 2027 is on, and Barrie has put the finishing touches on its New Year's Eve celebration, unveiling the full schedule of free entertainment, family activities and two fireworks displays, including a quieter option for those s...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/from-fireworks-to-family-fun-barrie-finalizes-new-years-eve-celebration-plans/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Ramara residents raise more than $8,400 to help families over the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1957,
-    "buzzScore": 96,
-    "summary": "Residents, businesses and community organizations in Ramara have come together to help families struggling with rising living costs, raising thousands of dollars and collecting hundreds of pounds of food ahead of the holidays....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ramara-feeding-families-campaign/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Police investigating reports a Barrie bus driver was assaulted",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1956,
-    "buzzScore": 82,
-    "summary": "Barrie Police are investigating reports of an assault on a Barrie Transit driver....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-bus-driver-assaulted/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Lowe’s hat trick sparks third-period surge as Colts snap skid against Brampton",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1955,
-    "buzzScore": 93,
-    "summary": "A little extra motivation in practice can go a long way....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/lowe-hat-trick-helps-barrie-win/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
