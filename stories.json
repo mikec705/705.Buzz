@@ -1,31 +1,13 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Stretch of Highway 400 closed due to jackknifed transport truck, severe weather",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 2000,
-    "buzzScore": 97,
-    "summary": "OPP reports the highway was shut down between county roads 88 and 89 Friday night...",
-    "image": "https://www.vmcdn.ca/f/files/shared/police/2021-05-20-opp-cruiser.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/stretch-of-highway-400-closed-due-to-jackknifed-transport-truck-severe-weather-13151543",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-1",
     "title": "Sold-out stadium, fan march, ticket woes: World Cup d&#233;j&#224; vu for Vancouver&#39;s MLS final",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
-    "sortOrder": 1999,
-    "buzzScore": 95,
+    "sortOrder": 2000,
+    "buzzScore": 82,
     "summary": "VANCOUVER — With a sellout crowd of 50,000-plus soccer fans at BC Place, and a scheduled march of enthusiastic supporters to the stadium, you could be forgiven for thinking World Cup fever was back in Vancouver....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/70fddce02469474e248652b050ce30ee063fe412c076592472493758653cf7eb.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/sold-out-stadium-fan-march-ticket-woes-world-cup-deja-vu-for-vancouvers-mls-final-13146795",
@@ -36,17 +18,35 @@
     ]
   },
   {
+    "id": "midlandtoday-1",
+    "title": "Ottawa extends deadline again for Ontario to create child-care spaces",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1999,
+    "buzzScore": 91,
+    "summary": "TORONTO — The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces, saving projects that some operators and advocates said had been jeopardized by the old deadlines....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f7493b26f2b7e1e3c3e03d75365cebab89c5927c0c0c205b0624343d6f3338c4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/ottawa-extends-deadline-again-for-ontario-to-create-child-care-spaces-13151462",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
     "id": "midlandtoday-2",
-    "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
+    "title": "Stretch of Highway 400 closed due to jackknifed transport truck, severe weather",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
     "sortOrder": 1998,
-    "buzzScore": 90,
-    "summary": "OTTAWA — Canada has refused France's extradition request for Hassan Diab three years after the Ottawa man was found guilty of a 1980 bombing in Paris, France's national counterterrorism prosecutor's office says....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9d4e3e2b018af6c608ac4b9cae72d9ba450f6c179b52c90c66b91b77122f94c9.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-13149414",
+    "buzzScore": 88,
+    "summary": "OPP reports the highway was shut down between county roads 88 and 89 Friday night...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/2021-05-20-opp-cruiser.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/stretch-of-highway-400-closed-due-to-jackknifed-transport-truck-severe-weather-13151543",
     "tags": [
       "Midland",
       "News",
@@ -55,16 +55,16 @@
   },
   {
     "id": "midlandtoday-3",
-    "title": "Ottawa extends deadline again for Ontario to create child-care spaces",
+    "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
     "sortOrder": 1997,
-    "buzzScore": 82,
-    "summary": "TORONTO — The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f7493b26f2b7e1e3c3e03d75365cebab89c5927c0c0c205b0624343d6f3338c4.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/ontario-news/ottawa-extends-deadline-again-for-ontario-to-create-child-care-spaces-13151462",
+    "buzzScore": 80,
+    "summary": "OTTAWA — Canada has refused France's extradition request for Hassan Diab three years after the Ottawa man was found guilty of a 1980 bombing in Paris, France's national counterterrorism prosecutor's office says....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9d4e3e2b018af6c608ac4b9cae72d9ba450f6c179b52c90c66b91b77122f94c9.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-13149414",
     "tags": [
       "Midland",
       "News",
@@ -79,7 +79,7 @@
     "location": "Midland, ON",
     "timestamp": "Dec 19",
     "sortOrder": 1996,
-    "buzzScore": 84,
+    "buzzScore": 86,
     "summary": "As of Friday, campaign has collected 3,954 toys, 8,377 pounds of food, $22,673.94 in cash and gift card donations...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/charity/20261113-county-of-simcoe-paramedic-services-kick-off-24th-annual-food-and-toy-drive-1.jpg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/paramedic-services-food-and-toy-drive-wraps-up-sunday-13147514",
@@ -97,7 +97,7 @@
     "location": "Midland, ON",
     "timestamp": "Dec 19",
     "sortOrder": 1995,
-    "buzzScore": 86,
+    "buzzScore": 95,
     "summary": "The B.C. government says it has lifted the suspension on loan payments for students at 185 private post-secondary institutions that have had payments cut off since last month amid misappropriation concerns....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/74f980f28cb8ce59245940762d7fbcfd45f5bbce9412e1aba5f3f91359b73f11.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/bc-lifts-student-loan-freeze-for-185-post-secondary-institutions-13151335",
@@ -115,7 +115,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 19",
     "sortOrder": 1975,
-    "buzzScore": 84,
+    "buzzScore": 87,
     "summary": "NEW YORK (AP) — An Army soldier on the team that captured ex-Venezuelan President Nicolás Maduro was convicted of wire fraud Friday after he was accused of using military secrets to win over $400,000 in Polymarket bets involving Maduro’s do...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4ff797808eeb17049885e25961145b4801ac94e20f63707abdb5f734229f7106.jpg;w=960",
     "url": "https://www.barrietoday.com/world-news/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela-13151081",
@@ -127,13 +127,49 @@
   },
   {
     "id": "barrie-360-0",
-    "title": "Make the most of holiday parties and get-togethers: A guide to being a better guest",
+    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 19",
     "sortOrder": 1960,
-    "buzzScore": 83,
+    "buzzScore": 90,
+    "summary": "Decorate the tree....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Carly Rae Jepsen says she's a 'late-in-life gamer' after her song gets 'GTA VI' boost",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1959,
+    "buzzScore": 95,
+    "summary": "Carly Rae Jepsen says she may become a \"late-in-life gamer\" after buying a PlayStation to play an outlaw video game that features one of her songs....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/carly-rae-jepsen-gtaiv-song-boost/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Make the most of holiday parties and get-togethers: A guide to being a better guest",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1958,
+    "buzzScore": 82,
     "summary": "You've been invited to a holiday get-together — good for you....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/holiday-party-better-guest-guide/",
@@ -144,14 +180,14 @@
     ]
   },
   {
-    "id": "barrie-360-1",
+    "id": "barrie-360-3",
     "title": "VIDEO: driver charged for running red light, leading to Barrie crash",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 18",
-    "sortOrder": 1959,
-    "buzzScore": 84,
+    "sortOrder": 1957,
+    "buzzScore": 80,
     "summary": "A man has been charged after his alleged failure to stop for a red light caused a three-vehicle crash in Barrie on Thursday morning....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/barrie-crash-red-light-charge-video/",
@@ -162,14 +198,14 @@
     ]
   },
   {
-    "id": "barrie-360-2",
+    "id": "barrie-360-4",
     "title": "CBL expands playoffs to six teams for 2027 season",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 18",
-    "sortOrder": 1958,
-    "buzzScore": 93,
+    "sortOrder": 1956,
+    "buzzScore": 91,
     "summary": "The road to the Dominico Cup is getting a little longer for some teams and potentially a little easier for others....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/cbl-expands-playoff-format/",
@@ -180,14 +216,14 @@
     ]
   },
   {
-    "id": "barrie-360-3",
+    "id": "barrie-360-5",
     "title": "From fireworks to family fun, Barrie finalizes New Year's Eve celebration plans",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 18",
-    "sortOrder": 1957,
-    "buzzScore": 89,
+    "sortOrder": 1955,
+    "buzzScore": 96,
     "summary": "The countdown to 2027 is on, and Barrie has put the finishing touches on its New Year's Eve celebration, unveiling the full schedule of free entertainment, family activities and two fireworks displays, including a quieter option for those s...",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/from-fireworks-to-family-fun-barrie-finalizes-new-years-eve-celebration-plans/",
@@ -195,6 +231,78 @@
       "Barrie",
       "Community",
       "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "Pandemic confusion left local man&#39;s drunk-driving case unresolved for years",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1936,
+    "buzzScore": 82,
+    "summary": "'You’ve been putting the public at risk for decades now,' judge tells repeat offender; court imposes six-year driving ban...",
+    "image": "https://www.vmcdn.ca/f/files/shared/keys_drink_stock.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/court/pandemic-confusion-left-local-mans-drunk-driving-case-unresolved-for-years-13148587",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Stretch of Hwy. 400 closed due to jackknifed truck, severe weather",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1918,
+    "buzzScore": 87,
+    "summary": "OPP reports the highway was shut down between county roads 88 and 89 Friday night...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/2021-05-20-opp-cruiser.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/stretch-of-hwy-400-closed-due-to-jackknifed-truck-severe-weather-13151537",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "WOOD, Vernon Glenn",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1917,
+    "buzzScore": 86,
+    "summary": "Passed away, surrounded by his family, on December 15th, 2026, at the age of 77...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/vernon-wood.jpg;w=960",
+    "url": "https://www.orilliamatters.com/obituaries/wood-vernon-glenn-13151488",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Rubio determines Somali refugees without permanent residence can be deported",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1895,
+    "buzzScore": 97,
+    "summary": "WASHINGTON (AP) — Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ab0400b25693b55a3bcb64d13dd27f066213a187c98c782f36f10349d9297152.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/world-news/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported-13151380",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -231,78 +339,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-4",
-    "title": "Pandemic confusion left local man&#39;s drunk-driving case unresolved for years",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1936,
-    "buzzScore": 93,
-    "summary": "'You’ve been putting the public at risk for decades now,' judge tells repeat offender; court imposes six-year driving ban...",
-    "image": "https://www.vmcdn.ca/f/files/shared/keys_drink_stock.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/court/pandemic-confusion-left-local-mans-drunk-driving-case-unresolved-for-years-13148587",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-0",
-    "title": "Stretch of Hwy. 400 closed due to jackknifed truck, severe weather",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1920,
-    "buzzScore": 83,
-    "summary": "OPP reports the highway was shut down between county roads 88 and 89 Friday night...",
-    "image": "https://www.vmcdn.ca/f/files/shared/police/2021-05-20-opp-cruiser.jpg;w=960",
-    "url": "https://www.orilliamatters.com/police-beat/stretch-of-hwy-400-closed-due-to-jackknifed-truck-severe-weather-13151537",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-2",
-    "title": "WOOD, Vernon Glenn",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1918,
-    "buzzScore": 90,
-    "summary": "Passed away, surrounded by his family, on December 15th, 2026, at the age of 77...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/vernon-wood.jpg;w=960",
-    "url": "https://www.orilliamatters.com/obituaries/wood-vernon-glenn-13151488",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-5",
-    "title": "Rubio determines Somali refugees without permanent residence can be deported",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1895,
-    "buzzScore": 80,
-    "summary": "WASHINGTON (AP) — Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ab0400b25693b55a3bcb64d13dd27f066213a187c98c782f36f10349d9297152.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/world-news/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported-13151380",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
