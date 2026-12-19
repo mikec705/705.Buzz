@@ -1,6 +1,384 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "AI hacked my toaster! How to guard against the latest wave of security breaches",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 2000,
+    "buzzScore": 96,
+    "summary": "AI is making cybercrime faster, easier and harder to spot. Cybersecurity expert Lina Dabit explains what you need to know...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/bg1226-q_a-cyber-security_optimized.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/ai-hacked-my-toaster-how-to-guard-against-the-latest-wave-of-security-breaches-13150977",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Vision 2050 paper warns Georgian Bay faces irreversible damage",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1999,
+    "buzzScore": 81,
+    "summary": "Georgian Bay Association calling for collaborative conservation as development, climate change, pollution put growing pressure on eastern and northern Georgian Bay...",
+    "image": "https://www.vmcdn.ca/f/files/shared/bigread/storyimages/adobestock_368512857.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/vision-2050-paper-warns-georgian-bay-faces-irreversible-damage-13139416",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "THE PAIKIN PODCAST: Is Carney remaking our place in the world?",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1998,
+    "buzzScore": 93,
+    "summary": "Hosted by one of Canada's most respected journalists, Steve Paikin's podcast is featured here every Saturday morning in cooperation with Village Media...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/paikinpodcast_canadasworld_2000x1333.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/the-paikin-podcast-is-carney-remaking-our-place-in-the-world-13148739",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "COLUMN: Overplayed Christmas songs sour Wendy&#39;s festive spirit",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1997,
+    "buzzScore": 88,
+    "summary": "Columnist admits some things grate on her around Christmas — starting all versions of The Grinch...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/miscellaneous-stock-images/20261215christmasmusic.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/column-overplayed-christmas-songs-sour-wendys-festive-spirit-13134043",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1996,
+    "buzzScore": 91,
+    "summary": "BUNIA, Congo (AP) — The head of the World Health Organization arrived in the eastern Congolese city of Bunia on Saturday to push for a truce, as worsening insecurity hampers efforts to contain the country’s Ebola outbreak....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f30fe20e6b5ac4bd7082a80fbceeadf3597c411e2792208eafb9c9d567bd0b58.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response-13151781",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Flush with cash, Canada&#39;s military spent 2026 in &#39;construction mode&#39;: defence chief",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1995,
+    "buzzScore": 90,
+    "summary": "OTTAWA — As Canada's military starts to absorb billions of dollars from a federal government that's quickly shifting funding to defence, the head of the Canadian Armed Forces is describing the past year as a period of transition and buildin...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b9ef24fddadb0c19dea0fe18211424d17b16a257a87cf40468577cf84c0ecf13.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/flush-with-cash-canadas-military-spent-2026-in-construction-mode-defence-chief-13151752",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "LETTER: Public deserves &#39;careful scrutiny&#39; of taxpayer dollars",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1979,
+    "buzzScore": 93,
+    "summary": "'Why should Ontarians have to fight for access to information concerning the spending of their own money?' asks letter writer...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/11112025queensparktoronto.jpg;w=960",
+    "url": "https://www.barrietoday.com/letters-to-the-editor/letter-public-deserves-careful-scrutiny-of-taxpayer-dollars-13140877",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "COLUMN: Carpenter-farmer helped build Holly from its earliest days",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1976,
+    "buzzScore": 85,
+    "summary": "Mahlon Srigley used woodworking skills to help construct hamlet's log church in 1859 and a school the following year...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/images/columns/20261204-postcard-memories-innisfil.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/column-carpenter-farmer-helped-build-holly-from-its-earliest-days-13108012",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1960,
+    "buzzScore": 97,
+    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1959,
+    "buzzScore": 89,
+    "summary": "Decorate the tree....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Carly Rae Jepsen says she's a 'late-in-life gamer' after her song gets 'GTA VI' boost",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1958,
+    "buzzScore": 84,
+    "summary": "Carly Rae Jepsen says she may become a \"late-in-life gamer\" after buying a PlayStation to play an outlaw video game that features one of her songs....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/carly-rae-jepsen-gtaiv-song-boost/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Ottawa extends deadline again for Ontario to create child-care spaces",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1957,
+    "buzzScore": 89,
+    "summary": "The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces, saving projects that some operators and advocates said had been jeopardized by the old deadlines....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ottawa-extends-ont-child-care-spaces-deadline/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Make the most of holiday parties and get-togethers: A guide to being a better guest",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "You've been invited to a holiday get-together — good for you....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/holiday-party-better-guest-guide/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "VIDEO: driver charged for running red light, leading to Barrie crash",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 18",
+    "sortOrder": 1955,
+    "buzzScore": 81,
+    "summary": "A man has been charged after his alleged failure to stop for a red light caused a three-vehicle crash in Barrie on Thursday morning....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-crash-red-light-charge-video/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "BEYOND LOCAL: Man builds festive photo booth to thank mental health facility that &#39;really helped&#39; him",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1939,
+    "buzzScore": 81,
+    "summary": "'Having the structure really helped,' says Lenny Goodwin, who invites residents to take pictures and donate to the Penetanguishene hospital that helped him through a difficult time...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/20261215-935607421_10175796611365214_461742855664386360_n.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/beyond-local-man-builds-festive-photo-booth-to-thank-mental-health-facility-that-really-helped-him-13148963",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "MOVIE REVIEW: Marvel disappoints with its depressing &#39;Avengers: Doomsday&#39;",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1938,
+    "buzzScore": 96,
+    "summary": "There's probably never been a bigger and more talented cast assembled for any blockbuster, but given how little most of them get to do, all that feels like a waste, critic writes...",
+    "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/avengersdoomsdaypic1.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/movie-review-marvel-disappoints-with-its-depressing-avengers-doomsday-13150275",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "‘It comes down to tradition’: Simcoe County grower talks real trees",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1935,
+    "buzzScore": 94,
+    "summary": "Fred Somerville says removing half an inch from the trunk and immediately placing tree in water is the only proven way to maintain freshness...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/11302026nctreefarm1.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/it-comes-down-to-tradition-simcoe-county-grower-talks-real-trees-13128348",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "COLUMN: Routine vaccines can help protect hearts and brains",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1919,
+    "buzzScore": 83,
+    "summary": "'Our immune systems naturally become less effective as we age, making us more vulnerable to infections and serious complications,' says Dr. Colin Lee...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/miscellaneous-feature-photos/pexels-rfstudio-3825529.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-routine-vaccines-can-help-protect-hearts-and-brains-13137103",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "McIsaac warns &#39;hard choices&#39; ahead for county budget",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1916,
+    "buzzScore": 91,
+    "summary": "'None of this happened overnight, and no one person caused it. But we all feel the draft now, and it is getting colder,' says former Orillia mayor...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/county-of-simcoe/12092026nccountycouncil3.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/mcisaac-warns-hard-choices-ahead-for-county-budget-13149816",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "TBM will continue to support local farm safety association",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1899,
+    "buzzScore": 83,
+    "summary": "Council agrees to make a $500 donation group that promotes safe farming practices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/2018-05-21-apto-farmer-rb.JPG;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/tbm-will-continue-to-support-local-farm-safety-association-13147058",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "As Canada works on industrial carbon pricing, it can draw lessons from other markets",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1895,
+    "buzzScore": 88,
+    "summary": "OTTAWA — Nearly two years after Prime Minister Mark Carney campaigned on a pledge to strengthen Canada's industrial carbon pricing system, it's been a slow-moving work in progress....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e8fd767971fbe38d15df99bf24348d6f30a274711014925f90cde839b620f0b3.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/national-news/as-canada-works-on-industrial-carbon-pricing-it-can-draw-lessons-from-other-markets-13151753",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Sold-out stadium, fan march, ticket woes: World Cup d&#233;j&#224; vu for Vancouver&#39;s MLS final",
     "category": "News",
     "source": "MidlandToday",
@@ -11,24 +389,6 @@
     "summary": "VANCOUVER — With a sellout crowd of 50,000-plus soccer fans at BC Place, and a scheduled march of enthusiastic supporters to the stadium, you could be forgiven for thinking World Cup fever was back in Vancouver....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/70fddce02469474e248652b050ce30ee063fe412c076592472493758653cf7eb.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/sold-out-stadium-fan-march-ticket-woes-world-cup-deja-vu-for-vancouvers-mls-final-13146795",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-1",
-    "title": "Ottawa extends deadline again for Ontario to create child-care spaces",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1999,
-    "buzzScore": 91,
-    "summary": "TORONTO — The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces, saving projects that some operators and advocates said had been jeopardized by the old deadlines....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f7493b26f2b7e1e3c3e03d75365cebab89c5927c0c0c205b0624343d6f3338c4.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/ontario-news/ottawa-extends-deadline-again-for-ontario-to-create-child-care-spaces-13151462",
     "tags": [
       "Midland",
       "News",
@@ -123,78 +483,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1960,
-    "buzzScore": 90,
-    "summary": "Decorate the tree....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Carly Rae Jepsen says she's a 'late-in-life gamer' after her song gets 'GTA VI' boost",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1959,
-    "buzzScore": 95,
-    "summary": "Carly Rae Jepsen says she may become a \"late-in-life gamer\" after buying a PlayStation to play an outlaw video game that features one of her songs....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/carly-rae-jepsen-gtaiv-song-boost/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Make the most of holiday parties and get-togethers: A guide to being a better guest",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1958,
-    "buzzScore": 82,
-    "summary": "You've been invited to a holiday get-together — good for you....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/holiday-party-better-guest-guide/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "VIDEO: driver charged for running red light, leading to Barrie crash",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 18",
-    "sortOrder": 1957,
-    "buzzScore": 80,
-    "summary": "A man has been charged after his alleged failure to stop for a red light caused a three-vehicle crash in Barrie on Thursday morning....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-crash-red-light-charge-video/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
