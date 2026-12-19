@@ -1,12 +1,84 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "AI hacked my toaster! How to guard against the latest wave of security breaches",
+    "title": "Waubaushene mom&#39;s handmade Christmas wreaths are for the birds",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
     "sortOrder": 2000,
+    "buzzScore": 81,
+    "summary": "Inspired by generations of resourceful women, Amanda Munro is passing along the joy of creating and giving to her five-year-old daughter...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-18munromr.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/waubaushene-moms-handmade-christmas-wreaths-are-for-the-birds-13147588",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Two women struck by gunfire in downtown Toronto: police",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1999,
+    "buzzScore": 93,
+    "summary": "TORONTO — Toronto police say two women were struck by gunfire early Saturday. Officers first responded to reports of a shooting outside a hotel in the area of Richmond Street West and University Avenue in downtown Toronto at around 6:55 a.m...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/two-women-struck-by-gunfire-in-downtown-toronto-police-13152039",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "‘Why was this tree cut?’: Naturalist questions Hwy. 11 clearing",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1998,
+    "buzzScore": 84,
+    "summary": "'Old oaks and other heritage trees growing along highways and roads should be protected,' says Orillia naturalist Bob Bowles...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/environment/20261217bobbowlesmotheroak.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/why-was-this-tree-cut-naturalist-questions-hwy-11-clearing-13145054",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Ford government won’t commit to public release of key study on emergency departments’ staffing needs",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1997,
+    "buzzScore": 95,
+    "summary": "Emergency department leaders say they believe it will show the province needs to dramatically increase spending...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/cp177379440.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/the-trillium/ford-government-wont-commit-to-public-release-of-key-study-on-emergency-departments-staffing-needs-13149654",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "AI hacked my toaster! How to guard against the latest wave of security breaches",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1996,
     "buzzScore": 96,
     "summary": "AI is making cybercrime faster, easier and harder to spot. Cybersecurity expert Lina Dabit explains what you need to know...",
     "image": "https://www.vmcdn.ca/f/files/closerlook/bg1226-q_a-cyber-security_optimized.jpg;w=960",
@@ -18,14 +90,14 @@
     ]
   },
   {
-    "id": "midlandtoday-1",
+    "id": "midlandtoday-5",
     "title": "Vision 2050 paper warns Georgian Bay faces irreversible damage",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
-    "sortOrder": 1999,
-    "buzzScore": 81,
+    "sortOrder": 1995,
+    "buzzScore": 90,
     "summary": "Georgian Bay Association calling for collaborative conservation as development, climate change, pollution put growing pressure on eastern and northern Georgian Bay...",
     "image": "https://www.vmcdn.ca/f/files/shared/bigread/storyimages/adobestock_368512857.jpeg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/vision-2050-paper-warns-georgian-bay-faces-irreversible-damage-13139416",
@@ -36,21 +108,381 @@
     ]
   },
   {
-    "id": "midlandtoday-2",
+    "id": "barrietoday-0",
+    "title": "COLUMN: Barrie Colts have a long way to go in their rebuild",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1980,
+    "buzzScore": 97,
+    "summary": "'Colts will need to hit a home run in this year’s OHL Priority Selection, or the Import Draft that follows. In fact, the club may need to find a true gem in both of those drafts'...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/barrie-colts/2026121haganbachns1.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/column-barrie-colts-have-a-long-way-to-go-in-their-rebuild-13152033",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "At 60, Victoria Harbour&#39;s Sherry Middaugh still chasing gold",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1979,
+    "buzzScore": 90,
+    "summary": "Representing Barrie Curling Club, Middaugh skips team that includes third Karri-Lee Grant, second Melissa Foster and lead Jane Hooper Perroud...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/sports/2026-12-15teammr.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/victoria-harbour-sherry-middaugh-back-to-back-curling-champion-13151228",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Sweet success: You&#39;ve had pineapple, but ever had an Angus pineapple?",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1978,
+    "buzzScore": 82,
+    "summary": "Giovanni Ferri and his young daughter harvested the fruit 19 months after rooting grocery-store pineapple crown and transferring it to their climate-controlled greenhouse...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/18122926giovanniferri1.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/sweet-success-youve-had-pineapple-but-ever-had-an-angus-pineapple-13149915",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "Catholic board&#39;s Christmas campaign supports dozens of families",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1976,
+    "buzzScore": 89,
+    "summary": "The Simcoe Muskoka Catholic District School Board’s annual Christmas Wish Campaign raised $26,857.85 this year, supporting 47 families with gifts, food and essential items...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/catholic-boards-christmas-campaign-supports-dozens-of-families-13150795",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1960,
+    "buzzScore": 93,
+    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1959,
+    "buzzScore": 81,
+    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1958,
+    "buzzScore": 81,
+    "summary": "Decorate the tree....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1957,
+    "buzzScore": 91,
+    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Carly Rae Jepsen says she's a 'late-in-life gamer' after her song gets 'GTA VI' boost",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1956,
+    "buzzScore": 84,
+    "summary": "Carly Rae Jepsen says she may become a \"late-in-life gamer\" after buying a PlayStation to play an outlaw video game that features one of her songs....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/carly-rae-jepsen-gtaiv-song-boost/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Ottawa extends deadline again for Ontario to create child-care spaces",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1955,
+    "buzzScore": 90,
+    "summary": "The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces, saving projects that some operators and advocates said had been jeopardized by the old deadlines....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ottawa-extends-ont-child-care-spaces-deadline/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "1,775 steps: Local senior makes CN Tour climb, raises $1,500 for United Way",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1940,
+    "buzzScore": 90,
+    "summary": "Brian Burnie, 73, completed the 144-flight trek in 46 minutes and 39 seconds...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/charity/20261210brianburnie1.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/1775-steps-local-senior-makes-cn-tour-climb-raises-1500-for-united-way-13136987",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "POSTCARD MEMORIES: How a longtime postmaster became a community&#39;s namesake",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1938,
+    "buzzScore": 91,
+    "summary": "Barclay isn’t big, but it memorializes a man that was big in his community...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/images/historic/20261214-barclays.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/postcard-memories/postcard-memories-how-a-longtime-postmaster-became-a-communitys-namesake-13130616",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "BEYOND LOCAL: Man builds festive photo booth to thank mental health facility that &#39;really helped&#39; him",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1935,
+    "buzzScore": 80,
+    "summary": "'Having the structure really helped,' says Lenny Goodwin, who invites residents to take pictures and donate to the Penetanguishene hospital that helped him through a difficult time...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/20261215-935607421_10175796611365214_461742855664386360_n.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/beyond-local-man-builds-festive-photo-booth-to-thank-mental-health-facility-that-really-helped-him-13148963",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "COLUMN: Christmas shopping trip in 1900 became near-death experience for worker lost in blizzard",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1920,
+    "buzzScore": 82,
+    "summary": "This Christmas night long ago could have been deadly if not for the keen ears of camp cook at Ragged Rapids, who rallied workmen to rescue their colleague...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/columns/david-town/raggedrapids-v2.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-christmas-shopping-trip-in-1900-became-near-death-experience-for-worker-lost-in-blizzard-13143546",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "MISHAW, David Ronald",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1919,
+    "buzzScore": 88,
+    "summary": "Passed away peacefully at Trillium Manor, Orillia on Friday December 18th, 2026, at the age of 86. David was born in Toronto Ontario, predeceased by his parents Ronald and Evelyn Mishaw. Beloved husband of Leona Budd-Mishaw....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/20261219-mishaw.jpg;w=960",
+    "url": "https://www.orilliamatters.com/obituaries/mishaw-david-ronald-13152111",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "At 60, Victoria Harbour&#39;s Sherry Middaugh is still chasing gold",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1918,
+    "buzzScore": 84,
+    "summary": "Wearing the maple leaf is 'incredibly special,' said Middaugh whose team will now chase a world championship in the spring...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/sports/2026-12-15teammr.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/victoria-harbour-sherry-middaugh-back-to-back-curling-champion-13148814",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "&#39;Our town would feel empty&#39;: Local families rally to save library",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1916,
+    "buzzScore": 84,
+    "summary": "Grassroots campaign gains momentum as mothers and grandmothers mobilize to protect their neighbourhood library amid plans to consolidate three branches...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/education/2026-12-15motherskidsmr.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/waubaushene-families-rally-to-save-library-13138355",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Coldwater club opening ice to newcomers for free curling event",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1915,
+    "buzzScore": 80,
+    "summary": "Three-hour afternoon session planned for Dec. 28...",
+    "image": "https://www.vmcdn.ca/f/files/kamloopsthisweek/images/sports/curling-stones.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/coldwater-club-opening-ice-to-newcomers-for-free-curling-event-13134274",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "Grey Highlands mayor wants to re-create local arena boards",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1900,
+    "buzzScore": 96,
+    "summary": "Arena boards with more “autonomy” the goal of the mayor’s resolution...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/rocklyn-arena.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/grey-highlands-mayor-wants-to-re-create-local-arena-boards-13147046",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "TBM will continue to support local farm safety association",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1896,
+    "buzzScore": 94,
+    "summary": "Council agrees to make a $500 donation group that promotes safe farming practices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/2018-05-21-apto-farmer-rb.JPG;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/tbm-will-continue-to-support-local-farm-safety-association-13147058",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
     "title": "THE PAIKIN PODCAST: Is Carney remaking our place in the world?",
     "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
     "timestamp": "Dec 19",
-    "sortOrder": 1998,
+    "sortOrder": 1895,
     "buzzScore": 93,
     "summary": "Hosted by one of Canada's most respected journalists, Steve Paikin's podcast is featured here every Saturday morning in cooperation with Village Media...",
     "image": "https://www.vmcdn.ca/f/files/closerlook/paikinpodcast_canadasworld_2000x1333.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/the-paikin-podcast-is-carney-remaking-our-place-in-the-world-13148739",
+    "url": "https://www.collingwoodtoday.ca/local-news/the-paikin-podcast-is-carney-remaking-our-place-in-the-world-13148739",
     "tags": [
-      "Midland",
+      "Collingwood",
       "News",
-      "MidlandToday"
+      "CollingwoodToday"
     ]
   },
   {
@@ -144,78 +576,6 @@
     ]
   },
   {
-    "id": "barrie-360-0",
-    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1960,
-    "buzzScore": 97,
-    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1959,
-    "buzzScore": 89,
-    "summary": "Decorate the tree....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Carly Rae Jepsen says she's a 'late-in-life gamer' after her song gets 'GTA VI' boost",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1958,
-    "buzzScore": 84,
-    "summary": "Carly Rae Jepsen says she may become a \"late-in-life gamer\" after buying a PlayStation to play an outlaw video game that features one of her songs....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/carly-rae-jepsen-gtaiv-song-boost/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Ottawa extends deadline again for Ontario to create child-care spaces",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1957,
-    "buzzScore": 89,
-    "summary": "The federal government has agreed to give Ontario extra time to create thousands of new child-care spaces, saving projects that some operators and advocates said had been jeopardized by the old deadlines....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ottawa-extends-ont-child-care-spaces-deadline/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
     "id": "barrie-360-4",
     "title": "Make the most of holiday parties and get-togethers: A guide to being a better guest",
     "category": "Community",
@@ -249,24 +609,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-1",
-    "title": "BEYOND LOCAL: Man builds festive photo booth to thank mental health facility that &#39;really helped&#39; him",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1939,
-    "buzzScore": 81,
-    "summary": "'Having the structure really helped,' says Lenny Goodwin, who invites residents to take pictures and donate to the Penetanguishene hospital that helped him through a difficult time...",
-    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/20261215-935607421_10175796611365214_461742855664386360_n.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/beyond-local-man-builds-festive-photo-booth-to-thank-mental-health-facility-that-really-helped-him-13148963",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
@@ -339,24 +681,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-1",
-    "title": "TBM will continue to support local farm safety association",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1899,
-    "buzzScore": 83,
-    "summary": "Council agrees to make a $500 donation group that promotes safe farming practices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/2018-05-21-apto-farmer-rb.JPG;w=960",
-    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/tbm-will-continue-to-support-local-farm-safety-association-13147058",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
