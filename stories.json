@@ -1,13 +1,31 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Whitecaps celebrate MLS Cup win with parade amid uncertainty over team&#39;s future",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 2000,
+    "buzzScore": 94,
+    "summary": "VICTORIA — German soccer superstar Thomas Mueller celebrated Vancouver's first Major League Soccer title by renaming Vancouver 'Win-couver' and, after taking a sip himself, drenched the chief executive officer of a German brewery in beer....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/70fddce02469474e248652b050ce30ee063fe412c076592472493758653cf7eb.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/whitecaps-celebrate-mls-cup-win-with-parade-amid-uncertainty-over-teams-future-13152374",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
     "title": "Penetanguishene museum offering two mornings of Christmas fun for local kids",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
-    "sortOrder": 2000,
-    "buzzScore": 93,
+    "sortOrder": 1999,
+    "buzzScore": 85,
     "summary": "Registration required for Dec. 22 and 23 programs...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/landmarks/20230808-pen-centennialmuseum-01.jpg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/penetanguishene-museum-offering-two-mornings-of-christmas-fun-for-local-kids-13149151",
@@ -18,14 +36,14 @@
     ]
   },
   {
-    "id": "midlandtoday-1",
+    "id": "midlandtoday-2",
     "title": "LETTER: Residents need &#39;clear answers&#39; on Hydro One project",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
-    "sortOrder": 1999,
-    "buzzScore": 87,
+    "sortOrder": 1998,
+    "buzzScore": 81,
     "summary": "'Public consultation should be a genuine democratic process, not merely a box-ticking exercise,' says letter writer...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/miscellaneous-stock-images/02202025powerlines.jpg;w=960",
     "url": "https://www.midlandtoday.ca/letters-to-the-editor/letter-residents-need-clear-answers-on-hydro-one-project-13131997",
@@ -36,14 +54,14 @@
     ]
   },
   {
-    "id": "midlandtoday-2",
+    "id": "midlandtoday-3",
     "title": "Federal funding for Montreal&#39;s Irish monument &#39;overdue&#39; but celebrated: groups",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
-    "sortOrder": 1998,
-    "buzzScore": 91,
+    "sortOrder": 1997,
+    "buzzScore": 92,
     "summary": "The Government of Canada is investing $15 million toward developing a permanent memorial at The Black Rock site in Montreal, a move celebrated by Irish groups who say it’s been long overdue....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b332b2fe4d36230c16becdf2cfa28b0c61cd6c5eac3e794dfeaa8e392a371b19.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/federal-funding-for-montreals-irish-monument-overdue-but-celebrated-groups-13152413",
@@ -54,14 +72,14 @@
     ]
   },
   {
-    "id": "midlandtoday-3",
+    "id": "midlandtoday-4",
     "title": "‘It just kind of snowballed’: Midland writer’s online novel makes leap to print",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 19",
-    "sortOrder": 1997,
-    "buzzScore": 84,
+    "sortOrder": 1996,
+    "buzzScore": 89,
     "summary": "Jules Arlidge’s ‘Duplicity’ being released by Wattpad Books as four-part series...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/arts/2026-12-11-jules-arlidge-duplicity.jpeg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/it-just-kind-of-snowballed-midland-writers-online-novel-makes-leap-to-print-13137407",
@@ -69,6 +87,456 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Waubaushene mom&#39;s handmade Christmas wreaths are for the birds",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1995,
+    "buzzScore": 84,
+    "summary": "Inspired by generations of resourceful women, Amanda Munro is passing along the joy of creating and giving to her five-year-old daughter...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-18munromr.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/waubaushene-moms-handmade-christmas-wreaths-are-for-the-birds-13147588",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "VIDEO: Fearless terrier confronts coyote in unsuccessful Barrie attack",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1979,
+    "buzzScore": 88,
+    "summary": "'I screamed at it and tried to scare it away and it worked. It got him away, but he was after my dog, for sure,' says west-end resident...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/19122026maple.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/video-fearless-terrier-confronts-coyote-in-unsuccessful-barrie-attack-13152159",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Mom&#39;s handmade Christmas wreaths are for the birds",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1978,
+    "buzzScore": 80,
+    "summary": "Inspired by generations of resourceful women, Waubaushene's Amanda Munro passing along the joy of creating and giving to her five-year-old daughter...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-18munromr.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/moms-handmade-christmas-wreaths-are-for-the-birds-13147818",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Fire call shows gaps in Collingwood&#39;s current system: firefighters",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1977,
+    "buzzScore": 93,
+    "summary": "'We have more tasks than we have people,' says union rep...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/landmarks/2026-12-17cwoodfirejo-001.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/fire-call-shows-gaps-in-collingwoods-current-system-firefighters-13151245",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "&#39;Trying not to give up hope&#39;: Family struggling after man&#39;s traumatic brain injury",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1976,
+    "buzzScore": 92,
+    "summary": "GoFundMe aims to help wife, four children as Michael Marriott remains at Southlake Health with neurological disorder and minimal responsiveness...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/people/2026-12-15-marriott.png;w=960",
+    "url": "https://www.barrietoday.com/local-news/trying-not-to-give-up-hope-family-struggling-after-mans-traumatic-brain-injury-13143337",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "&#39;Could happen to anyone&#39;: Residents fret about proposed vet clinic",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1975,
+    "buzzScore": 87,
+    "summary": "'I think the township should be looking at how they develop commercial properties within residential areas very carefully,' says Washago resident...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/ramara-township/20261215_rama_rd_property_development.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/could-happen-to-anyone-residents-fret-about-proposed-vet-clinic-13139808",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "We wish you a merry tax time: year-end tips that could pay off come spring",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1960,
+    "buzzScore": 97,
+    "summary": "Thinking about your tax bill doesn't necessarily scream holiday cheer, but there are some moves Canadians can make in the final days of 2026 that could make their returns more merry and bright come spring....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/spring-tax-year-end-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "How to avoid live-plucked down when shopping for a winter coat",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1959,
+    "buzzScore": 93,
+    "summary": "While public opposition to wearing fur has led many fashion brands to abandon it, the use of duck and goose feathers in winter coats has attracted far less attention....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/winter-coat-shopping-avoiding-live-plucked-down/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1958,
+    "buzzScore": 91,
+    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1957,
+    "buzzScore": 81,
+    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "Decorate the tree....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1955,
+    "buzzScore": 93,
+    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Student&#39;s &#39;vibrant&#39; nativity scene earns win in Christmas card contest",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1939,
+    "buzzScore": 90,
+    "summary": "Submission from Bracebridge Grade 9 student Angelina Powell 'was a true standout,' says Simcoe Muskoka Catholic District School Board chair...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/arts/20261217-smcdsb-xmas-card-contest.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/students-vibrant-nativity-scene-earns-win-in-christmas-card-contest-13147131",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "A new &#39;pretty amazing&#39; skating trail has opened in our region",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1938,
+    "buzzScore": 91,
+    "summary": "Newmarket residents took the first laps on Mulock Park’s 340-metre refrigerated Woodland Loop after the town’s ribbon-cutting ceremony earlier this week...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/events/2026-12-17-skate03.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/a-new-pretty-amazing-skating-trail-has-opened-in-our-region-13147154",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "COLUMN: Routine vaccines can help protect hearts and brains",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1937,
+    "buzzScore": 88,
+    "summary": "Evidence cited suggests flu vaccination among people at high risk of heart disease is associated with fewer heart attacks, strokes and cardiovascular deaths...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/miscellaneous-feature-photos/pexels-rfstudio-3825529.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/column-routine-vaccines-can-help-protect-hearts-and-brains-13137107",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "&#39;She does it all year&#39;: Local woman knitting comfort for women in crisis",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1935,
+    "buzzScore": 86,
+    "summary": "For the last seven years, Yvonne Fox has been knitting for the Fill a Purse for a Sister campaign...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/nmkthelpfillapurseyvonnedec2026.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/she-does-it-all-year-local-woman-knitting-comfort-for-women-in-crisis-13143487",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "VIDEO: Fearless terrier confronts coyote in unsuccessful attack",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1919,
+    "buzzScore": 88,
+    "summary": "'I screamed at it and tried to scare it away and it worked. It got him away, but he was after my dog, for sure,' says west-end resident...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/19122026maple.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/video-fearless-terrier-confronts-coyote-in-unsuccessful-attack-13152446",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Feeling &#39;victimized&#39;: Family of murdered student fights to keep killer behind bars",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1918,
+    "buzzScore": 86,
+    "summary": "Russell Colwell was hoping for unescorted absences from prison where he could get a driver's licence and a job...",
+    "image": "https://www.vmcdn.ca/f/files/sootoday/patrizia(2).png;w=960",
+    "url": "https://www.orilliamatters.com/court/feeling-victimized-family-of-murdered-student-fights-to-keep-killer-behind-bars-13138546",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "MOVIE REVIEW: Marvel disappoints with its depressing Avengers: Doomsday",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1917,
+    "buzzScore": 81,
+    "summary": "There's probably never been a bigger and more talented cast assembled for any blockbuster ... all that talent feels like a big waste...",
+    "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/avengersdoomsdaypic1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/movie-review-marvel-disappoints-with-its-depressing-avengers-doomsday-13149723",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "COLUMN: Overplayed Christmas songs can sour the festive spirit",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1916,
+    "buzzScore": 88,
+    "summary": "Columnist admits some things grate on her around Christmas — starting with films such as The Grinch...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/miscellaneous-stock-images/20261215christmasmusic.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-overplayed-christmas-songs-can-sour-the-festive-spirit-13136223",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Leprechauns break through, Ice Llamas complete thrilling comeback",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1915,
+    "buzzScore": 93,
+    "summary": "Dramatic games capped off first half of SportsKlub Orillia Ice Hockey season Friday night, highlighted by a long-awaited first victory and a late game-winner...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/hockey-45-copy.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/leprechauns-break-through-ice-llamas-complete-thrilling-comeback-13152041",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "Former policeman guilty of murder in ex-wife&#39;s shooting death",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1899,
+    "buzzScore": 83,
+    "summary": "Ahmet Duzguner, the jilted ex-husband, plotted to have his ex-wife killed in Alliston because 'he could not accept she had a new life and new partner,' says judge...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/court/20260914sibelcrop.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/court/former-policeman-guilty-of-murder-in-ex-wifes-shooting-death-13151493",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "&#39;It boggles my mind&#39;: MADD Simcoe president urges sober rides",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1897,
+    "buzzScore": 88,
+    "summary": "'Everyone that gets into a car with a driver knows the message, so why impaired driving continues to occur is beyond me,' says Wendy McLaughlin...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12152026maddcanada2.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/it-boggles-my-mind-madd-simcoe-president-urges-sober-rides-13149167",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "Grey Highlands mayor wants to re-create local arena boards",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1896,
+    "buzzScore": 88,
+    "summary": "Arena boards with more “autonomy” the goal of the mayor’s resolution...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/rocklyn-arena.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/grey-highlands-mayor-wants-to-re-create-local-arena-boards-13147046",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Two women struck by gunfire in downtown Toronto: police",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1895,
+    "buzzScore": 86,
+    "summary": "TORONTO — Toronto police say two women were struck by gunfire early Saturday. Officers first responded to reports of a shooting outside a hotel in the area of Richmond Street West and University Avenue in downtown Toronto at around 6:55 a.m...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/ontario-news/two-women-struck-by-gunfire-in-downtown-toronto-police-13152039",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -87,60 +555,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-5",
-    "title": "Waubaushene mom&#39;s handmade Christmas wreaths are for the birds",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1995,
-    "buzzScore": 91,
-    "summary": "Inspired by generations of resourceful women, Amanda Munro is passing along the joy of creating and giving to her five-year-old daughter...",
-    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-18munromr.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/waubaushene-moms-handmade-christmas-wreaths-are-for-the-birds-13147588",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-0",
-    "title": "&#39;Trying not to give up hope&#39;: Family struggling after man&#39;s traumatic brain injury",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1980,
-    "buzzScore": 91,
-    "summary": "GoFundMe aims to help wife, four children as Michael Marriott remains at Southlake Health with neurological disorder and minimal responsiveness...",
-    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/people/2026-12-15-marriott.png;w=960",
-    "url": "https://www.barrietoday.com/local-news/trying-not-to-give-up-hope-family-struggling-after-mans-traumatic-brain-injury-13143337",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrietoday-1",
-    "title": "&#39;Could happen to anyone&#39;: Residents fret about proposed vet clinic",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1979,
-    "buzzScore": 93,
-    "summary": "'I think the township should be looking at how they develop commercial properties within residential areas very carefully,' says Washago resident...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/ramara-township/20261215_rama_rd_property_development.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-news/could-happen-to-anyone-residents-fret-about-proposed-vet-clinic-13139808",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
@@ -198,96 +612,6 @@
     ]
   },
   {
-    "id": "barrie-360-0",
-    "title": "How to avoid live-plucked down when shopping for a winter coat",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1960,
-    "buzzScore": 88,
-    "summary": "While public opposition to wearing fur has led many fashion brands to abandon it, the use of duck and goose feathers in winter coats has attracted far less attention....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/winter-coat-shopping-avoiding-live-plucked-down/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1959,
-    "buzzScore": 96,
-    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1958,
-    "buzzScore": 93,
-    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1957,
-    "buzzScore": 90,
-    "summary": "Decorate the tree....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1956,
-    "buzzScore": 80,
-    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
     "id": "barrie-360-5",
     "title": "Carly Rae Jepsen says she's a 'late-in-life gamer' after her song gets 'GTA VI' boost",
     "category": "Community",
@@ -303,60 +627,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-0",
-    "title": "A new &#39;pretty amazing&#39; skating trail has opened in our region",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1940,
-    "buzzScore": 97,
-    "summary": "Newmarket residents took the first laps on Mulock Park’s 340-metre refrigerated Woodland Loop after the town’s ribbon-cutting ceremony earlier this week...",
-    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/events/2026-12-17-skate03.jpeg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/a-new-pretty-amazing-skating-trail-has-opened-in-our-region-13147154",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-1",
-    "title": "COLUMN: Routine vaccines can help protect hearts and brains",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1939,
-    "buzzScore": 92,
-    "summary": "Evidence cited suggests flu vaccination among people at high risk of heart disease is associated with fewer heart attacks, strokes and cardiovascular deaths...",
-    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/miscellaneous-feature-photos/pexels-rfstudio-3825529.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/column-routine-vaccines-can-help-protect-hearts-and-brains-13137107",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-3",
-    "title": "&#39;She does it all year&#39;: Local woman knitting comfort for women in crisis",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1937,
-    "buzzScore": 97,
-    "summary": "For the last seven years, Yvonne Fox has been knitting for the Fill a Purse for a Sister campaign...",
-    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/nmkthelpfillapurseyvonnedec2026.jpeg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/she-does-it-all-year-local-woman-knitting-comfort-for-women-in-crisis-13143487",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
@@ -378,60 +648,6 @@
     ]
   },
   {
-    "id": "orilliamatters-0",
-    "title": "MOVIE REVIEW: Marvel disappoints with its depressing Avengers: Doomsday",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1920,
-    "buzzScore": 87,
-    "summary": "There's probably never been a bigger and more talented cast assembled for any blockbuster ... all that talent feels like a big waste...",
-    "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/avengersdoomsdaypic1.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/movie-review-marvel-disappoints-with-its-depressing-avengers-doomsday-13149723",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-1",
-    "title": "COLUMN: Overplayed Christmas songs can sour the festive spirit",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1919,
-    "buzzScore": 89,
-    "summary": "Columnist admits some things grate on her around Christmas — starting with films such as The Grinch...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/miscellaneous-stock-images/20261215christmasmusic.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/column-overplayed-christmas-songs-can-sour-the-festive-spirit-13136223",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-2",
-    "title": "Leprechauns break through, Ice Llamas complete thrilling comeback",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1918,
-    "buzzScore": 88,
-    "summary": "Dramatic games capped off first half of SportsKlub Orillia Ice Hockey season Friday night, highlighted by a long-awaited first victory and a late game-winner...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/hockey-45-copy.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-sports/leprechauns-break-through-ice-llamas-complete-thrilling-comeback-13152041",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
     "id": "orilliamatters-4",
     "title": "Orillia streamer offers Leafs $2M to fire &#39;clueless&#39; coach",
     "category": "News",
@@ -447,78 +663,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-0",
-    "title": "Former policeman guilty of murder in ex-wife&#39;s shooting death",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1900,
-    "buzzScore": 88,
-    "summary": "Ahmet Duzguner, the jilted ex-husband, plotted to have his ex-wife killed in Alliston because 'he could not accept she had a new life and new partner,' says judge...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/court/20260914sibelcrop.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/court/former-policeman-guilty-of-murder-in-ex-wifes-shooting-death-13151493",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-2",
-    "title": "&#39;It boggles my mind&#39;: MADD Simcoe president urges sober rides",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1898,
-    "buzzScore": 85,
-    "summary": "'Everyone that gets into a car with a driver knows the message, so why impaired driving continues to occur is beyond me,' says Wendy McLaughlin...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12152026maddcanada2.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/it-boggles-my-mind-madd-simcoe-president-urges-sober-rides-13149167",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-4",
-    "title": "Grey Highlands mayor wants to re-create local arena boards",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1896,
-    "buzzScore": 90,
-    "summary": "Arena boards with more “autonomy” the goal of the mayor’s resolution...",
-    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/rocklyn-arena.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/grey-highlands-mayor-wants-to-re-create-local-arena-boards-13147046",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-5",
-    "title": "Two women struck by gunfire in downtown Toronto: police",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1895,
-    "buzzScore": 82,
-    "summary": "TORONTO — Toronto police say two women were struck by gunfire early Saturday. Officers first responded to reports of a shooting outside a hotel in the area of Richmond Street West and University Avenue in downtown Toronto at around 6:55 a.m...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/ontario-news/two-women-struck-by-gunfire-in-downtown-toronto-police-13152039",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
