@@ -1,13 +1,85 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "title": "Town of Midland hosting public meeting regarding 2027 budget",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 20",
     "sortOrder": 2000,
+    "buzzScore": 81,
+    "summary": "Meeting scheduled to take place Jan. 7 at town hall...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/landmarks/20240512-midland-municipal.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/town-of-midland-hosting-public-meeting-regarding-2027-budget-13150751",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Luggage maker Heys says vendors, not Costco, bear cost of generous return policy",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1999,
     "buzzScore": 96,
+    "summary": "TORONTO — A luggage company says it wants Costco Canada shoppers to know it is often the product makers, not the big box store, shouldering the cost of goods returned to the retailer....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/898bdff1521c652c46f1c0928dfa45b5e6104ecd090e3862c90c0b10b5767286.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/luggage-maker-heys-says-vendors-not-costco-bear-cost-of-generous-return-policy-13152890",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Non-U.S. exports soar as Canada works to diversify its global trade tries",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1998,
+    "buzzScore": 91,
+    "summary": "OTTAWA — Since taking office, Prime Minister Mark Carney has been circling the globe, shaking hands and promoting economic ties with Canada in a bid to diversify trade. Carney said Wednesday that Canada's exports to countries other than the...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6cba7475e2f85c0c4c2d437dc2bd1980cd694e49575576dd1b8bd67dd52701a3.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/non-us-exports-soar-as-canada-works-to-diversify-its-global-trade-tries-13152889",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1997,
+    "buzzScore": 86,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-18-0034-wye-marsh.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13138274",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1996,
+    "buzzScore": 94,
     "summary": "WASHINGTON (AP) — The Senate has approved a sweeping overhaul of college sports , dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an indus...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/1e8729cac5b9ab6b77f451bb7b3fc08bd1ba62ad491243c33663a1c5451fe314.jpg;w=960",
     "url": "https://www.midlandtoday.ca/world-news/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump-13152835",
@@ -18,14 +90,14 @@
     ]
   },
   {
-    "id": "midlandtoday-1",
+    "id": "midlandtoday-5",
     "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority&#39;s final acts",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 20",
-    "sortOrder": 1999,
-    "buzzScore": 92,
+    "sortOrder": 1995,
+    "buzzScore": 80,
     "summary": "WASHINGTON (AP) — The Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees as Republicans try to fill as many positions as possible before they lose power at the beginning of next year....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a0012e6aefbf04b052f58e4f5b0d49fae344accaa00553239f0b1ab1461a80db.jpg;w=960",
     "url": "https://www.midlandtoday.ca/world-news/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts-13152827",
@@ -33,6 +105,276 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "COLUMN: Collingwood was birthplace of best-selling Canadian poet",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1980,
+    "buzzScore": 97,
+    "summary": "It is estimated that Edna Jaques wrote 3,000 poems in her lifetime...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/jaquescrop.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/column-collingwood-was-birthplace-of-best-selling-canadian-poet-13119437",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1977,
+    "buzzScore": 96,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20260413goodmorningbarriebirdrobin.jpg;w=960",
+    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13143060",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "In memory of Sandra Beryl Bingham",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1976,
+    "buzzScore": 90,
+    "summary": "Sandra passed away three years ago, on December 20, 2023. Our family could not imagine how we were going to get by without her. We have since realized that she built such a solid, loving and resilient family that we can get through anything...",
+    "image": "https://www.vmcdn.ca/f/files/shared/20230710candle_flame.jpg;w=960",
+    "url": "https://www.barrietoday.com/in-memoriam/in-memory-of-sandra-beryl-bingham-13146586",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Howard scores first OHL goal in overtime to give Colts 2-1 win over Brantford",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1960,
+    "buzzScore": 94,
+    "summary": "Christmas came early to Sadlon Arena, and Luke Howard made sure every Barrie Colts fan went home happy....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-overtime-win-bulldogs-luke-howard-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "We wish you a merry tax time: year-end tips that could pay off come spring",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1959,
+    "buzzScore": 84,
+    "summary": "Thinking about your tax bill doesn't necessarily scream holiday cheer, but there are some moves Canadians can make in the final days of 2026 that could make their returns more merry and bright come spring....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/spring-tax-year-end-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "How to avoid live-plucked down when shopping for a winter coat",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1958,
+    "buzzScore": 85,
+    "summary": "While public opposition to wearing fur has led many fashion brands to abandon it, the use of duck and goose feathers in winter coats has attracted far less attention....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/winter-coat-shopping-avoiding-live-plucked-down/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1957,
+    "buzzScore": 83,
+    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1956,
+    "buzzScore": 97,
+    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1955,
+    "buzzScore": 90,
+    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Can pop culture build trust in police? Professors question that approach",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1940,
+    "buzzScore": 97,
+    "summary": "York police say a Grand Theft Auto-themed arrest video broadened its reach, while a U of T professor argues public trust requires deeper operational and accountability changes...",
+    "image": "https://i.ytimg.com/vi/ORgTBhxkIVc/0.jpg",
+    "url": "https://www.innisfiltoday.ca/police-beat/can-pop-culture-build-trust-in-police-professors-question-that-approach-13136991",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1937,
+    "buzzScore": 80,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-12-14-good-morning-innisfil-7.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13138326",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Highway 11 southbound closed in Gravenhurst following incident",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1920,
+    "buzzScore": 89,
+    "summary": "No injuries have been reported after a transport truck jackknifed at the bend...",
+    "image": "https://www.vmcdn.ca/f/files/shared/transportation/roadclosedadobestock_28222162.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/highway-11-southbound-closed-in-gravenhurst-following-incident-13152905",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "&#39;Exciting moment&#39;: Teaching unit could connect 1,000 north Simcoe residents with primary care",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1919,
+    "buzzScore": 96,
+    "summary": "Years in the making, partnership aims to ease the family doctor shortage while encouraging a new generation of physicians to put down roots in north Simcoe...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/health/2026-12-16doctorsmr(1)g.png;w=960",
+    "url": "https://www.orilliamatters.com/local-news/midland-teaching-clinic-family-doctors-13144419",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1916,
+    "buzzScore": 89,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-12-14-gm-upper-millen-trail-after-rain-behind-poly-dd.jpg;w=960",
+    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13133352",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "Catholic board&#39;s Christmas campaign supports families in region",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1900,
+    "buzzScore": 82,
+    "summary": "Annual Christmas Wish initiative raised $26,857.85 this year, supporting 47 families with gifts, food and essential items...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13151501",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -126,78 +468,6 @@
     ]
   },
   {
-    "id": "barrie-360-0",
-    "title": "We wish you a merry tax time: year-end tips that could pay off come spring",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1960,
-    "buzzScore": 80,
-    "summary": "Thinking about your tax bill doesn't necessarily scream holiday cheer, but there are some moves Canadians can make in the final days of 2026 that could make their returns more merry and bright come spring....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/spring-tax-year-end-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "How to avoid live-plucked down when shopping for a winter coat",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1959,
-    "buzzScore": 88,
-    "summary": "While public opposition to wearing fur has led many fashion brands to abandon it, the use of duck and goose feathers in winter coats has attracted far less attention....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/winter-coat-shopping-avoiding-live-plucked-down/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1958,
-    "buzzScore": 87,
-    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1957,
-    "buzzScore": 87,
-    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
     "id": "barrie-360-4",
     "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
     "category": "Community",
@@ -209,24 +479,6 @@
     "summary": "Decorate the tree....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1955,
-    "buzzScore": 83,
-    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
     "tags": [
       "Barrie",
       "Community",
@@ -3078,24 +3330,6 @@
     ]
   },
   {
-    "id": "midlandtoday-0",
-    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 2000,
-    "buzzScore": 85,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-18-0030-wye-marsh.JPG;w=960",
-    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13138222",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
     "id": "midlandtoday-1",
     "title": "How much bigger is Canada than the United States? Your answer may depend on your map",
     "category": "News",
@@ -3186,24 +3420,6 @@
     ]
   },
   {
-    "id": "barrietoday-0",
-    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1980,
-    "buzzScore": 93,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20261212goodmorningbarriedog.jpg;w=960",
-    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13139650",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrie-360-5",
     "title": "(Update) CSIS director links Toronto synagogue, U.S. consulate shootings to Iran",
     "category": "Community",
@@ -3219,42 +3435,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-0",
-    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1940,
-    "buzzScore": 97,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-12-14-good-morning-innisfil-3.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13138298",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-0",
-    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1920,
-    "buzzScore": 92,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-12-14-gm-grey-morning-at-port-joella.jpg;w=960",
-    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13133268",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
