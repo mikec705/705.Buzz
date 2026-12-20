@@ -1,6 +1,276 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "A new way to explore Catholic school board&#39;s annual CEO&#39;s report",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 2000,
+    "buzzScore": 89,
+    "summary": "Interactive website features videos, photography, infographics and stories...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/catholic-school-boards/07272023ncsmcdsboffice2.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/a-new-way-to-explore-catholic-school-boards-annual-ceos-report-13149101",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Toronto officer had no choice in shooting incident that left a man dead: SIU",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1999,
+    "buzzScore": 81,
+    "summary": "Ontario's police watchdog says a Toronto police officer had no choice but to use his firearm in an incident that left a man dead....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d28d30c4f6883db906470b2463573c84cf397f8e1769a3a5e6518990a939fabc.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/toronto-officer-had-no-choice-in-shooting-incident-that-left-a-man-dead-siu-13153434",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Canadians ambivalent as Ottawa warns of cyber threats to daily life",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1998,
+    "buzzScore": 83,
+    "summary": "Some Canadians are feeling ambivalent about recent threats to cybersecurity and suggestions from the federal government to help prevent a digital disruption....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c07aaf40cb1e468fb90bdde5df98dc7a93ebda1e23554307126fa5db06075d25.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canadians-ambivalent-as-ottawa-warns-of-cyber-threats-to-daily-life-13153346",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Remembering Maria DiCesare and the magic of Mamma Maria Trattoria",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1997,
+    "buzzScore": 93,
+    "summary": "From homemade lasagna to accordion-filled Friday nights, beloved family-run restaurant brought generations of Midland residents together...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-18mammamr.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/remembering-maria-dicesare-and-midlands-mamma-maria-trattoria-13148482",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "What is happening to Toronto&#39;s pigeons? No one knows for sure",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1996,
+    "buzzScore": 85,
+    "summary": "TORONTO — In a park just north of Toronto's Church-Wellesley neighbourhood, Sara Basso's three-year-old dog Femi repeatedly barks at an idle pigeon. The grey-feathered bird does not move, flinch or open its eyes....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/09d062ed998e0282caa1cd906b4d3e0b4c1bc5af172bbdb7f4dee9838a089821.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/what-is-happening-to-torontos-pigeons-no-one-knows-for-sure-13120104",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Toronto police arrest 16-year-old boy in Casa Loma home invasion",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1995,
+    "buzzScore": 81,
+    "summary": "TORONTO — A 16-year-old boy has been charged in the fatal shooting of a Toronto musician during a home invasion last month, marking the second arrest in an incident that has become part of a political debate about home protection....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/toronto-police-arrest-16-year-old-boy-in-casa-loma-home-invasion-13153197",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "&#39;Uniquely Canadian story&#39;: Comedy brings quirky bit of local history to the stage",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1980,
+    "buzzScore": 80,
+    "summary": "'Whimsy State (or the Principality of Outer Baldonia)' will be performed in the Orillia Opera House's Studio Theatre in February...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/entertainment/20261215-1-mat_whimsy-rehearsal1_sh-19.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/uniquely-canadian-story-comedy-brings-quirky-bit-of-local-history-to-the-stage-13143255",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Friday Harbour to ring in 2027 with fireworks, music and more",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1979,
+    "buzzScore": 97,
+    "summary": "Holiday offerings include festive menus, shopping and recreation, followed by New Year's Eve parties and midnight fireworks display...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/images/misc/20261217-friday-harbour.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/friday-harbour-to-ring-in-2027-with-fireworks-music-and-more-13144122",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "Barrie native brings hidden campus stories to life in U of T video series",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1976,
+    "buzzScore": 97,
+    "summary": "Rosie McDonald is helping lead student newspaper into video journalism with YouTube series profiling familiar but often little-known campus figures...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12142026rosiemcdonald.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/barrie-native-brings-hidden-campus-stories-to-life-in-u-of-t-video-series-13133171",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "Animal centre benefits from donation just in time for adoption drive",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1938,
+    "buzzScore": 80,
+    "summary": "'These toys and treats will continue to help our centres provide adopters with everything they need when bringing home their new furry friend,' says Ontario SPCA official...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/barriepetsspcavaludec2026.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/animal-centre-benefits-from-donation-just-in-time-for-adoption-drive-13147121",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Free virtual program teaches self-regulation strategies to parents",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1935,
+    "buzzScore": 84,
+    "summary": "The program will run on Wednesdays starting Jan. 27...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/online-adobestock_316877819.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/free-virtual-program-teaches-self-regulation-strategies-to-parents-13139774",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "LCBO launches holiday campaign urging Ontarians to pace the party",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1920,
+    "buzzScore": 85,
+    "summary": "Campaign 'will help customers celebrate the moments that matter while making safe, conscious decisions,' says LCBO official...",
+    "image": "https://www.vmcdn.ca/f/files/shared/business/20250812-lcbo-gmg1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/lcbo-launches-holiday-campaign-urging-ontarians-to-pace-the-party-13143047",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Panda Go brings fresh Chinese and Japanese fusion to Orillia",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1917,
+    "buzzScore": 91,
+    "summary": "'We want to become a well-known take-out restaurant,' said the owner of new Memorial Avenue eatery...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/20261218pandagofood.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/panda-go-brings-fresh-chinese-and-japanese-fusion-to-orillia-13146438",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Springwater writing its own prescription for Elmvale medical services",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1898,
+    "buzzScore": 86,
+    "summary": "To secure physicians, township moving forward with pricing for Elmvale Community Hall/Knox Building renovations on Queen Street West...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/health/20261218elmvaledocsrender.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/springwater-writing-its-own-prescription-for-elmvale-medical-services-13151491",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Heavy snow expected on Monday",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1895,
+    "buzzScore": 94,
+    "summary": "Up to 15 centimetres of snow could fall in some areas...",
+    "image": "https://www.vmcdn.ca/f/files/shared/weather/blizzard-adobestock_64357587.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/heavy-snow-expected-on-monday-13153145",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Penetanguishene councillor wants faster action on sewage plant odours",
     "category": "News",
     "source": "MidlandToday",
@@ -11,42 +281,6 @@
     "summary": "Daryl O’Shea says residents were still raising complaints as recently as August...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/government/2026-12-18-philip-h-jones-pollution-control-plant.jpeg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/penetanguishene-councillor-wants-faster-action-on-sewage-plant-odours-13148393",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-1",
-    "title": "Toronto police arrest 16-year-old boy in Casa Loma home invasion",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1999,
-    "buzzScore": 80,
-    "summary": "TORONTO — Toronto police say they have arrested a 16-year-old boy in the fatal shooting of a local musician during a home invasion last month. Police say the teenage boy from Brampton, Ont., has been charged with second-degree murder....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/ontario-news/toronto-police-arrest-16-year-old-boy-in-casa-loma-home-invasion-13153197",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-2",
-    "title": "Heavy snow expected on Monday",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1998,
-    "buzzScore": 84,
-    "summary": "Up to 15 centimetres of snow could fall in some areas...",
-    "image": "https://www.vmcdn.ca/f/files/shared/weather/blizzard-adobestock_64357587.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/heavy-snow-expected-on-monday-13153145",
     "tags": [
       "Midland",
       "News",
@@ -285,24 +519,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-0",
-    "title": "Free virtual program teaches self-regulation strategies to parents",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1940,
-    "buzzScore": 92,
-    "summary": "The program will run on Wednesdays starting Jan. 27...",
-    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/online-adobestock_316877819.jpeg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/free-virtual-program-teaches-self-regulation-strategies-to-parents-13139774",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
@@ -3219,24 +3435,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-2",
-    "title": "LCBO launches holiday campaign urging Ontarians to pace the party",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 17",
-    "sortOrder": 1938,
-    "buzzScore": 87,
-    "summary": "Effort will encourage residents to celebrate safely and responsibly during one of the busiest entertaining periods and throughout the year...",
-    "image": "https://www.vmcdn.ca/f/files/shared/business/20250812-lcbo-gmg1.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/lcbo-launches-holiday-campaign-urging-ontarians-to-pace-the-party-13142534",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
