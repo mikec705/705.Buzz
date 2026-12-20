@@ -1,6 +1,420 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Penetanguishene councillor wants faster action on sewage plant odours",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 2000,
+    "buzzScore": 92,
+    "summary": "Daryl O’Shea says residents were still raising complaints as recently as August...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/government/2026-12-18-philip-h-jones-pollution-control-plant.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/penetanguishene-councillor-wants-faster-action-on-sewage-plant-odours-13148393",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Toronto police arrest 16-year-old boy in Casa Loma home invasion",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1999,
+    "buzzScore": 80,
+    "summary": "TORONTO — Toronto police say they have arrested a 16-year-old boy in the fatal shooting of a local musician during a home invasion last month. Police say the teenage boy from Brampton, Ont., has been charged with second-degree murder....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c724f61253a402ab113c5f60849af831ecac9780af377a1dae44bf5a9efe94b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/toronto-police-arrest-16-year-old-boy-in-casa-loma-home-invasion-13153197",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Heavy snow expected on Monday",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1998,
+    "buzzScore": 84,
+    "summary": "Up to 15 centimetres of snow could fall in some areas...",
+    "image": "https://www.vmcdn.ca/f/files/shared/weather/blizzard-adobestock_64357587.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/heavy-snow-expected-on-monday-13153145",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "COLUMN: From hitchhikers to hoarders, seeds travel many ways",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1997,
+    "buzzScore": 93,
+    "summary": "Milkweed rides the wind, acorns are hidden by wildlife and burdock clings to passing animals as plants prepare their next generation, says columnist...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/outdoors/2026-12-18-valkvalley_burdock-seeds-hawke-2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/columns/guest-columns/column-from-hitchhikers-to-hoarders-seeds-travel-many-ways-13149367",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Missing Ontario air ambulance suffered an electrical problem: TSB",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1996,
+    "buzzScore": 83,
+    "summary": "The Transportation Safety Board of Canada says an air ambulance carrying six people reported an electrical problem moments before losing communication and disappearing earlier this year....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/391358e76f4bc853980ca7f30af5ff52df017d7b5e95a75e1883817f97435c80.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/missing-ontario-air-ambulance-suffered-an-electrical-problem-tsb-13153072",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Ten Canadian-designed robots that wowed us in 2026",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1995,
+    "buzzScore": 92,
+    "summary": "From a mine-rescue robot to a self-driving stroller, these machines stood out in our reporting this year...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/bg1126-robots-we-love-1.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/ten-canadian-designed-robots-that-wowed-us-in-2026-13152412",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Growing demand for Georgian College food bank sparks holiday fundraising push",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1980,
+    "buzzScore": 96,
+    "summary": "Half of the donations will help stock FoodLocker, while other half will support emergency financial assistance administered through college's financial aid office...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/georgian-college/18122026flourish-fund-nene-brode-shyla-tighe-georgian-college-2026-12-18.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/growing-demand-for-georgian-college-food-bank-sparks-holiday-fundraising-push-13147380",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "&#39;Shoddy work&#39;: Failed sealant litters Hwy. 12 from Atherley to Whitby",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1979,
+    "buzzScore": 85,
+    "summary": "'I served in Kandahar, Afghanistan and I think we had better roads over there than what this looks like right now,' says Brock mayor, calling on MTO to clean up mess...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/transportation/2026-12-20-highway-12-tar.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/shoddy-work-failed-sealant-litters-hwy-12-from-atherley-to-whitby-13153185",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "THEN AND NOW: Old photos unwrap decades of Christmas memories",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1976,
+    "buzzScore": 86,
+    "summary": "Barrie Historical Archive revisits Christmas memories from downtown shops, classrooms, churches and city hall in its latest collection of historic images...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/historical-images/barrie-historical-archive-group/bt-then-now-373-barrie-tannery-1973.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/then-and-now-old-photos-unwrap-decades-of-christmas-memories-13152631",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "SUNDAY SEVEN: BarrieToday&#39;s top stories of the past week",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1975,
+    "buzzScore": 95,
+    "summary": "Red-light cameras in Barrie, south-end police standoff, Kempenfelt Cup and report on Lake Simcoe's health among top headlines...",
+    "image": "https://www.vmcdn.ca/f/files/guelphtoday/images/city-of-guelph/20230724redlightcameraswellingtonatwyndhamrv.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/sunday-seven-barrietodays-top-stories-of-the-past-week-13127524",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Howard scores first OHL goal in overtime to give Colts 2-1 win over Brantford",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1960,
+    "buzzScore": 97,
+    "summary": "Christmas came early to Sadlon Arena, and Luke Howard made sure every Barrie Colts fan went home happy....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-overtime-win-bulldogs-luke-howard-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "We wish you a merry tax time: year-end tips that could pay off come spring",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1959,
+    "buzzScore": 90,
+    "summary": "Thinking about your tax bill doesn't necessarily scream holiday cheer, but there are some moves Canadians can make in the final days of 2026 that could make their returns more merry and bright come spring....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/spring-tax-year-end-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "How to avoid live-plucked down when shopping for a winter coat",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1958,
+    "buzzScore": 81,
+    "summary": "While public opposition to wearing fur has led many fashion brands to abandon it, the use of duck and goose feathers in winter coats has attracted far less attention....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/winter-coat-shopping-avoiding-live-plucked-down/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1957,
+    "buzzScore": 85,
+    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1956,
+    "buzzScore": 83,
+    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1955,
+    "buzzScore": 81,
+    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Free virtual program teaches self-regulation strategies to parents",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1940,
+    "buzzScore": 92,
+    "summary": "The program will run on Wednesdays starting Jan. 27...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/online-adobestock_316877819.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/free-virtual-program-teaches-self-regulation-strategies-to-parents-13139774",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "POSTCARD MEMORIES: &#39;Local legend&#39; rose to notoriety with Prohibition-era moonshine",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1938,
+    "buzzScore": 93,
+    "summary": "Henry 'Sank' Lowe went from living on an impoverished Bradford-area farm to becoming a well-known Simcoe County moonshiner after Ontario banned alcohol sales in 1916...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/columns/2026-12-15-postcard-memories-sank-lowe.png;w=960",
+    "url": "https://www.innisfiltoday.ca/postcard-memories/postcard-memories-local-legend-rose-to-notoriety-with-prohibition-era-moonshine-13132505",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "BEYOND LOCAL: ‘Smiles upon smiles’: VR technology brings joy to hospice",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1935,
+    "buzzScore": 81,
+    "summary": "The program offers personalized virtual experiences, from Ducati motorcycle rides to farm visits, as volunteers seek to expand access and encourage more young people to engage with hospice care...",
+    "image": "https://www.vmcdn.ca/f/files/dundastoday/images/health/2026-12-15-margaretsplacevr-1.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/beyond-local-smiles-upon-smiles-vr-technology-brings-joy-to-hospice-13149007",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Ugly Christmas Sweater Bowling Party raises pretty penny for local toy drives",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1917,
+    "buzzScore": 87,
+    "summary": "'Every year, I'm reminded just how generous this community is,' said event organizer Derick Lehmann of popular 12th annual festive event...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/events/20261220-bowling.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/ugly-christmas-sweater-bowling-party-raises-pretty-penny-for-local-toy-drives-13153027",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "BOOTH, Jennifer Newman",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1915,
+    "buzzScore": 96,
+    "summary": "It is with heavy hearts that we announce the passing of Jennifer Booth (née Newman) on Thursday, December 17, 2026. After a five year battle with breast cancer, she died peacefully at home at the age of 65. Beloved wife of Jack for 38 years...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/20261220-booth1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/obituaries/booth-jennifer-newman-13153082",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "LETTER: Public deserves &#39;careful scrutiny&#39; of taxpayer dollars",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1898,
+    "buzzScore": 85,
+    "summary": "'Why should Ontarians have to fight for access to information concerning the spending of their own money?' asks letter writer...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/11112025queensparktoronto.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/letters-to-the-editor/letter-public-deserves-careful-scrutiny-of-taxpayer-dollars-13151496",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Catholic board&#39;s Christmas campaign supports families in region",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1895,
+    "buzzScore": 93,
+    "summary": "Annual Christmas Wish initiative raised $26,857.85 this year, supporting 47 families with gifts, food and essential items...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13151501",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Town of Midland hosting public meeting regarding 2027 budget",
     "category": "News",
     "source": "MidlandToday",
@@ -162,114 +576,6 @@
     ]
   },
   {
-    "id": "barrie-360-0",
-    "title": "Howard scores first OHL goal in overtime to give Colts 2-1 win over Brantford",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1960,
-    "buzzScore": 94,
-    "summary": "Christmas came early to Sadlon Arena, and Luke Howard made sure every Barrie Colts fan went home happy....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-overtime-win-bulldogs-luke-howard-26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "We wish you a merry tax time: year-end tips that could pay off come spring",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1959,
-    "buzzScore": 84,
-    "summary": "Thinking about your tax bill doesn't necessarily scream holiday cheer, but there are some moves Canadians can make in the final days of 2026 that could make their returns more merry and bright come spring....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/spring-tax-year-end-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "How to avoid live-plucked down when shopping for a winter coat",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1958,
-    "buzzScore": 85,
-    "summary": "While public opposition to wearing fur has led many fashion brands to abandon it, the use of duck and goose feathers in winter coats has attracted far less attention....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/winter-coat-shopping-avoiding-live-plucked-down/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1957,
-    "buzzScore": 83,
-    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1956,
-    "buzzScore": 97,
-    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1955,
-    "buzzScore": 90,
-    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
     "id": "innisfiltoday-0",
     "title": "Can pop culture build trust in police? Professors question that approach",
     "category": "News",
@@ -357,24 +663,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-0",
-    "title": "Catholic board&#39;s Christmas campaign supports families in region",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1900,
-    "buzzScore": 82,
-    "summary": "Annual Christmas Wish initiative raised $26,857.85 this year, supporting 47 families with gifts, food and essential items...",
-    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13151501",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
@@ -1383,24 +1671,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-1",
-    "title": "LETTER: Public deserves &#39;careful scrutiny&#39; of taxpayer dollars",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1979,
-    "buzzScore": 93,
-    "summary": "'Why should Ontarians have to fight for access to information concerning the spending of their own money?' asks letter writer...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/11112025queensparktoronto.jpg;w=960",
-    "url": "https://www.barrietoday.com/letters-to-the-editor/letter-public-deserves-careful-scrutiny-of-taxpayer-dollars-13140877",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
@@ -12503,24 +12773,6 @@
     "summary": "Toronto teenager faces five charges in connection with two fatal shootings in Etobicoke earlier this month, including Barrie man...",
     "image": "https://www.vmcdn.ca/f/files/torontotoday/20261119-tpsjk.jpg;w=960",
     "url": "https://www.barrietoday.com/police-beat/17-year-old-wanted-2-toronto-murders-arrested-13071889",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrietoday-4",
-    "title": "SUNDAY SEVEN: BarrieToday&#39;s top stories of the past week",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Nov 29",
-    "sortOrder": 1976,
-    "buzzScore": 92,
-    "summary": "New facility at Queen's Park for Barrie Baycats, stadiums rejuvenating downtown and gallery from city's Santa Claus parade among top headlines...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/barrie-baycats/20261123baycatsstadiumrendering.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-news/sunday-seven-barrietodays-top-stories-of-the-past-week-13047850",
     "tags": [
       "Barrie",
       "News",
