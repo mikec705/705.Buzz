@@ -1,20 +1,272 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Whitecaps celebrate MLS Cup win with parade amid uncertainty over team&#39;s future",
+    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 20",
     "sortOrder": 2000,
-    "buzzScore": 94,
+    "buzzScore": 96,
+    "summary": "WASHINGTON (AP) — The Senate has approved a sweeping overhaul of college sports , dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an indus...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/1e8729cac5b9ab6b77f451bb7b3fc08bd1ba62ad491243c33663a1c5451fe314.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump-13152835",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority&#39;s final acts",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1999,
+    "buzzScore": 92,
+    "summary": "WASHINGTON (AP) — The Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees as Republicans try to fill as many positions as possible before they lose power at the beginning of next year....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a0012e6aefbf04b052f58e4f5b0d49fae344accaa00553239f0b1ab1461a80db.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts-13152827",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1998,
+    "buzzScore": 84,
+    "summary": "DHAKA, Bangladesh (AP) — Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Saturday, leaving at least seven people dead and 61 injured, many reportedly with gunshot wounds, ahead of Hasina's possible retu...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4056543d788910bd79ca59c78f6641cfc9ff0a84a6d9fe7ad9bbed21ba0cf24c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/scores-hurt-and-7-killed-as-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina-13152763",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Trigon reaches deal with striking workers at Prince Rupert, B.C., export terminal",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1997,
+    "buzzScore": 84,
+    "summary": "PRINCE RUPERT, B.C. — A nearly 12-week labour dispute at a major export terminal in northern British Columbia has come to an end....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/fe768efb6bb586201eafc3bc0b42f235b2fb2e2e97a7c8cf8c9670c575555490.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/trigon-reaches-deal-with-striking-workers-at-prince-rupert-bc-export-terminal-13152733",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Whitecaps celebrate MLS Cup win with parade amid uncertainty over team&#39;s future",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1996,
+    "buzzScore": 92,
     "summary": "VICTORIA — German soccer superstar Thomas Mueller celebrated Vancouver's first Major League Soccer title by renaming Vancouver 'Win-couver' and, after taking a sip himself, drenched the chief executive officer of a German brewery in beer....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/70fddce02469474e248652b050ce30ee063fe412c076592472493758653cf7eb.jpg;w=960",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/23889a822eb1326e95b51eb2818e0b4d498977d0be3f6669e2262d395797191a.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/whitecaps-celebrate-mls-cup-win-with-parade-amid-uncertainty-over-teams-future-13152374",
     "tags": [
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "BEYOND LOCAL: ‘Bit out of whack’: How urban wildlife is being harmed — and helped — by warmer temps, no snowfall",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1995,
+    "buzzScore": 95,
+    "summary": "‘Organisms are reacting to it in different ways. Some are benefiting from it. Some are losing out from it,’ a biology professor says of Toronto weather...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/parks/trinity-bellwoods/trinitybellwoodsparkfilephoto-af-02.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/bit-out-of-whack-how-torontos-wildlife-harmed-helped-warmer-temps-snowfalls-13148988",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "VIDEO: Fearless terrier confronts coyote in unsuccessful Barrie attack",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1975,
+    "buzzScore": 88,
+    "summary": "'I screamed at it and tried to scare it away and it worked. It got him away, but he was after my dog, for sure,' says west-end resident...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/19122026maple.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/video-fearless-terrier-confronts-coyote-in-unsuccessful-barrie-attack-13152159",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "We wish you a merry tax time: year-end tips that could pay off come spring",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1960,
+    "buzzScore": 80,
+    "summary": "Thinking about your tax bill doesn't necessarily scream holiday cheer, but there are some moves Canadians can make in the final days of 2026 that could make their returns more merry and bright come spring....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/spring-tax-year-end-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "How to avoid live-plucked down when shopping for a winter coat",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1959,
+    "buzzScore": 88,
+    "summary": "While public opposition to wearing fur has led many fashion brands to abandon it, the use of duck and goose feathers in winter coats has attracted far less attention....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/winter-coat-shopping-avoiding-live-plucked-down/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1958,
+    "buzzScore": 87,
+    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1957,
+    "buzzScore": 87,
+    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1956,
+    "buzzScore": 89,
+    "summary": "Decorate the tree....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1955,
+    "buzzScore": 83,
+    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "VIDEO: Fearless terrier confronts coyote in unsuccessful attack",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1915,
+    "buzzScore": 94,
+    "summary": "'I screamed at it and tried to scare it away and it worked. It got him away, but he was after my dog, for sure,' says west-end resident...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/19122026maple.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/video-fearless-terrier-confronts-coyote-in-unsuccessful-attack-13152446",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Former policeman guilty of murder in ex-wife&#39;s shooting death",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 19",
+    "sortOrder": 1895,
+    "buzzScore": 86,
+    "summary": "Ahmet Duzguner, the jilted ex-husband, plotted to have his ex-wife killed in Alliston because 'he could not accept she had a new life and new partner,' says judge...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/court/20260914sibelcrop.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/court/former-policeman-guilty-of-murder-in-ex-wifes-shooting-death-13151493",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -108,24 +360,6 @@
     ]
   },
   {
-    "id": "barrietoday-1",
-    "title": "VIDEO: Fearless terrier confronts coyote in unsuccessful Barrie attack",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1979,
-    "buzzScore": 88,
-    "summary": "'I screamed at it and tried to scare it away and it worked. It got him away, but he was after my dog, for sure,' says west-end resident...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/19122026maple.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-news/video-fearless-terrier-confronts-coyote-in-unsuccessful-barrie-attack-13152159",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrietoday-2",
     "title": "Mom&#39;s handmade Christmas wreaths are for the birds",
     "category": "News",
@@ -195,114 +429,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "We wish you a merry tax time: year-end tips that could pay off come spring",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1960,
-    "buzzScore": 97,
-    "summary": "Thinking about your tax bill doesn't necessarily scream holiday cheer, but there are some moves Canadians can make in the final days of 2026 that could make their returns more merry and bright come spring....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/spring-tax-year-end-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "How to avoid live-plucked down when shopping for a winter coat",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1959,
-    "buzzScore": 93,
-    "summary": "While public opposition to wearing fur has led many fashion brands to abandon it, the use of duck and goose feathers in winter coats has attracted far less attention....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/winter-coat-shopping-avoiding-live-plucked-down/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "The 'Christmas coronary' is real. Here's how to avoid heart trouble during the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1958,
-    "buzzScore": 91,
-    "summary": "With all the merrymaking of the winter holidays, don’t forget to pay attention to your heart health....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/lowering-holiday-heart-trouble-risk-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Colts’ ‘energy’ fades in 5-2 road loss to IceDogs",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1957,
-    "buzzScore": 81,
-    "summary": "The Barrie Colts looked like a team stuck in second gear Friday night, unable to replicate the high-tempo energy that carried them to a win over the Brampton Steelheads just 24 hours earlier....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-loss-icedogs-effort-dec26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "'Tis the season to stop scrolling. Ideas for cutting screen time over the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1956,
-    "buzzScore": 88,
-    "summary": "Decorate the tree....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/limiting-screen-time-holidays-tips/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Public consultation underway as Barrie dips toe into moving water and wastewater service into MSC",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1955,
-    "buzzScore": 93,
-    "summary": "The City of Barrie is moving ahead with further planning and seeking public feedback on a potential municipal services corporation (MSC) for its water and wastewater operations, though a final decision on creating the entity remains far awa...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-water-wastewater-msc-plan-26-public-consultation/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -378,24 +504,6 @@
     ]
   },
   {
-    "id": "orilliamatters-1",
-    "title": "VIDEO: Fearless terrier confronts coyote in unsuccessful attack",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1919,
-    "buzzScore": 88,
-    "summary": "'I screamed at it and tried to scare it away and it worked. It got him away, but he was after my dog, for sure,' says west-end resident...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/19122026maple.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/video-fearless-terrier-confronts-coyote-in-unsuccessful-attack-13152446",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
     "id": "orilliamatters-2",
     "title": "Feeling &#39;victimized&#39;: Family of murdered student fights to keep killer behind bars",
     "category": "News",
@@ -465,24 +573,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-1",
-    "title": "Former policeman guilty of murder in ex-wife&#39;s shooting death",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1899,
-    "buzzScore": 83,
-    "summary": "Ahmet Duzguner, the jilted ex-husband, plotted to have his ex-wife killed in Alliston because 'he could not accept she had a new life and new partner,' says judge...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/court/20260914sibelcrop.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/court/former-policeman-guilty-of-murder-in-ex-wifes-shooting-death-13151493",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
