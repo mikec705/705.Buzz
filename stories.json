@@ -1,13 +1,85 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "SKAZIN, Virginia Lee",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 2000,
+    "buzzScore": 81,
+    "summary": "It is with profound sadness that we announce the passing of our beloved mother, Virginia Lee Skazin, on Dec 16. 2026 at the age of 84, following her courageous and gratefully short journey with cancer....",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/announcements/obits/20261220-skazin-photo-2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/obituaries/skazin-virginia-lee-13153704",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "RCMP say a 14-year-old Calgary boy is dead following an avalanche in Golden, B.C.",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1999,
+    "buzzScore": 81,
+    "summary": "VICTORIA — A 14-year-old boy from Calgary has died following an avalanche in the Quartz Creek snowmobiling area west of Golden, B.C....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/384492dbc1fbfd25241731f4114c492c77be1e335cb780b7ac7e64effe875d0b.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/rcmp-say-a-14-year-old-calgary-boy-is-dead-following-an-avalanche-in-golden-bc-13153515",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1998,
+    "buzzScore": 82,
+    "summary": "Recent cybersecurity threats and advice from the federal government to take precautions, such as keeping a small amount of cash on hand or printing out emergency contact information, have left some Canadians feeling ambivalent, while others...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c07aaf40cb1e468fb90bdde5df98dc7a93ebda1e23554307126fa5db06075d25.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/some-canadians-stocking-up-on-cash-others-shrug-at-cyberattack-warnings-13153346",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Here’s when north Simcoe municipal offices will close for the holidays",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1997,
+    "buzzScore": 97,
+    "summary": "Most local offices will close at noon on Dec. 24 and reopen Jan. 4...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/signs/closed-sign-adobestock_83974110.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/heres-when-north-simcoe-municipal-offices-will-close-for-the-holidays-13149729",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
     "title": "A new way to explore Catholic school board&#39;s annual CEO&#39;s report",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 20",
-    "sortOrder": 2000,
-    "buzzScore": 89,
+    "sortOrder": 1996,
+    "buzzScore": 86,
     "summary": "Interactive website features videos, photography, infographics and stories...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/catholic-school-boards/07272023ncsmcdsboffice2.jpeg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/a-new-way-to-explore-catholic-school-boards-annual-ceos-report-13149101",
@@ -18,14 +90,14 @@
     ]
   },
   {
-    "id": "midlandtoday-1",
+    "id": "midlandtoday-5",
     "title": "Toronto officer had no choice in shooting incident that left a man dead: SIU",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 20",
-    "sortOrder": 1999,
-    "buzzScore": 81,
+    "sortOrder": 1995,
+    "buzzScore": 89,
     "summary": "Ontario's police watchdog says a Toronto police officer had no choice but to use his firearm in an incident that left a man dead....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d28d30c4f6883db906470b2463573c84cf397f8e1769a3a5e6518990a939fabc.jpg;w=960",
     "url": "https://www.midlandtoday.ca/ontario-news/toronto-officer-had-no-choice-in-shooting-incident-that-left-a-man-dead-siu-13153434",
@@ -33,6 +105,240 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "CUNNINGHAM, John “JC”",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1980,
+    "buzzScore": 86,
+    "summary": "Cunningham, John “JC” July 6, 1953 - December 17, 2026 It is with deep sadness that we announce the sudden passing of John Cunningham, known to all as JC, at home on December 17, 2026, at the age of 73....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/20261220-2026_12cunningham.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/cunningham-john-jc-13153732",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "ALLAN, Lana Valerie",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1979,
+    "buzzScore": 92,
+    "summary": "Lana Valerie Allan passed away on December 12, 2026, at the Royal Victoria Regional Health Centre in Barrie, Ontario, in her 83rd year. Beloved wife of Dale and loving mother of Derrick. Dear sister of Geraldine....",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261220-photo-cropped-allan-lana.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/allan-lana-valerie-13153721",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Childhood unplugged: Forest school puts down roots in region",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1978,
+    "buzzScore": 86,
+    "summary": "Inspired by educational approaches in Finland, Denmark and Sweden, Nature Nurtures' grand opening showcases space where kids learn through exploration, creativity and play...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/education/2026-11-30grandopeningnaturenurturesmr.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/childhood-unplugged-nature-nurtures-tay-forest-school-grand-opening-13136682",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Penetang council seeks answers about millions spent on policing",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1977,
+    "buzzScore": 81,
+    "summary": "Town facing $2.36 million in policing costs in 2027, up from approximately $2.18 million this year...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/police/southern-georgian-bay-opp-sign.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/penetang-council-seeks-answers-about-millions-spent-on-policing-13143351",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "NVCA warns residents to stay away from icy, &#39;extremely dangerous&#39; waterways",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1940,
+    "buzzScore": 92,
+    "summary": "Slippery banks and near-freezing water pose serious winter hazards, conservation authority says...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/2021-01-12-frozen-bay-rb.png;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/nvca-warns-residents-to-stay-away-from-icy-extremely-dangerous-waterways-13139900",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "Animal centre benefits from donation just in time for adoption drive",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1936,
+    "buzzScore": 91,
+    "summary": "'These toys and treats will continue to help our centres provide adopters with everything they need when bringing home their new furry friend,' says Ontario SPCA official...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/barriepetsspcavaludec2026.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/animal-centre-benefits-from-donation-just-in-time-for-adoption-drive-13147121",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "What is happening to Toronto&#39;s pigeons? No one knows for sure",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1935,
+    "buzzScore": 88,
+    "summary": "TORONTO — In a park just north of Toronto's Church-Wellesley neighbourhood, Sara Basso's three-year-old dog Femi repeatedly barks at an idle pigeon. The grey-feathered bird does not move, flinch or open its eyes....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/09d062ed998e0282caa1cd906b4d3e0b4c1bc5af172bbdb7f4dee9838a089821.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/ontario-news/what-is-happening-to-torontos-pigeons-no-one-knows-for-sure-13120104",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "Growing demand for Georgian College food bank sparks holiday fundraising push",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1919,
+    "buzzScore": 94,
+    "summary": "'We're seeing the rise in the cost of housing, groceries, and transportation. It's the same for everyone, it's just when you're in school it adds an additional pressure'...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/georgian-college/18122026flourish-fund-nene-brode-shyla-tighe-georgian-college-2026-12-18.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/growing-demand-for-georgian-college-food-bank-sparks-holiday-fundraising-push-13153066",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Orillia OPP looking for missing man",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1918,
+    "buzzScore": 92,
+    "summary": "The 57-year-old was last seen Sunday around 8 a.m. near Spencer Trail and Ridge Road West in Oro-Medonte...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/police/missing-person/20261220-orillia-missing-person.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/orillia-opp-looking-for-missing-man-13153577",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Township writing its own prescription for Elmvale medical services",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1917,
+    "buzzScore": 92,
+    "summary": "To secure physicians, township moving forward with pricing for Elmvale Community Hall/Knox Building renovations on Queen Street West...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/health/20261218elmvaledocsrender.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/township-writing-its-own-prescription-for-elmvale-medical-services-13151150",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Barrie wants county to ante up $1.6M to cover court costs",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1916,
+    "buzzScore": 80,
+    "summary": "Barrie Police Service Board is seeking a total 2027 budget just shy of $87 million, an increase of more than 10 per cent over this year’s budget...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/03132024goodmorningbarriepolice.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/barrie-wants-county-to-ante-up-16m-to-cover-court-costs-13146065",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "McIsaac warns &#39;hard choices&#39; ahead for county budget",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1898,
+    "buzzScore": 91,
+    "summary": "'None of this happened overnight, and no one person caused it. But we all feel the draft now, and it is getting colder,' the County of Simcoe County Chair said...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/county-of-simcoe/12092026nccountycouncil3.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/mcisaac-warns-hard-choices-ahead-for-county-budget-13149822",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "Springwater writing its own prescription for Elmvale medical services",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 20",
+    "sortOrder": 1896,
+    "buzzScore": 84,
+    "summary": "To secure physicians, township moving forward with pricing for Elmvale Community Hall/Knox Building renovations on Queen Street West...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/health/20261218elmvaledocsrender.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/springwater-writing-its-own-prescription-for-elmvale-medical-services-13151491",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -65,24 +371,6 @@
     "summary": "From homemade lasagna to accordion-filled Friday nights, beloved family-run restaurant brought generations of Midland residents together...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-18mammamr.jpg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/remembering-maria-dicesare-and-midlands-mamma-maria-trattoria-13148482",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-4",
-    "title": "What is happening to Toronto&#39;s pigeons? No one knows for sure",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1996,
-    "buzzScore": 85,
-    "summary": "TORONTO — In a park just north of Toronto's Church-Wellesley neighbourhood, Sara Basso's three-year-old dog Femi repeatedly barks at an idle pigeon. The grey-feathered bird does not move, flinch or open its eyes....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/09d062ed998e0282caa1cd906b4d3e0b4c1bc5af172bbdb7f4dee9838a089821.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/ontario-news/what-is-happening-to-torontos-pigeons-no-one-knows-for-sure-13120104",
     "tags": [
       "Midland",
       "News",
@@ -162,24 +450,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-2",
-    "title": "Animal centre benefits from donation just in time for adoption drive",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1938,
-    "buzzScore": 80,
-    "summary": "'These toys and treats will continue to help our centres provide adopters with everything they need when bringing home their new furry friend,' says Ontario SPCA official...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/barriepetsspcavaludec2026.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/animal-centre-benefits-from-donation-just-in-time-for-adoption-drive-13147121",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-5",
     "title": "Free virtual program teaches self-regulation strategies to parents",
     "category": "News",
@@ -231,24 +501,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-2",
-    "title": "Springwater writing its own prescription for Elmvale medical services",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1898,
-    "buzzScore": 86,
-    "summary": "To secure physicians, township moving forward with pricing for Elmvale Community Hall/Knox Building renovations on Queen Street West...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/health/20261218elmvaledocsrender.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/springwater-writing-its-own-prescription-for-elmvale-medical-services-13151491",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
@@ -339,24 +591,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-0",
-    "title": "Growing demand for Georgian College food bank sparks holiday fundraising push",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1980,
-    "buzzScore": 96,
-    "summary": "Half of the donations will help stock FoodLocker, while other half will support emergency financial assistance administered through college's financial aid office...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/georgian-college/18122026flourish-fund-nene-brode-shyla-tighe-georgian-college-2026-12-18.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-news/growing-demand-for-georgian-college-food-bank-sparks-holiday-fundraising-push-13147380",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
@@ -1977,24 +2211,6 @@
       "Innisfil",
       "News",
       "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-4",
-    "title": "McIsaac warns &#39;hard choices&#39; ahead for county budget",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1916,
-    "buzzScore": 91,
-    "summary": "'None of this happened overnight, and no one person caused it. But we all feel the draft now, and it is getting colder,' says former Orillia mayor...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/county-of-simcoe/12092026nccountycouncil3.jpeg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/mcisaac-warns-hard-choices-ahead-for-county-budget-13149816",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
