@@ -1,6 +1,276 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Police stay mum on large police presence in Victoria Harbour",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 2000,
+    "buzzScore": 96,
+    "summary": "'About a dozen vehicles, cops in tactical uniform and a search dog walked down towards Granny White Sideroad,' resident says of weekend scene in front of her home...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/2021-05-20-opp-cruiser.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/police-beat/police-stay-mum-on-large-police-presence-in-victoria-harbour-13156088",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "State funeral for former PM Paul Martin to be held on Jan. 30 in Ottawa",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1999,
+    "buzzScore": 83,
+    "summary": "OTTAWA — A state funeral for former prime minister Paul Martin will be held in Ottawa on Jan. 30. The Prime Minister's Office confirmed the plan on Monday, and also said the funeral will be preceded by a lying-in-state, also in Ottawa....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/49fbef220036c38042dd559c2654ee22dff6ff302537529a8bbea4149970091e.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/state-funeral-for-former-pm-paul-martin-to-be-held-on-jan-30-in-ottawa-13155968",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Local governments in New York sue Trump over Lake Ontario name",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1998,
+    "buzzScore": 86,
+    "summary": "Local governments in Upstate New York are suing U.S. President Donald Trump over his decision to rename Lake Ontario to Lake America amid a trade war with Canada....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/362aa3ab002fd26645f5e12116b032e18a919e71c0fe25a9886acd784d7187b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/local-governments-in-new-york-sue-trump-over-lake-ontario-name-13156216",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Head of federal deposit insurer moves to reassure Canadians over cyber threats",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1997,
+    "buzzScore": 89,
+    "summary": "OTTAWA — The head of Canada's deposit insurance provider is apologizing for spurring confusion over what is and isn't covered in the event of a cyberattack. The Canada Deposit and Insurance Corp. posted a social media statement on Dec....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c7a05a77327f6e0d50e7295d02f02d388930b4bc81b6e8fba27380e52a269a37.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/head-of-federal-deposit-insurer-moves-to-reassure-canadians-over-cyber-threats-13155144",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Mark Carney again named Canadian Press newsmaker of the year",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1996,
+    "buzzScore": 86,
+    "summary": "Prime Minister retains title for second year in a row during a year that saw him emerge as a major player on the global stage...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e88bb8b9d4aa7414d5c578b43b3c53e63f8f5b3ffe54f24f024563015f47f434.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/mark-carney-again-named-canadian-press-newsmaker-of-the-year-13155110",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "VIDEO: Fearless terrier confronts coyote in unsuccessful attack",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1995,
+    "buzzScore": 93,
+    "summary": "'I screamed at it and tried to scare it away and it worked. It got him away, but he was after my dog, for sure,' says area resident...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/19122026maple.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/video-fearless-terrier-confronts-coyote-in-unsuccessful-attack-13155199",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "KURUSINGAL, Teresa",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1978,
+    "buzzScore": 88,
+    "summary": "Teresa Kurusingal of Barrie, ON, passed away peacefully at Owen Hill Care Community, on Saturday, December 19 th , 2026, in her 96 th year. Beloved wife of the late Joseph....",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261221teresa-1.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/kurusingal-teresa-13156127",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Barrie and District Christmas Cheer has 48 hours to reach goal",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1977,
+    "buzzScore": 86,
+    "summary": "The finish line is in sight, and the organization is just over $47,000 short of its $500,000 goal...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holidays/christmas/12152026ncchristmascheer2.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/barrie-and-district-christmas-cheer-has-48-hours-to-reach-goal-13155389",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Here&#39;s how the holidays will affect services in Barrie",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1975,
+    "buzzScore": 90,
+    "summary": "Barrie Transit will be free starting at 5 p.m. on New Year's Eve; there will also be a Family Skate with Mayor Alex Nuttall on Dec. 31...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/closed-for-christmas-adobestock_97364414.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/heres-how-the-holidays-will-affect-services-in-barrie-13155040",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "&#39;Felt like a Hallmark movie&#39;: Festive mailboxes on full display in Innisfil Heights",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1938,
+    "buzzScore": 94,
+    "summary": "'It is really about neighbours coming together, sharing a laugh and looking out for one another,' said Rita Delle Donne, board member of the local ratepayers association...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/images/events/20261221-mailbox-1.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/felt-like-a-hallmark-movie-festive-mailboxes-on-full-display-in-innisfil-heights-13154640",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1936,
+    "buzzScore": 90,
+    "summary": "LONDON (AP) — A British man who pleaded guilty to drugging and raping his wife and recruiting other men to abuse her at their home for more than a decade was given a life sentence on Monday....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c329827b6e41732df3821438f8e682e34fe81f52fe6c7e750b6f223c3eb54964.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/world-news/uk-man-gets-life-sentence-for-drugging-raping-wife-and-advertising-her-for-sex-with-others-13154650",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in Caribbean nation",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1935,
+    "buzzScore": 93,
+    "summary": "OTTAWA — Canadians with roots in Cuba are urging Ottawa to boost its response to the dire humanitarian crisis in the Caribbean nation, but there is disagreement on how it should help....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0d3fe9972c37cfb3df1e09cf1ff5fbdda893f9314ccd1d8124cc04598305213d.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/national-news/cuban-canadians-urge-ottawa-to-do-more-to-tackle-suffering-in-caribbean-nation-13155703",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Severn motorists urged to avoid Quarry Road after collision",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1920,
+    "buzzScore": 81,
+    "summary": "Crash happened on Quarry Road between Mayhew and St. Amant roads...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/police/2026-12-21-quarry-road-accident.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/severn-motorists-urged-to-avoid-quarry-road-after-collision-13156256",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Ramara council considers changes to its boards and committees",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1917,
+    "buzzScore": 96,
+    "summary": "Bylaw clearly stating expectations of township-appointed bodies aims to resolve issues with clarity and compliance...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/ramara-township/20261217_ramara_boards_and_committees_review.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/ramara-council-considers-changes-to-its-boards-and-committees-13144602",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "Here&#39;s what&#39;s open, closed in Simcoe County over the holidays",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1897,
+    "buzzScore": 90,
+    "summary": "LINX Transit will pause service Dec. 25, 26 and Jan. 1, although Route 4 will run on a Sunday schedule on two of those days; curbside collection will continue as usual...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/closed-for-christmas-adobestock_97364414.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/heres-whats-open-closed-in-simcoe-county-over-the-holidays-13155233",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "WHO chief says violence could prolong Congo&#39;s Ebola outbreak until vaccines and treatments are ready",
     "category": "News",
     "source": "MidlandToday",
@@ -1311,24 +1581,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "orilliamatters-5",
-    "title": "VIDEO: Fearless terrier confronts coyote in unsuccessful attack",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1915,
-    "buzzScore": 94,
-    "summary": "'I screamed at it and tried to scare it away and it worked. It got him away, but he was after my dog, for sure,' says west-end resident...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/19122026maple.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/video-fearless-terrier-confronts-coyote-in-unsuccessful-attack-13152446",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
