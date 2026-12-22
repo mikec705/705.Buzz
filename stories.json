@@ -1,6 +1,384 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Area jewelry store welcomes back customers after brazen robbery attempt",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 2000,
+    "buzzScore": 91,
+    "summary": "Would-be thieves drove U-Haul truck through front window at D.C. Taylor Jewellers earlier this month...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/barrie-police-service/20261206dctaylorrobberync3.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/police-beat/area-jewelry-store-welcomes-back-customers-after-brazen-robbery-attempt-13159641",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Parole hearing today for London, Ont., man convicted of five-year-old&#39;s murder",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1999,
+    "buzzScore": 86,
+    "summary": "LONDON — A man found guilty of the brutal murder of a five-year-old girl in London, Ont., is set to appear before the parole board today....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/7356ace8bd7091a82b3fc5b14c7a1249e2e416eb20871ce7720f77bb44b67569.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/parole-hearing-today-for-london-ont-man-convicted-of-five-year-olds-murder-13160207",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Argentine court sentences Diego Maradona’s doctors and caregivers to 3-10 years in prison",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1998,
+    "buzzScore": 96,
+    "summary": "BUENOS AIRES, Argentina (AP) — Six healthcare professionals were sentenced to prison terms ranging from three to 10 years by an Argentine court on Tuesday for their roles in the 2020 death of soccer icon Diego Maradona....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/argentine-court-sentences-diego-maradonas-doctors-and-caregivers-to-3-10-years-in-prison-13160083",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Driver facing six charges after Highway 11 traffic stop",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1997,
+    "buzzScore": 81,
+    "summary": "Alleged offences against 54-year-old include drug trafficking, impaired driving, driving while prohibited...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/police/opp2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/police-beat/driver-facing-six-charges-after-highway-11-traffic-stop-13159943",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "25-year-old woman dead after explosion, encampment fire",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1996,
+    "buzzScore": 92,
+    "summary": "On Sunday morning, police and fire crews responded to reports of an explosion in a forested area believed to be used as an encampment...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/police/20260702-yrp-cruiser-dk.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/police-beat/25-year-old-woman-dead-after-explosion-encampment-fire-13159917",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "US government agrees to sell century-old DC headquarters of Red Cross to Trump’s library foundation,",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1995,
+    "buzzScore": 84,
+    "summary": "The federal government on Tuesday said it agreed to sell the century-old Washington headquarters of the American Red Cross to President Donald Trump’s library foundation, the latest effort by the president to leave his imprint on the nation...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/1dc53b95ae1b2fbbd6e95645deed704d7cb4bed232f52871acb50770b806b0c2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/us-government-agrees-to-sell-century-old-dc-headquarters-of-red-cross-to-trumps-library-foundation-13160084",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "‘Monster project’ planning for town&#39;s future population, employment growth",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1979,
+    "buzzScore": 89,
+    "summary": "'I don’t want Bradford to grow the way Vaughan and Brampton and Milton and some of these other communities grew,' says deputy mayor...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/development/2026-06-01-bondheadsouth-mo003.JPG;w=960",
+    "url": "https://www.barrietoday.com/local-news/monster-project-planning-for-towns-future-population-employment-growth-13151256",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "How news editors across the country picked U.S. tariffs as CP&#39;s top 2026 story",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1976,
+    "buzzScore": 81,
+    "summary": "OTTAWA — Canada's ongoing tariff dispute with the United States — and Ottawa's efforts to find new trading partners in response — have been voted The Canadian Press News Story of the Year....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/109327a90e4bd3e504b6f7f306859bb9c916a0ceaee38fb6f802c72dc25dfa0e.jpg;w=960",
+    "url": "https://www.barrietoday.com/national-news/how-news-editors-across-the-country-picked-us-tariffs-as-cps-top-2026-story-13159955",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Here&#39;s how to avoid unethical sales tactics this holiday shopping season",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1975,
+    "buzzScore": 94,
+    "summary": "With holiday shopping at its peak, expert shares advice on how consumers can avoid unethical sales tactics — and how retailers can build lasting relationships...",
+    "image": "https://www.vmcdn.ca/f/files/shared/stock-images/shopping.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/heres-how-to-avoid-unethical-sales-tactics-this-holiday-shopping-season-13159501",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Christmas Cheer makes final push for $33,539 to reach $500,000 fundraising goal",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1960,
+    "buzzScore": 92,
+    "summary": "Barrie and District Christmas Cheer has raised $466,461 toward its $500,000 goal, leaving it $33,539 short of the target as food hampers and Christmas gifts are already being distributed to families across the region....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-cheer-final-push/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Fresh snow helps Barrie police track down construction site break-in suspects",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1959,
+    "buzzScore": 92,
+    "summary": "Freshly fallen snow helped Barrie police connect two suspects to a construction site break-in early Sunday morning....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/snow-tracks-barrie-thieves/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "More than trails: Hardwood Ski and Bike celebrates tourism award while welcoming a new generation of outdoor enthusiasts",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1958,
+    "buzzScore": 81,
+    "summary": "For Gareth Houben, the secret to Hardwood Ski and Bike's success isn't necessarily found on its cross-country ski trails or mountain biking routes....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/hardwood-ski-bike-tourism-award/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Barrie area ski resort to open Dec. 26, others in wait-and-see mode",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1957,
+    "buzzScore": 91,
+    "summary": "Winter landed on our doorstep just before 4 p.m....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/horseshoe-valley-ski-season-opening-december-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "OPP say pedestrian struck by projectiles in Alliston",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1956,
+    "buzzScore": 84,
+    "summary": "Provincial police are seeking the public's help to identify the occupants of a vehicle after a pedestrian was struck in the back by a projectile in Alliston....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/opp-seeking-witnesses-gel-blaster-incident-alliston/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Road Alerts Simcoe County launched",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 21",
+    "sortOrder": 1955,
+    "buzzScore": 91,
+    "summary": "The County of Simcoe has launched Road Alerts Simcoe County, a new program designed to help residents and motorists stay informed about road closures, detours and other traffic disruptions across the region....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/simcoe-county-road-alerts-program-launched/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "&#39;It boggles my mind&#39;: MADD Simcoe president urges sober rides",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1939,
+    "buzzScore": 97,
+    "summary": "'Everyone that gets into a car with a driver knows the message, so why impaired driving continues to occur is beyond me,' says Wendy McLaughlin...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12152026maddcanada2.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/it-boggles-my-mind-madd-simcoe-president-urges-sober-rides-13150775",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Free getaway club offers exclusive Ontario travel deals",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1935,
+    "buzzScore": 95,
+    "summary": "Join The Getaway Club for exclusive hotel, resort and experience offers tailored to where you want to go....",
+    "image": "https://www.vmcdn.ca/f/files/sootoday/content-studio/adobestock_180817695.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/spotlight/free-getaway-club-offers-exclusive-ontario-travel-deals-13159212",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "Don&#39;t miss a beat: Mariposa Folk Festival early-bird tickets on sale",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1919,
+    "buzzScore": 91,
+    "summary": "Discounted tickets for 2027 festival available until end of December...",
+    "image": "https://www.vmcdn.ca/f/files/localxpress/images/al/tk102116rosetta2.jpg;w=960",
+    "url": "https://www.orilliamatters.com/arts-and-entertainment/dont-miss-a-beat-mariposa-folk-festival-early-bird-tickets-on-sale-13157271",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "The Canada-U.S. tariff row is The Canadian Press news story of the year",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1918,
+    "buzzScore": 86,
+    "summary": "Canadian Press survey also drew votes for Tumbler Ridge school shooting, Alberta's separation decision, FIFA World Cup...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/70a6278e1250abc6830911a0302ebd7cf3ed02208f2110df0d7222606b4dd648.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/the-canada-us-tariff-row-is-the-canadian-press-news-story-of-the-year-13160003",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Police follow wagon wheel tracks, footprints to theft suspects",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1917,
+    "buzzScore": 93,
+    "summary": "Officers responded to theft in progress early Sunday morning at Barrie construction site...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/barrie-police-service/20261222wagonwheeltracks.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/police-follow-wagon-wheel-tracks-to-theft-suspects-13159849",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Garbage can be a giveaway to thieves looking for a target: OPP",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1898,
+    "buzzScore": 80,
+    "summary": "Police suggest taking recyclables right to a depot, and shredding documents before putting them in the bin...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/miscellaneous-feature-photos/garbagebin.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/police-beat/garbage-can-be-a-giveaway-to-thieves-looking-for-a-target-opp-13159874",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
     "category": "News",
     "source": "MidlandToday",
@@ -141,60 +519,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Barrie area ski resort to open Dec. 26, others in wait-and-see mode",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 21",
-    "sortOrder": 1960,
-    "buzzScore": 80,
-    "summary": "Winter landed on our doorstep just before 4 p.m....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/horseshoe-valley-ski-season-opening-december-26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "OPP say pedestrian struck by projectiles in Alliston",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 21",
-    "sortOrder": 1959,
-    "buzzScore": 86,
-    "summary": "Provincial police are seeking the public's help to identify the occupants of a vehicle after a pedestrian was struck in the back by a projectile in Alliston....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/opp-seeking-witnesses-gel-blaster-incident-alliston/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Road Alerts Simcoe County launched",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 21",
-    "sortOrder": 1958,
-    "buzzScore": 96,
-    "summary": "The County of Simcoe has launched Road Alerts Simcoe County, a new program designed to help residents and motorists stay informed about road closures, detours and other traffic disruptions across the region....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/simcoe-county-road-alerts-program-launched/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -2229,24 +2553,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-3",
-    "title": "&#39;It boggles my mind&#39;: MADD Simcoe president urges sober rides",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1897,
-    "buzzScore": 88,
-    "summary": "'Everyone that gets into a car with a driver knows the message, so why impaired driving continues to occur is beyond me,' says Wendy McLaughlin...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12152026maddcanada2.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/it-boggles-my-mind-madd-simcoe-president-urges-sober-rides-13149167",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
