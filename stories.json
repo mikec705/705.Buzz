@@ -1,6 +1,204 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Waypoint tightens masking rules amid increase in respiratory illnesses",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 2000,
+    "buzzScore": 95,
+    "summary": "New requirements apply to clinical areas and direct interactions with patients and clients...",
+    "image": "https://www.vmcdn.ca/f/files/kamloopsthisweek/images/misc/masks.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/waypoint-tightens-masking-rules-amid-increase-in-respiratory-illnesses-13167524",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1999,
+    "buzzScore": 82,
+    "summary": "OTTAWA — A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f79769c8ccba575acdcc86822e381660911c33703c574c7bd1191ecdb31d3e0d.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv-13165375",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "UN approves Catherine Pollard as caretaker secretary-general after failing to choose a new leader",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1998,
+    "buzzScore": 88,
+    "summary": "UNITED NATIONS (AP) — The United Nations gave final approval Wednesday for senior U.N. official Catherine Pollard to run the global organization as a caretaker secretary-general starting Jan....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/11c593c298bbbcb8fd41ec9133807ba0ab9a87c11f64f1d714121f495bde82ac.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/un-approves-catherine-pollard-as-caretaker-secretary-general-after-failing-to-choose-a-new-leader-13167578",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Union leader concerned about growing reliance on AI translation tools",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1997,
+    "buzzScore": 86,
+    "summary": "OTTAWA — A federal union leader says he's concerned about the government's growing dependence on artificial intelligence for translation, arguing the tools aren't reliable and are being used as a cost-saving measure....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/7742cdc7f4f09e433c71fbff2383461f16900aa1819ddc8f8cb1de9b592abf37.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/union-leader-concerned-about-growing-reliance-on-ai-translation-tools-13166403",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Feds delay salmon net farm ban in B.C., lift &#39;closed containment&#39; rule",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1996,
+    "buzzScore": 84,
+    "summary": "The Canadian government is delaying a promised ban on open-net salmon farming along British Columbia's coast until 2034, and is dropping a requirement that it be replaced with closed containment farms. A B.C....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ffbbca04345b6937032ce037ff813a2b150cbd28abee95a45eeda82377d1bc3c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/feds-delay-salmon-net-farm-ban-in-bc-lift-closed-containment-rule-13166145",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Federal judge halts Trump administration&#39;s plan to deport thousands of Somali refugees",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1995,
+    "buzzScore": 81,
+    "summary": "BOSTON (AP) — A federal judge on Wednesday temporarily halted a plan by the Trump administration to deport thousands of Somali refugees it claims could pose a national security threat. U.S....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/efa7b84dd21f2b3ee0babf9fc731773c1ed370e4a03dfed610b45b90bd6bebf4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees-13166756",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Barrie police offer tips to protect your property this holiday season",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1980,
+    "buzzScore": 80,
+    "summary": "Police remind residents to break down high-value packaging, secure doors and windows, and avoid sharing gifts or travel plans online...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/miscellaneous-stock-images/20261223christmashouse.jpg;w=960",
+    "url": "https://www.barrietoday.com/police-beat/barrie-police-offer-tips-to-protect-your-property-this-holiday-season-13166208",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Boots and Hearts Barn Burner gives $17K to youth hockey groups",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1979,
+    "buzzScore": 92,
+    "summary": "Barrie Minor Hockey Association and Barrie Jr. Sharks among several regional organizations that will receive $2,500 each...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sharks320230218(1)jersey.png;w=960",
+    "url": "https://www.barrietoday.com/local-sports/boots-and-hearts-barn-burner-gives-17k-to-youth-hockey-groups-13165656",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Is ‘mistaken identity’ why this Bradford home was shot at twice in three months?",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1975,
+    "buzzScore": 93,
+    "summary": "South Simcoe police investigating; latest incident happened early this morning, with 'multiple projectile strikes' hitting the front of the dwelling...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/police/south-simcoe-police/2021-04-12-south-simcoe-police-patch.png;w=960",
+    "url": "https://www.barrietoday.com/police-beat/is-mistaken-identity-why-this-bradford-home-was-shot-at-twice-in-three-months-13167478",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Sweet success: You&#39;ve had pineapple, but have you ever tasted an Angus pineapple?",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1920,
+    "buzzScore": 87,
+    "summary": "Giovanni Ferri harvested the fruit 19 months after rooting grocery-store pineapple crown and transferring it to climate-controlled greenhouse...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/18122926giovanniferri1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/sweet-success-youve-had-pineapple-but-have-you-ever-tasted-an-angus-pineapple-13151547",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "B.C. Court of Appeal rules against &#39;faint hope&#39; parole for first-degree murderers",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1895,
+    "buzzScore": 94,
+    "summary": "VANCOUVER — The B.C. Court of Appeal has ruled against restoring \"faint hope\" rules to allow first-degree murderers to seek early parole....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/155aad0fd8302c384e4b990e70dd8debff73ca9d10b07225504bd0f51ebfc08d.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/national-news/bc-court-of-appeal-rules-against-faint-hope-parole-for-first-degree-murderers-13167181",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Local livestreamer offers Leafs $2M to fire &#39;clueless&#39; coach",
     "category": "News",
     "source": "MidlandToday",
