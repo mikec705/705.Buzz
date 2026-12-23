@@ -1,16 +1,16 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "B.C. rejects Cowichan proposal to limit private sales in claim area to Crown",
+    "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 23",
     "sortOrder": 2000,
-    "buzzScore": 84,
-    "summary": "VICTORIA — The B.C. government has rejected a proposal that sales of private lands subject to a landmark Aboriginal title claims case should be restricted to purchase by the Crown....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e9a8da521049813f2c9f9e80fef1914db5408544748ff3d20f26cbb8bc1dd80a.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/bc-rejects-cowichan-proposal-to-limit-private-sales-in-claim-area-to-crown-13162723",
+    "buzzScore": 94,
+    "summary": "KABUL, Afghanistan (AP) — Afghan officials said Pakistan’s military carried out airstrikes early Wednesday on civilian homes in eastern Afghanistan, killing 12 people, mostly women and children....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2d83ce7d6af203907e24c19c59d142af234ae694343cd58fc12ef691cae8a845.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/afghan-officials-say-new-pakistani-airstrikes-killed-12-civilians-pakistan-says-19-militants-killed-13163843",
     "tags": [
       "Midland",
       "News",
@@ -25,7 +25,7 @@
     "location": "Midland, ON",
     "timestamp": "Dec 23",
     "sortOrder": 1999,
-    "buzzScore": 80,
+    "buzzScore": 95,
     "summary": "ST. JOHN'S — Wild weather swings from coast to coast to coast were seen Tuesday, with continued power outages in Newfoundland and Labrador, potential travel delays in British Columbia and heavy snow in Saskatchewan forcing plows to work dou...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/651aa1b13da72d1d2551bc388ee8064380552d76160be7852739f34d45a9d999.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/canada-seeing-snow-and-springtime-temperatures-from-coast-to-coast-to-coast-13162720",
@@ -37,13 +37,31 @@
   },
   {
     "id": "midlandtoday-2",
-    "title": "Trump says he and Israel&#39;s Eisenkot have ‘no immediate plan’ for new military action against Iran",
+    "title": "B.C. rejects Cowichan proposal to limit private sales in claim area to Crown",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 23",
     "sortOrder": 1998,
-    "buzzScore": 87,
+    "buzzScore": 97,
+    "summary": "VICTORIA — The B.C. government has rejected a proposal that sales of private lands subject to a landmark Aboriginal title claims case should be restricted to purchase by the Crown....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e9a8da521049813f2c9f9e80fef1914db5408544748ff3d20f26cbb8bc1dd80a.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-rejects-cowichan-proposal-to-limit-private-sales-in-claim-area-to-crown-13162723",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Trump says he and Israel&#39;s Eisenkot have ‘no immediate plan’ for new military action against Iran",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1997,
+    "buzzScore": 90,
     "summary": "PALM BEACH, Fla. (AP) — President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have “no immediate plan” to take new military action against Iran....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e7abfca8738b181df802b14ea6aa52b233a0041745be6cd86a6e462c429bf3aa.jpg;w=960",
     "url": "https://www.midlandtoday.ca/world-news/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran-13163521",
@@ -54,14 +72,14 @@
     ]
   },
   {
-    "id": "midlandtoday-3",
+    "id": "midlandtoday-4",
     "title": "Advocates file lawsuit challenging Trump administration&#39;s plan to deport Somali refugees",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 23",
-    "sortOrder": 1997,
-    "buzzScore": 92,
+    "sortOrder": 1996,
+    "buzzScore": 82,
     "summary": "BOSTON (AP) — Several refugee organizations filed a lawsuit late Tuesday to block the Trump administration's plan to deport thousands of Somali refugees, calling it “illegal many times over....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d21b095ade0097f2e3217225bf8e9e964b564c0ac99f1b71366ff12772dd1d3a.jpg;w=960",
     "url": "https://www.midlandtoday.ca/world-news/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees-13163328",
@@ -72,14 +90,14 @@
     ]
   },
   {
-    "id": "midlandtoday-4",
+    "id": "midlandtoday-5",
     "title": "Manitoba inmate dead after altercation with another inmate, being reviewed",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 22",
-    "sortOrder": 1996,
-    "buzzScore": 89,
+    "sortOrder": 1995,
+    "buzzScore": 85,
     "summary": "WINNIPEG — Officials say a 25-year-old man serving a life sentence in Manitoba is dead after suffering injuries during an altercation with another inmate....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/26e476b3f5c79eb3c883257b4e515c6a43e83966487ea6611370a122b2fac568.jpg;w=960",
     "url": "https://www.midlandtoday.ca/ontario-news/manitoba-inmate-dead-after-altercation-with-another-inmate-being-reviewed-13163492",
@@ -87,6 +105,186 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1980,
+    "buzzScore": 91,
+    "summary": "KABUL, Afghanistan (AP) — Afghan officials said Pakistan’s military carried out airstrikes early on Wednesday on civilian homes in eastern Afghanistan, killing 12 people, mostly women and children....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2d83ce7d6af203907e24c19c59d142af234ae694343cd58fc12ef691cae8a845.jpg;w=960",
+    "url": "https://www.barrietoday.com/world-news/afghan-officials-say-new-pakistani-airstrikes-have-killed-12-people-mostly-women-and-children-13163843",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Oilers star Connor McDavid to become first-time father",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1977,
+    "buzzScore": 91,
+    "summary": "Edmonton captain and his wife Lauren Kyle McDavid announced on social media Tuesday they are expecting their first child...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/057e5021bad2e314285ff1ce8d56f695164e38166d7f6b1aa60d615588618219.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/edmonton-oilers-star-connor-mcdavid-to-become-first-time-father-13163589",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "A list of notable films directed by and starring Clint Eastwood",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1960,
+    "buzzScore": 80,
+    "summary": "Clint Eastwood, the gruff tough-guy actor-turned-director, amassed an incredible filmography across seven decades and several distinct Hollywood eras....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/clint-eastwood-notable-films-actor-director/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "(Update) Clint Eastwood, Oscar-winning actor and director, dead at 96",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1959,
+    "buzzScore": 95,
+    "summary": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other ang...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/actor-clint-eastwood-dead/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "RVH tightens masking requirements amid rising respiratory illnesses",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1958,
+    "buzzScore": 92,
+    "summary": "Royal Victoria Regional Health Centre (RVH) is bringing in enhanced masking requirements as respiratory illnesses, particularly influenza, increase across Muskoka, Simcoe County, Barrie and Orillia....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/rvh-enhanced-masking-requirements-respiratory-illness/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1957,
+    "buzzScore": 94,
+    "summary": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-blood-services-cybersecurity-breach/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "OPP Central Region racks up 209 impaired driving-related charges as RIDE campaign continues",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1956,
+    "buzzScore": 87,
+    "summary": "As Christmas and New Year's celebrations approach, the Ontario Provincial Police (OPP) is reminding motorists to make responsible decisions behind the wheel as the 2026 Festive RIDE (Reduce Impaired Driving Everywhere) campaign continues....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/opp-central-region-festive-ride-impaired-driving-charges-2026/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Mental health, climate change, measles on the mind of Canada's top doctor",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1955,
+    "buzzScore": 88,
+    "summary": "Just weeks into Dr....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-top-doctor-mental-health-climate-change-measles/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "Central Region OPP has charged 133 drivers so far during Festive RIDE",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1937,
+    "buzzScore": 81,
+    "summary": "An additional 18 warn-range and zero-tolerance suspensions have also been issued, police say...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/20261112-festive-ride-2.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/central-region-opp-has-charged-133-drivers-so-far-during-festive-ride-13161748",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "High-tech Christmas display brings joy to neighbourhood",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1917,
+    "buzzScore": 92,
+    "summary": "Colourful animations, Grinch-inspired scenes and thousands of individually installed lights grab attention...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holiday-lights/12212026grinchhouse1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/high-tech-christmas-display-brings-joy-to-neighbourhood-13162619",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
     ]
   },
   {
@@ -108,24 +306,6 @@
     ]
   },
   {
-    "id": "barrietoday-1",
-    "title": "Oilers star Connor McDavid to become first-time father",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1979,
-    "buzzScore": 89,
-    "summary": "Edmonton captain and his wife Lauren Kyle McDavid announced on social media Tuesday they are expecting their first child...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/057e5021bad2e314285ff1ce8d56f695164e38166d7f6b1aa60d615588618219.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-sports/edmonton-oilers-star-connor-mcdavid-to-become-first-time-father-13163589",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrietoday-5",
     "title": "SERIES: &#39;I can&#39;t afford to live,&#39; says woman seeking permanent housing",
     "category": "News",
@@ -141,78 +321,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "RVH tightens masking requirements amid rising respiratory illnesses",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1960,
-    "buzzScore": 93,
-    "summary": "Royal Victoria Regional Health Centre (RVH) is bringing in enhanced masking requirements as respiratory illnesses, particularly influenza, increase across Muskoka, Simcoe County, Barrie and Orillia....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/rvh-enhanced-masking-requirements-respiratory-illness/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1959,
-    "buzzScore": 96,
-    "summary": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-blood-services-cybersecurity-breach/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "OPP Central Region racks up 209 impaired driving-related charges as RIDE campaign continues",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1958,
-    "buzzScore": 92,
-    "summary": "As Christmas and New Year's celebrations approach, the Ontario Provincial Police (OPP) is reminding motorists to make responsible decisions behind the wheel as the 2026 Festive RIDE (Reduce Impaired Driving Everywhere) campaign continues....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/opp-central-region-festive-ride-impaired-driving-charges-2026/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Mental health, climate change, measles on the mind of Canada's top doctor",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1957,
-    "buzzScore": 91,
-    "summary": "Just weeks into Dr....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canada-top-doctor-mental-health-climate-change-measles/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -252,24 +360,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-1",
-    "title": "Central Region OPP has charged 133 drivers so far during Festive RIDE",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1939,
-    "buzzScore": 80,
-    "summary": "An additional 18 warn-range and zero-tolerance suspensions have also been issued, police say...",
-    "image": "https://www.vmcdn.ca/f/files/shared/police/20261112-festive-ride-2.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/police-beat/central-region-opp-has-charged-133-drivers-so-far-during-festive-ride-13161748",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-5",
     "title": "Catholic board&#39;s Christmas campaign supports families in region",
     "category": "News",
@@ -285,24 +375,6 @@
       "Innisfil",
       "News",
       "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-1",
-    "title": "High-tech Christmas display brings joy to neighbourhood",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1919,
-    "buzzScore": 85,
-    "summary": "Colourful animations, Grinch-inspired scenes and thousands of individually installed lights grab attention...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holiday-lights/12212026grinchhouse1.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/high-tech-christmas-display-brings-joy-to-neighbourhood-13162619",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
