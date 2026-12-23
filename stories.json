@@ -1,16 +1,16 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "LCBO launches holiday campaign urging Ontarians to pace the party",
+    "title": "B.C. rejects Cowichan proposal to limit private sales in claim area to Crown",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
-    "timestamp": "Dec 22",
+    "timestamp": "Dec 23",
     "sortOrder": 2000,
-    "buzzScore": 93,
-    "summary": "Effort will encourage residents to celebrate safely and responsibly during one of the busiest entertaining periods and throughout the year...",
-    "image": "https://www.vmcdn.ca/f/files/shared/business/20250812-lcbo-gmg1.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/lcbo-launches-holiday-campaign-urging-ontarians-to-pace-the-party-13154092",
+    "buzzScore": 84,
+    "summary": "VICTORIA — The B.C. government has rejected a proposal that sales of private lands subject to a landmark Aboriginal title claims case should be restricted to purchase by the Crown....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e9a8da521049813f2c9f9e80fef1914db5408544748ff3d20f26cbb8bc1dd80a.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-rejects-cowichan-proposal-to-limit-private-sales-in-claim-area-to-crown-13162723",
     "tags": [
       "Midland",
       "News",
@@ -23,12 +23,318 @@
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
-    "timestamp": "Dec 22",
+    "timestamp": "Dec 23",
     "sortOrder": 1999,
-    "buzzScore": 85,
+    "buzzScore": 80,
     "summary": "ST. JOHN'S — Wild weather swings from coast to coast to coast were seen Tuesday, with continued power outages in Newfoundland and Labrador, potential travel delays in British Columbia and heavy snow in Saskatchewan forcing plows to work dou...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/651aa1b13da72d1d2551bc388ee8064380552d76160be7852739f34d45a9d999.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/canada-seeing-snow-and-springtime-temperatures-from-coast-to-coast-to-coast-13162720",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Trump says he and Israel&#39;s Eisenkot have ‘no immediate plan’ for new military action against Iran",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1998,
+    "buzzScore": 87,
+    "summary": "PALM BEACH, Fla. (AP) — President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have “no immediate plan” to take new military action against Iran....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e7abfca8738b181df802b14ea6aa52b233a0041745be6cd86a6e462c429bf3aa.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran-13163521",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Advocates file lawsuit challenging Trump administration&#39;s plan to deport Somali refugees",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1997,
+    "buzzScore": 92,
+    "summary": "BOSTON (AP) — Several refugee organizations filed a lawsuit late Tuesday to block the Trump administration's plan to deport thousands of Somali refugees, calling it “illegal many times over....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d21b095ade0097f2e3217225bf8e9e964b564c0ac99f1b71366ff12772dd1d3a.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees-13163328",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Manitoba inmate dead after altercation with another inmate, being reviewed",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1996,
+    "buzzScore": 89,
+    "summary": "WINNIPEG — Officials say a 25-year-old man serving a life sentence in Manitoba is dead after suffering injuries during an altercation with another inmate....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/26e476b3f5c79eb3c883257b4e515c6a43e83966487ea6611370a122b2fac568.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/manitoba-inmate-dead-after-altercation-with-another-inmate-being-reviewed-13163492",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "NCAA says new law clears way for disputed athletes to play a fifth year",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1995,
+    "buzzScore": 85,
+    "summary": "The law passed over the weekend to regulate college sports will allow athletes from the high school class of 2022 to play a fifth year of college sports, the NCAA said Tuesday in a memo to its member schools that should end dozens of lawsui...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/36562f8542c3574e98830c918a5d1281fa96dc0ddba98a0737c4bb39c39776eb.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/ncaa-says-new-law-clears-way-for-disputed-athletes-to-play-a-fifth-year-13163453",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Oilers star Connor McDavid to become first-time father",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1979,
+    "buzzScore": 89,
+    "summary": "Edmonton captain and his wife Lauren Kyle McDavid announced on social media Tuesday they are expecting their first child...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/057e5021bad2e314285ff1ce8d56f695164e38166d7f6b1aa60d615588618219.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/edmonton-oilers-star-connor-mcdavid-to-become-first-time-father-13163589",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "SERIES: &#39;I can&#39;t afford to live,&#39; says woman seeking permanent housing",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1975,
+    "buzzScore": 83,
+    "summary": "'I'm not making ends meet. I'm borrowing money to pay back the money. There is no extra money,' laments Orillia woman...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20261217hollyjones.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/series-i-cant-afford-to-live-says-woman-seeking-permanent-housing-13158513",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "RVH tightens masking requirements amid rising respiratory illnesses",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1960,
+    "buzzScore": 93,
+    "summary": "Royal Victoria Regional Health Centre (RVH) is bringing in enhanced masking requirements as respiratory illnesses, particularly influenza, increase across Muskoka, Simcoe County, Barrie and Orillia....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/rvh-enhanced-masking-requirements-respiratory-illness/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1959,
+    "buzzScore": 96,
+    "summary": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-blood-services-cybersecurity-breach/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "OPP Central Region racks up 209 impaired driving-related charges as RIDE campaign continues",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1958,
+    "buzzScore": 92,
+    "summary": "As Christmas and New Year's celebrations approach, the Ontario Provincial Police (OPP) is reminding motorists to make responsible decisions behind the wheel as the 2026 Festive RIDE (Reduce Impaired Driving Everywhere) campaign continues....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/opp-central-region-festive-ride-impaired-driving-charges-2026/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Mental health, climate change, measles on the mind of Canada's top doctor",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1957,
+    "buzzScore": 91,
+    "summary": "Just weeks into Dr....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-top-doctor-mental-health-climate-change-measles/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Christmas Cheer makes final push for $33,539 to reach $500,000 fundraising goal",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1956,
+    "buzzScore": 96,
+    "summary": "Barrie and District Christmas Cheer has raised $466,461 toward its $500,000 goal, leaving it $33,539 short of the target as food hampers and Christmas gifts are already being distributed to families across the region....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-cheer-final-push/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Fresh snow helps Barrie police track down construction site break-in suspects",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1955,
+    "buzzScore": 92,
+    "summary": "Freshly fallen snow helped Barrie police connect two suspects to a construction site break-in early Sunday morning....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/snow-tracks-barrie-thieves/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Central Region OPP has charged 133 drivers so far during Festive RIDE",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1939,
+    "buzzScore": 80,
+    "summary": "An additional 18 warn-range and zero-tolerance suspensions have also been issued, police say...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/20261112-festive-ride-2.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/central-region-opp-has-charged-133-drivers-so-far-during-festive-ride-13161748",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Catholic board&#39;s Christmas campaign supports families in region",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1935,
+    "buzzScore": 90,
+    "summary": "Annual Christmas Wish initiative raised $26,857.85 this year, supporting 47 families with gifts, food and essential items...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13150556",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "High-tech Christmas display brings joy to neighbourhood",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1919,
+    "buzzScore": 85,
+    "summary": "Colourful animations, Grinch-inspired scenes and thousands of individually installed lights grab attention...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holiday-lights/12212026grinchhouse1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/high-tech-christmas-display-brings-joy-to-neighbourhood-13162619",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "‘It just kind of snowballed’: Local writer’s online novel makes leap to print",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1915,
+    "buzzScore": 92,
+    "summary": "Jules Arlidge’s ‘Duplicity’ being released by Wattpad Books as four-part series...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/arts/2026-12-11-jules-arlidge-duplicity.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/arts-and-entertainment/it-just-kind-of-snowballed-local-writers-online-novel-makes-leap-to-print-13152691",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
+    "title": "LCBO launches holiday campaign urging Ontarians to pace the party",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 2000,
+    "buzzScore": 93,
+    "summary": "Effort will encourage residents to celebrate safely and responsibly during one of the busiest entertaining periods and throughout the year...",
+    "image": "https://www.vmcdn.ca/f/files/shared/business/20250812-lcbo-gmg1.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/lcbo-launches-holiday-campaign-urging-ontarians-to-pace-the-party-13154092",
     "tags": [
       "Midland",
       "News",
@@ -141,114 +447,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "RVH tightens masking requirements amid rising respiratory illnesses",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1960,
-    "buzzScore": 85,
-    "summary": "Royal Victoria Regional Health Centre (RVH) is bringing in enhanced masking requirements as respiratory illnesses, particularly influenza, increase across Muskoka, Simcoe County, Barrie and Orillia....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/rvh-enhanced-masking-requirements-respiratory-illness/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1959,
-    "buzzScore": 84,
-    "summary": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-blood-services-cybersecurity-breach/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "OPP Central Region racks up 209 impaired driving-related charges as RIDE campaign continues",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1958,
-    "buzzScore": 91,
-    "summary": "As Christmas and New Year's celebrations approach, the Ontario Provincial Police (OPP) is reminding motorists to make responsible decisions behind the wheel as the 2026 Festive RIDE (Reduce Impaired Driving Everywhere) campaign continues....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/opp-central-region-festive-ride-impaired-driving-charges-2026/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Mental health, climate change, measles on the mind of Canada's top doctor",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1957,
-    "buzzScore": 87,
-    "summary": "Just weeks into Dr....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canada-top-doctor-mental-health-climate-change-measles/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Christmas Cheer makes final push for $33,539 to reach $500,000 fundraising goal",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1956,
-    "buzzScore": 96,
-    "summary": "Barrie and District Christmas Cheer has raised $466,461 toward its $500,000 goal, leaving it $33,539 short of the target as food hampers and Christmas gifts are already being distributed to families across the region....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/christmas-cheer-final-push/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Fresh snow helps Barrie police track down construction site break-in suspects",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1955,
-    "buzzScore": 86,
-    "summary": "Freshly fallen snow helped Barrie police connect two suspects to a construction site break-in early Sunday morning....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/snow-tracks-barrie-thieves/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -2135,24 +2333,6 @@
     "summary": "'Why should Ontarians have to fight for access to information concerning the spending of their own money?' asks letter writer...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/11112025queensparktoronto.jpg;w=960",
     "url": "https://www.collingwoodtoday.ca/letters-to-the-editor/letter-public-deserves-careful-scrutiny-of-taxpayer-dollars-13151496",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-5",
-    "title": "Catholic board&#39;s Christmas campaign supports families in region",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1895,
-    "buzzScore": 93,
-    "summary": "Annual Christmas Wish initiative raised $26,857.85 this year, supporting 47 families with gifts, food and essential items...",
-    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13151501",
     "tags": [
       "Collingwood",
       "News",
