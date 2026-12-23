@@ -1,6 +1,456 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Local livestreamer offers Leafs $2M to fire &#39;clueless&#39; coach",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 2000,
+    "buzzScore": 95,
+    "summary": "'If they accepted it I’d send them a wire tomorrow — anything to get my team back,' says Cody Burnett who is beyond frustrated with Leafs coach...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/codyburnett-5-2-23.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/local-livestreamer-offers-leafs-2m-to-fire-clueless-coach-13159289",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Transport driver charged after accident closes Hwy 11 for hours",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1999,
+    "buzzScore": 88,
+    "summary": "North Bay OPP says truck was travelling too fast for snow-covered road conditions when driver lost control, struck guardrail and jackknifed across bridge...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/police/20261218-highway-11-transport-accident-winnipeg-driver.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/police-beat/transport-driver-charged-after-accident-closes-hwy-11-for-hours-13164359",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Erratic e-bike rider who allegedly punched officer, crashed stolen cruiser arrested",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1998,
+    "buzzScore": 91,
+    "summary": "HAMILTON — The search has ended for the alleged erratic e-bike rider who punched a Hamilton police officer then crashed a stolen police cruiser....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/431d05df519c34143b55c21fb9d0bb7a454a2c6970f219e7ac55e8505b9e09b4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/erratic-e-bike-rider-who-allegedly-punched-officer-crashed-stolen-cruiser-arrested-13164479",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1997,
+    "buzzScore": 88,
+    "summary": "KABUL, Afghanistan (AP) — Pakistan carried out airstrikes in eastern Afghanistan early Wednesday, causing multiple casualties in the latest deadly cross-border fighting between the two neighbors, which have traded attacks sporadically throu...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b243798ffa9fe44663e1f419b02e3a7bb0df9440670f5eec71a04797f03a6aeb.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/pakistan-carries-out-airstrikes-in-eastern-afghanistan-causing-multiple-casualties-13163843",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Experts call for caution when taking election advice from AI",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1996,
+    "buzzScore": 85,
+    "summary": "OTTAWA — Voters are turning to chatbots for election guidance on everything from casting ballots to picking candidates — but experts say they should be cautious about the answers they get....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/70a985028714797801fd8e34dc89a842a745dad56f69ec7219f5088689d1dc06.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/experts-call-for-caution-when-taking-election-advice-from-ai-13163942",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Here&#39;s what&#39;s open, closed in Simcoe County over the holidays",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1995,
+    "buzzScore": 86,
+    "summary": "LINX Transit will pause service Dec. 25, 26 and Jan. 1, although Route 4 will run on a Sunday schedule on two of those days; curbside collection will continue as usual...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/closed-for-christmas-adobestock_97364414.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/heres-whats-open-closed-in-simcoe-county-over-the-holidays-13155239",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "PATTERSON, Donna Kathleen",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1980,
+    "buzzScore": 90,
+    "summary": "Donna Kathleen Patterson, aged 96, peacefully at her home in Barrie on Friday, . Born on September 19, 1930, she was a daughter of the late Lulu (nee Mutton) and Laverne MacDonald....",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261223d-patterson-web-crop.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/patterson-donna-kathleen-13164800",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "Twisted Fate set to rush the stage at Barrie New Year’s Eve show",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1979,
+    "buzzScore": 89,
+    "summary": "The four young musicians, ages 11 to 15, will take the Collier Street Main Stage at 7:15 p.m. on Dec. 31...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/entertainment/music/20261223-twisted-fate.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/twisted-fate-set-to-rush-the-stage-at-barrie-new-years-eve-show-13164111",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Springwater United earns sanctioning under Ontario Soccer framework",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1978,
+    "buzzScore": 89,
+    "summary": "Academy received sanctioning through Huronia District Soccer Association effective Dec. 14...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/07192025ncspringwaterunitedsoccer6.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/springwater-united-earns-sanctioning-under-ontario-soccer-framework-13163322",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Transport driver charged after crash closes Hwy. 11 for hours",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1977,
+    "buzzScore": 88,
+    "summary": "North Bay OPP says truck was travelling too fast for snow-covered road conditions when driver lost control, struck guardrail and jackknifed across bridge...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/police/20261218-highway-11-transport-accident-winnipeg-driver.jpg;w=960",
+    "url": "https://www.barrietoday.com/police-beat/transport-driver-charged-after-crash-closes-hwy-11-for-hours-13164109",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "A year past due, a $3M loan to Redwood Park Communities from the City of Barrie remains unpaid",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1960,
+    "buzzScore": 83,
+    "summary": "Redwood Park Communities has missed a Dec....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/redwood-park-communities-misses-3m-loan-repayment-deadline/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "A list of notable films directed by and starring Clint Eastwood",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1959,
+    "buzzScore": 88,
+    "summary": "Clint Eastwood, the gruff tough-guy actor-turned-director, amassed an incredible filmography across seven decades and several distinct Hollywood eras....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/clint-eastwood-notable-films-actor-director/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "(Update) Clint Eastwood, Oscar-winning actor and director, dead at 96",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1958,
+    "buzzScore": 92,
+    "summary": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other ang...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/actor-clint-eastwood-dead/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "RVH tightens masking requirements amid rising respiratory illnesses",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1957,
+    "buzzScore": 97,
+    "summary": "Royal Victoria Regional Health Centre (RVH) is bringing in enhanced masking requirements as respiratory illnesses, particularly influenza, increase across Muskoka, Simcoe County, Barrie and Orillia....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/rvh-enhanced-masking-requirements-respiratory-illness/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1956,
+    "buzzScore": 93,
+    "summary": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-blood-services-cybersecurity-breach/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "OPP Central Region racks up 209 impaired driving-related charges as RIDE campaign continues",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 22",
+    "sortOrder": 1955,
+    "buzzScore": 86,
+    "summary": "As Christmas and New Year's celebrations approach, the Ontario Provincial Police (OPP) is reminding motorists to make responsible decisions behind the wheel as the 2026 Festive RIDE (Reduce Impaired Driving Everywhere) campaign continues....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/opp-central-region-festive-ride-impaired-driving-charges-2026/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Police probing &#39;powerful&#39; overnight fire at Innisfil Heights parking lot",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1940,
+    "buzzScore": 86,
+    "summary": "Fire department says tandem-load dump truck was ablaze; South Simcoe police are investigating the incident, which had an explosion that shook neighbouring homes...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-12-23-innisfil-heights-dump-truck-fire-5.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/police-probing-powerful-overnight-fire-at-innisfil-heights-parking-lot-13164919",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1935,
+    "buzzScore": 94,
+    "summary": "KYIV, Ukraine (AP) — Russian ballistic missiles struck cities across Ukraine, killing 10 people, including a mother and her two daughters, wounding dozens and forcing power cuts across much of Kyiv on the eve of a U.S....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/dbcb42c22c62d67eaeffec3063469c4c55ccd1b91d0a6a92529c1ec57963834d.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/world-news/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire-13163959",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Chocolatier shapes local ingredients into seasonal confections",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1920,
+    "buzzScore": 97,
+    "summary": "Stefania Pede creates special collections, chocolate sculptures, gluten-free bonbons at Cocoa40 Inc....",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/business/20221103cocoa401.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/chocolatier-shapes-local-ingredients-into-seasonal-confections-13154455",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "CARR, Nanette Nina Marie",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1919,
+    "buzzScore": 82,
+    "summary": "1971-2026 Passed away peacefully at Orillia Soldiers’ Memorial Hospital on Wednesday December 23 rd , 2026 at the age of 55. Beloved daughter of Geraline and the late Richard Carr....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/20261223carr.jpg;w=960",
+    "url": "https://www.orilliamatters.com/obituaries/carr-nanette-nina-marie-13164862",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Discarded Christmas gift boxes can advertise valuables to thieves: OPP",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1918,
+    "buzzScore": 94,
+    "summary": "Police urge people to break down and conceal packaging from expensive gifts...",
+    "image": "https://www.vmcdn.ca/f/files/elorafergustoday/images/police-and-crime/20220725oppstockphotorv.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/discarded-christmas-gift-boxes-can-advertise-valuables-to-thieves-opp-13159828",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Impaired driving charges laid after pedestrian nearly hit in parking lot",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1917,
+    "buzzScore": 93,
+    "summary": "A 55-year-old faces five charges...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/2020-04-01-opp-stock.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/impaired-driving-charges-laid-after-pedestrian-nearly-hit-in-parking-lot-13164435",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "WILSON, Anita Gayle",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1900,
+    "buzzScore": 90,
+    "summary": "Anita Gayle Wilson (nee Pinnegar) went to be with her Lord and Saviour, Jesus Christ, on Friday, December 18, 2026 after a brief stay at the Collingwood General and Marine Hospital....",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/announcements/obituaries/20261223wilson-web-crop.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/obituaries/wilson-anita-gayle-13164808",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "Markdale Hospital welcomes hand and upper limb specialist",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1899,
+    "buzzScore": 81,
+    "summary": "Clinic opened this months and referrals accepted beginning Jan. 1...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/markdale-hospital.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/markdale-hospital-welcomes-hand-and-upper-limb-specialist-13164430",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "LETTER: Teachers need answers on how college fees are spent",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1895,
+    "buzzScore": 93,
+    "summary": "'They also deserve a real voice in how their own professional college is run,' letter writer says of Ontario College of Teachers...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/miscellaneous-stock-images/20261221classroom.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/letters-to-the-editor/letter-teachers-deserve-answers-on-how-college-fees-are-spent-13161732",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
     "category": "News",
     "source": "MidlandToday",
@@ -141,96 +591,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "A list of notable films directed by and starring Clint Eastwood",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1960,
-    "buzzScore": 80,
-    "summary": "Clint Eastwood, the gruff tough-guy actor-turned-director, amassed an incredible filmography across seven decades and several distinct Hollywood eras....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/clint-eastwood-notable-films-actor-director/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "(Update) Clint Eastwood, Oscar-winning actor and director, dead at 96",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1959,
-    "buzzScore": 95,
-    "summary": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other ang...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/actor-clint-eastwood-dead/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "RVH tightens masking requirements amid rising respiratory illnesses",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1958,
-    "buzzScore": 92,
-    "summary": "Royal Victoria Regional Health Centre (RVH) is bringing in enhanced masking requirements as respiratory illnesses, particularly influenza, increase across Muskoka, Simcoe County, Barrie and Orillia....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/rvh-enhanced-masking-requirements-respiratory-illness/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Canadian Blood Services responding to cybersecurity breach; donor centres still open",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1957,
-    "buzzScore": 94,
-    "summary": "Canadian Blood Services says it is responding to a cybersecurity breach but its donor centres remain open....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-blood-services-cybersecurity-breach/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "OPP Central Region racks up 209 impaired driving-related charges as RIDE campaign continues",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 22",
-    "sortOrder": 1956,
-    "buzzScore": 87,
-    "summary": "As Christmas and New Year's celebrations approach, the Ontario Provincial Police (OPP) is reminding motorists to make responsible decisions behind the wheel as the 2026 Festive RIDE (Reduce Impaired Driving Everywhere) campaign continues....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/opp-central-region-festive-ride-impaired-driving-charges-2026/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -1473,24 +1833,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-3",
-    "title": "Here&#39;s what&#39;s open, closed in Simcoe County over the holidays",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 21",
-    "sortOrder": 1897,
-    "buzzScore": 90,
-    "summary": "LINX Transit will pause service Dec. 25, 26 and Jan. 1, although Route 4 will run on a Sunday schedule on two of those days; curbside collection will continue as usual...",
-    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/closed-for-christmas-adobestock_97364414.jpeg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/heres-whats-open-closed-in-simcoe-county-over-the-holidays-13155233",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
