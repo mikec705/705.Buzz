@@ -1,6 +1,366 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Simcoe County paramedic drive collects 7,656 toys for families",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 2000,
+    "buzzScore": 97,
+    "summary": "Food and toy drive brings in $30K across Simcoe County...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holidays/christmas/2026-12-24-county-of-simcoe-paramedic-services-food-and-toy-drive.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/simcoe-county-paramedic-drive-collects-7656-toys-for-families-13169911",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Trillium’s Top 26: &#39;Pain crisis&#39;: Inside the supply shortage that devastated Ontario’s home care system",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1999,
+    "buzzScore": 92,
+    "summary": "Documents reveal how a cost-cutting merger led to palliative patients dying without medication or nutrition...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/cp17113317.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-pain-crisis-inside-the-supply-shortage-that-devastated-ontarios-home-care-system-13164572",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1998,
+    "buzzScore": 94,
+    "summary": "VICTORIA — An energy policy expert in British Columbia says changes to provincial strategies should not be based on \"ideological objectives\" or they risk an impact on power bills....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/bb2ef8b860a7a44602bdec0d690296b2e8e61f3aaac7e50820e5f1c12198a763.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/energy-expert-cautions-against-ideological-policy-changes-as-bc-revamps-rules-13171158",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "High wind, heavy rain forecast prompts weather alert across southern Ontario",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1997,
+    "buzzScore": 89,
+    "summary": "Southern Ontario could be in for a stormy Christmas Eve as Environment Canada warns of high winds and heavy rain....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c6ad97dd4dd6028a659a732983dbd17a760c57d259eeb567f079b28e13cca390.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/high-wind-heavy-rain-forecast-prompts-weather-alert-across-southern-ontario-13169845",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Canadian astronaut Joshua Kutryk wraps third spacewalk",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1996,
+    "buzzScore": 95,
+    "summary": "Canadian Space Agency astronaut Joshua Kutryk has returned to the International Space Station after his third spacewalk. The walk lasted around six and a half hours....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canadian-astronaut-joshua-kutryk-wraps-third-spacewalk-13168763",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Fierce rain, snow and wind gripping Canada from one end to the other this Christmas",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1995,
+    "buzzScore": 94,
+    "summary": "Old Man Winter and Mother Nature appear to be teaming up to put Canadians to the test this Christmas as a roundhouse punch of rain, snow and fierce winds is in the forecast....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0aa0255dc591dcc895eaacc52cec8064cdcdaad35de864f762de7a983bcbe5d7.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/fierce-rain-snow-and-wind-gripping-canada-from-one-end-to-the-other-this-christmas-13170925",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "Doug Ford’s daughter launches newsletter on husband’s police tribunal case",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1980,
+    "buzzScore": 88,
+    "summary": "Krista Ford Haynes is using her new publication to call for accountability in police leadership...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/government/provincial/20250128-haynes-and-ford.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/doug-fords-daughter-newsletter-husbands-police-tribunal-13171232",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "WEBSTER; Barry",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1979,
+    "buzzScore": 91,
+    "summary": "August 4, 1935 - December 22, 2026 With sadness, we announce the peaceful passing of Barry in his 91st year. Barry is predeceased by his wife Christina. Loving father of Amanda (Jason Hill) and Jannette (Rob Davidson)....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/20261224webster-1.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/webster-barry-13171265",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Surfing Santa braves choppy waters in fight against homelessness",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1978,
+    "buzzScore": 97,
+    "summary": "Pelham man's annual outing has included wind-driven 2002 landing in Buffalo, where U.S. officials photographed and fingerprinted the hypothermic elf...",
+    "image": "https://www.vmcdn.ca/f/files/pelhamtoday/surfing-santa-edited-1.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/surfing-santa-braves-choppy-waters-in-fight-against-homelessness-13170618",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "9 Christmas movies you might not know were filmed in Toronto",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1976,
+    "buzzScore": 83,
+    "summary": "From cult Canadian films to beloved Hollywood classics, Toronto has been a go-to backdrop for Christmas movies for more than 50 years...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/20261114-movies.png;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/9-christmas-movies-filmed-toronto-13159157",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1960,
+    "buzzScore": 86,
+    "summary": "The Bank of Canada says there's enough cash to go around as financial institutions try to stock up to meet demand....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boc-cash-withdrawal-demand-jumping/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Death of a pet can feel like losing family. Grief support is growing",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1959,
+    "buzzScore": 87,
+    "summary": "Koryn Greenspan says Georgia, her husky-shepherd-collie mix, was her \"soul dog.\" But when her 13-year-old pet died suddenly and traumatically, she was shocked at how little support she received....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/growing-support-for-pet-loss-grief-in-canada/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Boxing Day (Dec 26) What's Open Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1958,
+    "buzzScore": 91,
+    "summary": "Open many major retailers and shopping malls, some with modified hours many grocery and drug stores some restaurants Barrie - Anne St, Bayfield St, Mapleview Ave, Yonge St Alcona - Innisfil Beach Rd Alliston - Young St Collingwood - First S...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1957,
+    "buzzScore": 95,
+    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "How cold is too cold for your dog? A winter safety guide",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1956,
+    "buzzScore": 92,
+    "summary": "Some dogs see the first snowfall and can't wait to get outside....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/how-cold-is-too-cold-for-dogs/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1955,
+    "buzzScore": 93,
+    "summary": "A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/russian-drone-strike-canadian-ambassador-residence-kyiv/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Twisted Fate set to rush the stage at Barrie New Year’s Eve show",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1935,
+    "buzzScore": 88,
+    "summary": "The four young musicians, ages 11 to 15, will take the Collier Street Main Stage at 7:15 p.m. on Dec. 31...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/entertainment/music/20261223-twisted-fate.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/twisted-fate-set-to-rush-the-stage-at-barrie-new-years-eve-show-13165653",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Simcoe County paramedics collect 7,656 toys for local families",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1916,
+    "buzzScore": 82,
+    "summary": "'I'm incredibly proud of their efforts and grateful to everyone who helped make this year's Food and Toy Drive possible,' says official...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holidays/christmas/2026-12-24-county-of-simcoe-paramedic-services-food-and-toy-drive.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/simcoe-county-paramedics-collect-7656-toys-for-local-families-13169916",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Christmas shines bright at Magic of Lights in Midhurst (12 photos)",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1898,
+    "buzzScore": 83,
+    "summary": "Popular light display open seven nights a week until Jan. 2...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holiday-lights/21122026ncmagicoflights4.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/christmas-shines-bright-at-magic-of-lights-in-midhurst-12-photos-13171085",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "Zita Zolpys December 29 2021",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1897,
+    "buzzScore": 86,
+    "summary": "No longer in our lives to share But in our hearts, you're always there. Love always, Vita, Bob and Jonas...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/announcements/obituaries/20261224-zita.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/in-memoriam/zita-zolpys-december-29-2021-13171138",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Bank of Canada says there&#39;s enough cash to go around as withdrawal demand jumps",
     "category": "News",
     "source": "MidlandToday",
@@ -11,24 +371,6 @@
     "summary": "OTTAWA — The Bank of Canada says there's enough cash to go around as financial institutions try to stock up to meet demand....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/84c659ce364289ec25f40851bd6e6f19e1d7c3ac571428f8a5ddce6018a2c8d6.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/bank-of-canada-says-theres-enough-cash-to-go-around-as-withdrawal-demand-jumps-13170090",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-1",
-    "title": "High wind, heavy rain forecast prompts weather alert across southern Ontario",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1999,
-    "buzzScore": 81,
-    "summary": "Southern Ontario could be in for a stormy Christmas Eve as Environment Canada warns of high winds and heavy rain....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c6ad97dd4dd6028a659a732983dbd17a760c57d259eeb567f079b28e13cca390.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/ontario-news/high-wind-heavy-rain-forecast-prompts-weather-alert-across-southern-ontario-13169845",
     "tags": [
       "Midland",
       "News",
@@ -108,24 +450,6 @@
     ]
   },
   {
-    "id": "barrietoday-2",
-    "title": "Christmas shines bright at Magic of Lights in Midhurst (12 photos)",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1978,
-    "buzzScore": 85,
-    "summary": "Popular light display open seven nights a week until Jan. 2...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holiday-lights/21122026ncmagicoflights4.jpeg;w=960",
-    "url": "https://www.barrietoday.com/local-entertainment/christmas-shines-bright-at-magic-of-lights-in-midhurst-12-photos-13154481",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrietoday-5",
     "title": "Eichler, William “Bill”",
     "category": "News",
@@ -141,96 +465,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Death of a pet can feel like losing family. Grief support is growing",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1960,
-    "buzzScore": 85,
-    "summary": "Koryn Greenspan says Georgia, her husky-shepherd-collie mix, was her \"soul dog.\" But when her 13-year-old pet died suddenly and traumatically, she was shocked at how little support she received....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/growing-support-for-pet-loss-grief-in-canada/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Boxing Day (Dec 26) What's Open Barrie and area",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1959,
-    "buzzScore": 89,
-    "summary": "Open many major retailers and shopping malls, some with modified hours many grocery and drug stores some restaurants Barrie - Anne St, Bayfield St, Mapleview Ave, Yonge St Alcona - Innisfil Beach Rd Alliston - Young St Collingwood - First S...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boxing-day-barrie/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1958,
-    "buzzScore": 82,
-    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "How cold is too cold for your dog? A winter safety guide",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1957,
-    "buzzScore": 81,
-    "summary": "Some dogs see the first snowfall and can't wait to get outside....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/how-cold-is-too-cold-for-dogs/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1956,
-    "buzzScore": 93,
-    "summary": "A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/russian-drone-strike-canadian-ambassador-residence-kyiv/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -929,24 +1163,6 @@
     "summary": "Donna Kathleen Patterson, aged 96, peacefully at her home in Barrie on Friday, . Born on September 19, 1930, she was a daughter of the late Lulu (nee Mutton) and Laverne MacDonald....",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261223d-patterson-web-crop.jpg;w=960",
     "url": "https://www.barrietoday.com/obituaries/patterson-donna-kathleen-13164800",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrietoday-1",
-    "title": "Twisted Fate set to rush the stage at Barrie New Year’s Eve show",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1979,
-    "buzzScore": 89,
-    "summary": "The four young musicians, ages 11 to 15, will take the Collier Street Main Stage at 7:15 p.m. on Dec. 31...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/entertainment/music/20261223-twisted-fate.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-entertainment/twisted-fate-set-to-rush-the-stage-at-barrie-new-years-eve-show-13164111",
     "tags": [
       "Barrie",
       "News",
