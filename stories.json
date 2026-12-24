@@ -1,6 +1,312 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Bank of Canada says there&#39;s enough cash to go around as withdrawal demand jumps",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 2000,
+    "buzzScore": 90,
+    "summary": "OTTAWA — The Bank of Canada says there's enough cash to go around as financial institutions try to stock up to meet demand....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/84c659ce364289ec25f40851bd6e6f19e1d7c3ac571428f8a5ddce6018a2c8d6.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bank-of-canada-says-theres-enough-cash-to-go-around-as-withdrawal-demand-jumps-13170090",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "High wind, heavy rain forecast prompts weather alert across southern Ontario",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1999,
+    "buzzScore": 81,
+    "summary": "Southern Ontario could be in for a stormy Christmas Eve as Environment Canada warns of high winds and heavy rain....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c6ad97dd4dd6028a659a732983dbd17a760c57d259eeb567f079b28e13cca390.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/high-wind-heavy-rain-forecast-prompts-weather-alert-across-southern-ontario-13169845",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Premiers call out IIHF for jersey dispute ahead of world junior tournament puck drop",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1998,
+    "buzzScore": 93,
+    "summary": "EDMONTON — Several premiers are calling out the International Ice Hockey Federation for a dispute that is forcing the Canadian world junior men's hockey team to wear generic jerseys without the iconic maple leaf crest....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ab3c2ab7bcf5e67ee794f04871ac9e6daae0662500cd2272b3a40bd3ebada964.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/premiers-call-out-iihf-for-jersey-dispute-ahead-of-world-junior-tournament-puck-drop-13168762",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Santa once again clear for Canadian airspace as Norad tracks his Christmas journey",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1997,
+    "buzzScore": 97,
+    "summary": "OTTAWA — Norad's Santa Tracker is once again up and running, tracking Chris Kringle's journey around the world to deliver presents....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2ac8158657395cfe8725bd56a7a4e3e9c39d4595b9b1c0d9e5b08655a74f8f1c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/santa-once-again-clear-for-canadian-airspace-as-norad-tracks-his-christmas-journey-13170092",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Christmas Eve supermoon will glow over Midland tonight",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1996,
+    "buzzScore": 93,
+    "summary": "A holiday encore in the night sky: year's closest super Moon offers a dazzling Christmas Eve view...",
+    "image": "https://www.vmcdn.ca/f/files/burlingtontoday/images/environment/2024-10-20-supermoon-js.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/christmas-eve-supermoon-will-glow-over-midland-tonight-13169858",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Trillium’s Top 26: OPP hands RCMP probe of group the Ford government paid millions to",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1995,
+    "buzzScore": 86,
+    "summary": "The Ontario Provincial Police said it determined ‘the matter should be referred to another police service to avoid any potential perceived conflict of interest’...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/jakes-house-legend-of-distinction-event-doug-ford.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-opp-hands-rcmp-probe-of-group-the-ford-government-paid-millions-to-13164542",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Christmas shines bright at Magic of Lights in Midhurst (12 photos)",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1978,
+    "buzzScore": 85,
+    "summary": "Popular light display open seven nights a week until Jan. 2...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holiday-lights/21122026ncmagicoflights4.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/christmas-shines-bright-at-magic-of-lights-in-midhurst-12-photos-13154481",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Eichler, William “Bill”",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1975,
+    "buzzScore": 88,
+    "summary": "William “Bill” Eichler With great sadness, we announce Bill’s sudden passing at home on Friday December 18, 2026 in his 76 th year. Bill was the only child of the late Jean MacDonald and the late John Eichler....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/redcandle.jpeg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/eichler-william-bill-13169863",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Death of a pet can feel like losing family. Grief support is growing",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1960,
+    "buzzScore": 85,
+    "summary": "Koryn Greenspan says Georgia, her husky-shepherd-collie mix, was her \"soul dog.\" But when her 13-year-old pet died suddenly and traumatically, she was shocked at how little support she received....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/growing-support-for-pet-loss-grief-in-canada/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Boxing Day (Dec 26) What's Open Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1959,
+    "buzzScore": 89,
+    "summary": "Open many major retailers and shopping malls, some with modified hours many grocery and drug stores some restaurants Barrie - Anne St, Bayfield St, Mapleview Ave, Yonge St Alcona - Innisfil Beach Rd Alliston - Young St Collingwood - First S...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1958,
+    "buzzScore": 82,
+    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "How cold is too cold for your dog? A winter safety guide",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1957,
+    "buzzScore": 81,
+    "summary": "Some dogs see the first snowfall and can't wait to get outside....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/how-cold-is-too-cold-for-dogs/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1956,
+    "buzzScore": 93,
+    "summary": "A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/russian-drone-strike-canadian-ambassador-residence-kyiv/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Christmas Eve - What's Open and Closed, Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1955,
+    "buzzScore": 91,
+    "summary": "many government offices will be closing earlier than usual many retailers/malls will be closing earlier than usual Beer Stores close at 6 p.m....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-eve-open-closed/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "LETTER: Gun review should target illegal firearms, not licensed owners",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1936,
+    "buzzScore": 89,
+    "summary": "Advisory group misdirected because mandate reviews licensed hunters and sport shooters rather than gun smuggling and criminal organizations, says writer...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/hunting-rifle-adobestock_137171537.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/letters-to-the-editor/letter-gun-review-should-target-illegal-firearms-not-licensed-owners-13155444",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "COLUMN: Conversations are the real gifts of Christmas season",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1916,
+    "buzzScore": 84,
+    "summary": "Columnist says communication is becoming a lost art, but she has a gift idea that costs nothing and could be invaluable...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holidays/christmas/20261222christmasconvo.jpg;w=960",
+    "url": "https://www.orilliamatters.com/columns/everything-king/column-conversations-are-the-real-gifts-of-christmas-season-13162401",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Area hospitals warn people to expect longer wait times in emergency room",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1895,
+    "buzzScore": 86,
+    "summary": "'Please be kind and patient with others who are waiting and with the teams providing care,' states chief of staff for Brightshores hospitals...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/markdale-hospital.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/area-hospitals-warn-people-to-expect-longer-wait-times-in-emergency-room-13169811",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Maple leaf absence at world juniors stirs emotions for a trio of provincial leaders",
     "category": "News",
     "source": "MidlandToday",
@@ -29,24 +335,6 @@
     "summary": "Canadian astronaut Joshua Kutryk is scheduled to conduct another spacewalk. The Canadian Space Agency says Kutryk and NASA astronaut Anil Menon will go on their third spacewalk together to tackle a cooling issue on the International Space S...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/canadian-astronaut-joshua-kutryk-scheduled-to-conduct-another-spacewalk-13168763",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-2",
-    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1998,
-    "buzzScore": 84,
-    "summary": "OTTAWA — Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6ddeeb37ab0ae123a36b60db0da09ed8452c3de8b4b34bdc7cbf481f625dbde4.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027-13168764",
     "tags": [
       "Midland",
       "News",
@@ -105,42 +393,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1960,
-    "buzzScore": 88,
-    "summary": "A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/russian-drone-strike-canadian-ambassador-residence-kyiv/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Christmas Eve - What's Open and Closed",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1959,
-    "buzzScore": 92,
-    "summary": "many government offices will be closing earlier than usual many retailers/malls will be closing earlier than usual Beer Stores close at 6 p.m....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/christmas-eve-open-closed/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
