@@ -1,13 +1,85 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
+    "title": "Maple leaf absence at world juniors stirs emotions for a trio of provincial leaders",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 24",
     "sortOrder": 2000,
-    "buzzScore": 95,
+    "buzzScore": 93,
+    "summary": "When the Canadian world junior men's hockey team takes centre stage this year, they'll be doing it without the iconic maple leaf crest on their jerseys, and several provincial leaders aren't happy about it....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6aeaada2cb2d4d88facf0edc10d9a6d9e8f7592ceb0c384478ca9a5daa65ec1d.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/maple-leaf-absence-at-world-juniors-stirs-emotions-for-a-trio-of-provincial-leaders-13168762",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Canadian astronaut Joshua Kutryk scheduled to conduct another spacewalk",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1999,
+    "buzzScore": 83,
+    "summary": "Canadian astronaut Joshua Kutryk is scheduled to conduct another spacewalk. The Canadian Space Agency says Kutryk and NASA astronaut Anil Menon will go on their third spacewalk together to tackle a cooling issue on the International Space S...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canadian-astronaut-joshua-kutryk-scheduled-to-conduct-another-spacewalk-13168763",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1998,
+    "buzzScore": 84,
+    "summary": "OTTAWA — Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6ddeeb37ab0ae123a36b60db0da09ed8452c3de8b4b34bdc7cbf481f625dbde4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027-13168764",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Suicide bomber kills 14 people, wounds 32 at a funeral in northwestern Pakistan",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1997,
+    "buzzScore": 89,
+    "summary": "PESHAWAR, Pakistan (AP) — A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 14 people and wounding 32 others, police and rescue officials sai...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8903ef96aabeb316a1e8983ca2672d05dca5b57090cd79fb8cd1a0f01954463f.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/suicide-bomber-kills-14-people-wounds-32-at-a-funeral-in-northwestern-pakistan-13168720",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1996,
+    "buzzScore": 89,
     "summary": "Holiday travellers across Canada could face further disruptions as several provinces contend with a variety of winter storms — and their aftermath....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cdc54b916df401605f247dbf05739fec9b2c6bd826146d19c0ec994324ae155c.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas-13163971",
@@ -18,14 +90,14 @@
     ]
   },
   {
-    "id": "midlandtoday-1",
+    "id": "midlandtoday-5",
     "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 24",
-    "sortOrder": 1999,
-    "buzzScore": 87,
+    "sortOrder": 1995,
+    "buzzScore": 80,
     "summary": "VANCOUVER — A B.C. government audit has found about 60 private post-secondary institutions with \"unusually high growth rates\" in student loan disbursements, in the most detailed explanation of last month's freeze on loan payments to student...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9a83ca2c99ea327ff26daacb1d0124e922f876959a918fdd83353241e511ca04.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/bc-post-secondary-audit-found-60-institutions-where-loans-soared-affidavit-says-13168332",
@@ -33,6 +105,150 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1960,
+    "buzzScore": 88,
+    "summary": "A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/russian-drone-strike-canadian-ambassador-residence-kyiv/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Christmas Eve - What's Open and Closed",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1959,
+    "buzzScore": 92,
+    "summary": "many government offices will be closing earlier than usual many retailers/malls will be closing earlier than usual Beer Stores close at 6 p.m....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-eve-open-closed/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Christmas Day - What's Open and Closed",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1958,
+    "buzzScore": 81,
+    "summary": "Closed Government offices Schools Banks Canada Post most retail Beer stores are closed LCBO stores are closed Open some restaurants some fast-food outlets some convenience stores some coffee shops some drug stores movie theatres Casino Rama...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-day-open-closed/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Second shooting at Bradford residence within three months under investigation: SSP",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1957,
+    "buzzScore": 86,
+    "summary": "South Simcoe Police are investigating a shooting in Bradford West Gwillimbury on Wednesday morning at a residence that was the site of a similar incident in the fall....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/bradford-second-shooting-same-residence-mistaken-identity/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Police investigating fire at vehicle compound in Innisfil",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "South Simcoe Police are investigating a commercial vehicle fire at a storage compound in Innisfil on Tuesday night....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/innisfil-tractor-trailer-fire-police-investigation-dec26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Barrie police provide tips for protecting property during the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1955,
+    "buzzScore": 97,
+    "summary": "Christmastime can bring a lot of joy for many Barrie families, but Barrie police say some extra precautionary measures can help prevent that feeling from being interrupted....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-police-holiday-home-break-in-prevention-tips-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "&#39;Inspiring&#39; Van Dyke takes last shift as South Simcoe police chief",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1935,
+    "buzzScore": 83,
+    "summary": "On Tuesday, police chief gave a final salute and radio sign-off and exited the North division station to bagpipes; his official retirement date is Jan. 29...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-12-23-van-dyke-last-shift-2.png;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/inspiring-van-dyke-takes-last-shift-as-south-simcoe-police-chief-13167826",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Four men killed in crash involving two transport trucks on Hwy. 11: OPP",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1915,
+    "buzzScore": 87,
+    "summary": "Police say two men from Brampton and two men from Winnipeg died when vehicles collided on highway near Geraldton in northern Ontario last week...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9322534be5e2482009b28bb4bc9c776c7c2ea807874be47219332191f0322a5d.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/four-men-killed-in-crash-involving-two-transport-trucks-on-hwy-11-opp-13168464",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
     ]
   },
   {
@@ -65,24 +281,6 @@
     "summary": "VICTORIA — A First Nation in British Columbia says it is preparing a fresh legal challenge to governmental support for a huge copper and gold mine in the province's northwest, after a key decision by the province this week that's being prai...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d9e5c358da2bee028edbf972b4a401190d2cc3b9c256b6f83db64196160c23c5.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/bc-first-nation-digs-in-against-huge-mine-after-substantial-start-designation-13166653",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-4",
-    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1996,
-    "buzzScore": 95,
-    "summary": "OTTAWA — A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f79769c8ccba575acdcc86822e381660911c33703c574c7bd1191ecdb31d3e0d.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv-13165375",
     "tags": [
       "Midland",
       "News",
@@ -126,114 +324,6 @@
     ]
   },
   {
-    "id": "barrie-360-1",
-    "title": "Christmas Eve - What's Open and Closed",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1959,
-    "buzzScore": 80,
-    "summary": "many government offices will be closing earlier than usual many retailers/malls will be closing earlier than usual Beer Stores close at 6 p.m....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/christmas-eve-open-closed/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Christmas Day - What's Open and Closed",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1958,
-    "buzzScore": 92,
-    "summary": "Closed Government offices Schools Banks Canada Post most retail Beer stores are closed LCBO stores are closed Open some restaurants some fast-food outlets some convenience stores some coffee shops some drug stores movie theatres Casino Rama...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/christmas-day-open-closed/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Second shooting at Bradford residence within three months under investigation: SSP",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1957,
-    "buzzScore": 96,
-    "summary": "South Simcoe Police are investigating a shooting in Bradford West Gwillimbury on Wednesday morning at a residence that was the site of a similar incident in the fall....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/bradford-second-shooting-same-residence-mistaken-identity/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Police investigating fire at vehicle compound in Innisfil",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1956,
-    "buzzScore": 93,
-    "summary": "South Simcoe Police are investigating a commercial vehicle fire at a storage compound in Innisfil on Tuesday night....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/innisfil-tractor-trailer-fire-police-investigation-dec26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Barrie police provide tips for protecting property during the holidays",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1955,
-    "buzzScore": 88,
-    "summary": "Christmastime can bring a lot of joy for many Barrie families, but Barrie police say some extra precautionary measures can help prevent that feeling from being interrupted....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-police-holiday-home-break-in-prevention-tips-26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-1",
-    "title": "&#39;Inspiring&#39; Van Dyke takes last shift as South Simcoe police chief",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1939,
-    "buzzScore": 88,
-    "summary": "On Tuesday, police chief gave a final salute and radio sign-off and exited the North division station to bagpipes; his official retirement date is Jan. 29...",
-    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-12-23-van-dyke-last-shift-2.png;w=960",
-    "url": "https://www.innisfiltoday.ca/police-beat/inspiring-van-dyke-takes-last-shift-as-south-simcoe-police-chief-13167826",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-4",
     "title": "&#39;Quite an event&#39;: Local entrepreneur named to Dutch hockey hall of fame",
     "category": "News",
@@ -249,24 +339,6 @@
       "Innisfil",
       "News",
       "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-1",
-    "title": "Four men killed in crash involving two transport trucks on Hwy. 11: OPP",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1919,
-    "buzzScore": 97,
-    "summary": "Police say two men from Brampton and two men from Winnipeg died when vehicles collided on highway near Geraldton in northern Ontario last week...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9322534be5e2482009b28bb4bc9c776c7c2ea807874be47219332191f0322a5d.jpg;w=960",
-    "url": "https://www.orilliamatters.com/police-beat/four-men-killed-in-crash-involving-two-transport-trucks-on-hwy-11-opp-13168464",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
