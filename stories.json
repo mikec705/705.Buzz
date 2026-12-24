@@ -1,6 +1,312 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Winter storms across Canada threaten holiday travel ahead of Christmas",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 2000,
+    "buzzScore": 95,
+    "summary": "Holiday travellers across Canada could face further disruptions as several provinces contend with a variety of winter storms — and their aftermath....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cdc54b916df401605f247dbf05739fec9b2c6bd826146d19c0ec994324ae155c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/winter-storms-across-canada-threaten-holiday-travel-ahead-of-christmas-13163971",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "B.C. post-secondary audit found 60 institutions where loans soared, affidavit says",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1999,
+    "buzzScore": 87,
+    "summary": "VANCOUVER — A B.C. government audit has found about 60 private post-secondary institutions with \"unusually high growth rates\" in student loan disbursements, in the most detailed explanation of last month's freeze on loan payments to student...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9a83ca2c99ea327ff26daacb1d0124e922f876959a918fdd83353241e511ca04.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-post-secondary-audit-found-60-institutions-where-loans-soared-affidavit-says-13168332",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "B.C. settles class-action lawsuit over &#39;birth alerts&#39; for $66 million",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1998,
+    "buzzScore": 94,
+    "summary": "VANCOUVER — The British Columbia Supreme Court has approved a $66 million settlement of a class-action lawsuit against the provincial government over alleged privacy violations stemming from its long-standing system of \"birth alerts\" sent t...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c7a9c0d905259d2b5166e470a663d76761cd4be46d525a19665c0824536d6db0.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-settles-class-action-lawsuit-over-birth-alerts-for-66-million-13168397",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "B.C. First Nation digs in against huge mine after &#39;substantial start&#39; designation",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1997,
+    "buzzScore": 83,
+    "summary": "VICTORIA — A First Nation in British Columbia says it is preparing a fresh legal challenge to governmental support for a huge copper and gold mine in the province's northwest, after a key decision by the province this week that's being prai...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d9e5c358da2bee028edbf972b4a401190d2cc3b9c256b6f83db64196160c23c5.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-first-nation-digs-in-against-huge-mine-after-substantial-start-designation-13166653",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1996,
+    "buzzScore": 95,
+    "summary": "OTTAWA — A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f79769c8ccba575acdcc86822e381660911c33703c574c7bd1191ecdb31d3e0d.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv-13165375",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "South African man gets 60 days for harassing woman at her home",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1995,
+    "buzzScore": 93,
+    "summary": "'I was terrified because I had no idea who this person was,' victim tells the court after bizarre August incident where man approached her at Barrie residence...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/signs/20261223-grove-and-oak-streets-barrie.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/court/south-african-man-gets-60-days-for-harassing-woman-at-her-home-13167898",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "SERIES: Family turns to multi-generational living to survive",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1977,
+    "buzzScore": 94,
+    "summary": "'I would say we are not making ends meet in all honesty. We live penny to penny. It's robbing Peter to pay Paul sort of thing,' says Orillia woman...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20261217alicekeith.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/series-family-turns-to-multi-generational-living-to-survive-13158515",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Christmas Eve - What's Open and Closed",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1959,
+    "buzzScore": 80,
+    "summary": "many government offices will be closing earlier than usual many retailers/malls will be closing earlier than usual Beer Stores close at 6 p.m....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-eve-open-closed/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Christmas Day - What's Open and Closed",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1958,
+    "buzzScore": 92,
+    "summary": "Closed Government offices Schools Banks Canada Post most retail Beer stores are closed LCBO stores are closed Open some restaurants some fast-food outlets some convenience stores some coffee shops some drug stores movie theatres Casino Rama...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/christmas-day-open-closed/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Second shooting at Bradford residence within three months under investigation: SSP",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1957,
+    "buzzScore": 96,
+    "summary": "South Simcoe Police are investigating a shooting in Bradford West Gwillimbury on Wednesday morning at a residence that was the site of a similar incident in the fall....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/bradford-second-shooting-same-residence-mistaken-identity/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Police investigating fire at vehicle compound in Innisfil",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1956,
+    "buzzScore": 93,
+    "summary": "South Simcoe Police are investigating a commercial vehicle fire at a storage compound in Innisfil on Tuesday night....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/innisfil-tractor-trailer-fire-police-investigation-dec26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Barrie police provide tips for protecting property during the holidays",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1955,
+    "buzzScore": 88,
+    "summary": "Christmastime can bring a lot of joy for many Barrie families, but Barrie police say some extra precautionary measures can help prevent that feeling from being interrupted....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-police-holiday-home-break-in-prevention-tips-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "&#39;Inspiring&#39; Van Dyke takes last shift as South Simcoe police chief",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1939,
+    "buzzScore": 88,
+    "summary": "On Tuesday, police chief gave a final salute and radio sign-off and exited the North division station to bagpipes; his official retirement date is Jan. 29...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-12-23-van-dyke-last-shift-2.png;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/inspiring-van-dyke-takes-last-shift-as-south-simcoe-police-chief-13167826",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "&#39;Quite an event&#39;: Local entrepreneur named to Dutch hockey hall of fame",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1936,
+    "buzzScore": 87,
+    "summary": "Leo Koopmans spent winters playing in The Netherlands and summers building pools in Barrie, an unusual routine that helped launch Koho Pools in 1975...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/barriepursuitleokoomansfamilydec2026.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-sports/quite-an-event-local-entrepreneur-named-to-dutch-hockey-hall-of-fame-13154526",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "Four men killed in crash involving two transport trucks on Hwy. 11: OPP",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1919,
+    "buzzScore": 97,
+    "summary": "Police say two men from Brampton and two men from Winnipeg died when vehicles collided on highway near Geraldton in northern Ontario last week...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9322534be5e2482009b28bb4bc9c776c7c2ea807874be47219332191f0322a5d.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/four-men-killed-in-crash-involving-two-transport-trucks-on-hwy-11-opp-13168464",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Orillia homes shine bright for the holidays (20 photos)",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1916,
+    "buzzScore": 83,
+    "summary": "From elaborate light displays to inflatable Christmas characters, local residents are spreading holiday cheer across the city...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/holidays/carmichael-court-12-22-26-1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/orillia-homes-shine-bright-for-the-holidays-20-photos-13165245",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 23",
+    "sortOrder": 1895,
+    "buzzScore": 88,
+    "summary": "COLUMBUS, Ohio (AP) — Republican Gov....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4088fd272aafdc0ff639461525c990cb2f027b450c771eb7376b9277810a6eff.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/world-news/ohio-governor-urges-reforms-after-review-finds-there-were-13-reports-alleging-abuse-of-16-siblings-13167906",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Waypoint tightens masking rules amid increase in respiratory illnesses",
     "category": "News",
     "source": "MidlandToday",
@@ -11,24 +317,6 @@
     "summary": "New requirements apply to clinical areas and direct interactions with patients and clients...",
     "image": "https://www.vmcdn.ca/f/files/kamloopsthisweek/images/misc/masks.jpg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/waypoint-tightens-masking-rules-amid-increase-in-respiratory-illnesses-13167524",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-1",
-    "title": "Canada says Russian drone strike hit building housing diplomatic staff in Kyiv",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1999,
-    "buzzScore": 82,
-    "summary": "OTTAWA — A Russian drone strike launched on Kyiv Tuesday damaged a building housing Canadian government personnel but all staff are safe, Foreign Affairs Minister Anita Anand said on Wednesday....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f79769c8ccba575acdcc86822e381660911c33703c574c7bd1191ecdb31d3e0d.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv-13165375",
     "tags": [
       "Midland",
       "News",
