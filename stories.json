@@ -1,6 +1,348 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Catholic board&#39;s Christmas campaign supports families in region",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 2000,
+    "buzzScore": 80,
+    "summary": "Annual Christmas Wish initiative raised $26,860 this year, supporting 47 families with gifts, food and essential items...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13159320",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Near-zero visibility possible as snow squalls hit Midland area",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1999,
+    "buzzScore": 84,
+    "summary": "The main threat is from poor visibility as opposed to very heavy accumulations...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/weather/winter driving AdobeStock_77227101.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/near-zero-visibility-possible-as-snow-squalls-hit-midland-area-13171947",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Trillium’s Top 26: Ford government’s FOI changes block release of 219 Greenbelt &#39;investment-opportunity meeting&#39; records",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1998,
+    "buzzScore": 88,
+    "summary": "One email chain among the hundreds of records being withheld from The Trillium concerns a meeting between ‘Mr. X’ and Minister David Piccini about land that was later removed from the Greenbelt...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/cp168408124.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-ford-governments-foi-changes-block-release-of-219-greenbelt-investment-opportunity-meeting-records-13164597",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1997,
+    "buzzScore": 81,
+    "summary": "It was a dark and stormy Christmas morning for many Canadians on the East Coast....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4c5e24dda4c4541aa38abaa5e9a75e24838e32ab1d8b1d055938e167100441c9.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/stormy-christmas-day-for-parts-of-canada-thousands-regain-power-in-the-maritimes-13171651",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Lack of snow in southern Ontario doesn&#39;t mean you should skip winter tires: expert",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1996,
+    "buzzScore": 97,
+    "summary": "TORONTO — If you've delayed putting winter tires on your vehicle because of scant snow across parts of southern Ontario, experts warn an unusually balmy December is no reason to skimp on road safety....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9694e0bf3c163d7c4728b61c3bf317f358ef741cf226266a31872b9a30b1f010.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/lack-of-snow-in-southern-ontario-doesnt-mean-you-should-skip-winter-tires-expert-13171672",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Toronto&#39;s largest food bank sees low holiday donations this year",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1995,
+    "buzzScore": 82,
+    "summary": "TORONTO — The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e25ff10f02d25b0b9b6702e11be3c5c4d039326db3d1081ae9671ce1fd293843.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/torontos-largest-food-bank-sees-low-holiday-donations-this-year-13171879",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "146-year-old Lake Superior shipwreck found in &#39;remarkable&#39; condition",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1980,
+    "buzzScore": 96,
+    "summary": "Wooden schooner that sank in a storm in 1880 is still intact and sitting upright, the Great Lakes Shipwreck Historical Society reports...",
+    "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/tom-boy-extra.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/146-year-old-lake-superior-shipwreck-found-in-remarkable-condition-13153334",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "&#39;Definitely effective&#39;: Barrie councillors welcome red-light cameras in their wards",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1975,
+    "buzzScore": 96,
+    "summary": "\\Ultimately, road safety is everyone's responsibility, whether an intersection has a camera or not,' says Ward 6 Coun. Nigussie Nigussie...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/20122026redlightred.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/definitely-effective-barrie-councillors-welcome-red-light-cameras-in-their-wards-13153477",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Workers embrace 'loud working' to boost visibility as job security fears rise",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1960,
+    "buzzScore": 97,
+    "summary": "Sending out work emails at 1 a.m....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/workers-embracing-loud-working/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1959,
+    "buzzScore": 91,
+    "summary": "Ontario says it will temporarily extend drug coverage to a hormone-replacement vaginal cream after the previous one it covered was discontinued....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ontario-drug-plan-vaginal-cream-coverage/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1958,
+    "buzzScore": 94,
+    "summary": "The Bank of Canada says there's enough cash to go around as financial institutions try to stock up to meet demand....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boc-cash-withdrawal-demand-jumping/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Death of a pet can feel like losing family. Grief support is growing",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1957,
+    "buzzScore": 88,
+    "summary": "Koryn Greenspan says Georgia, her husky-shepherd-collie mix, was her \"soul dog.\" But when her 13-year-old pet died suddenly and traumatically, she was shocked at how little support she received....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/growing-support-for-pet-loss-grief-in-canada/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Boxing Day (Dec 26) What's Open Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1956,
+    "buzzScore": 94,
+    "summary": "Open many major retailers and shopping malls, some with modified hours many grocery and drug stores some restaurants Barrie - Anne St, Bayfield St, Mapleview Ave, Yonge St Alcona - Innisfil Beach Rd Alliston - Young St Collingwood - First S...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1955,
+    "buzzScore": 96,
+    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "New mayor to casino construction: Top-read stories of 2026 covered myriad of Innisfil issues",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1936,
+    "buzzScore": 84,
+    "summary": "Everything from Eggsmart leaving Alcona to council approving a new official plan made the top-10 cut...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/yearendeggsmart.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/new-mayor-to-casino-construction-top-read-stories-of-2026-covered-myriad-of-innisfil-issues-13073680",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Carney condemns &#39;highly likely&#39; cruise missile from Russia into Finnish airspace",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1935,
+    "buzzScore": 92,
+    "summary": "OTTAWA — Prime Minister Mark Carney has condemned Russia for launching what he describes as a “highly likely” cruise missile into Finnish airspace....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/88aa3dac113a462a632bb01b29fdb5cf978f39875c588fc0cd6e4d726b93bc7b.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/national-news/carney-condemns-highly-likely-cruise-missile-from-russia-into-finnish-airspace-13171890",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "9 Christmas movies you might not know were filmed in Toronto",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1920,
+    "buzzScore": 80,
+    "summary": "From cult Canadian films to beloved Hollywood classics, Toronto has been a go-to backdrop for Christmas movies for more than 50 years...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/20261114-movies.png;w=960",
+    "url": "https://www.orilliamatters.com/local-news/9-christmas-movies-filmed-toronto-13171221",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "COLUMN: Christmas kindness offers hope in complicated times",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1915,
+    "buzzScore": 95,
+    "summary": "Childhood Christmas Eve tradition outside Zellers is a reminder that the season’s enduring magic comes from family, selflessness and simple moments...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/santa-sleigh-stock.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-christmas-kindness-offers-hope-in-complicated-times-13169454",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "COLUMN: Unpacking new gear always a highlight Christmas morning",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1896,
+    "buzzScore": 81,
+    "summary": "'It was always the perfect time for such gifts because we'd be playing in tournaments and league games throughout the holidays,' writes editor Raymond Bowe...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/hockey/20261221rayhockeyteam001.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/column-unpacking-new-gear-always-a-highlight-christmas-morning-13170550",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Stormy Christmas morning for parts of Canada, thousands without power in Maritimes",
     "category": "News",
     "source": "MidlandToday",
@@ -29,24 +371,6 @@
     "summary": "The Ford government has already given over $20M from its controversial worker training fund to Ontario Shipyards...",
     "image": "https://www.vmcdn.ca/f/files/trillium/images/premierdougford_heddle_hamilton_cp111667186.JPG;w=960",
     "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-premier-ford-urging-feds-to-give-major-shipbuilding-contract-to-company-his-campaign-managers-firm-lobbies-for-13164581",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-2",
-    "title": "9 Christmas movies you might not know were filmed in Toronto",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1998,
-    "buzzScore": 86,
-    "summary": "From cult Canadian films to beloved Hollywood classics, Toronto has been a go-to backdrop for Christmas movies for more than 50 years...",
-    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/20261114-movies.png;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/9-christmas-movies-filmed-toronto-13159621",
     "tags": [
       "Midland",
       "News",
@@ -108,24 +432,6 @@
     ]
   },
   {
-    "id": "barrietoday-1",
-    "title": "COLUMN: Unpacking new gear always a highlight Christmas morning",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1979,
-    "buzzScore": 97,
-    "summary": "'It was always the perfect time for such gifts because we'd be playing in tournaments and league games throughout the holidays,' writes editor Raymond Bowe...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/hockey/20261221rayhockeyteam001.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-sports/column-unpacking-new-gear-always-a-highlight-christmas-morning-13148317",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrietoday-4",
     "title": "COLUMN: Merry Birth-mas! The joy of a Christmas birthday",
     "category": "News",
@@ -141,114 +447,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Workers embrace 'loud working' to boost visibility as job security fears rise",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1960,
-    "buzzScore": 92,
-    "summary": "Sending out work emails at 1 a.m....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/workers-embracing-loud-working/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1959,
-    "buzzScore": 92,
-    "summary": "Ontario says it will temporarily extend drug coverage to a hormone-replacement vaginal cream after the previous one it covered was discontinued....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ontario-drug-plan-vaginal-cream-coverage/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1958,
-    "buzzScore": 86,
-    "summary": "The Bank of Canada says there's enough cash to go around as financial institutions try to stock up to meet demand....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boc-cash-withdrawal-demand-jumping/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Death of a pet can feel like losing family. Grief support is growing",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1957,
-    "buzzScore": 88,
-    "summary": "Koryn Greenspan says Georgia, her husky-shepherd-collie mix, was her \"soul dog.\" But when her 13-year-old pet died suddenly and traumatically, she was shocked at how little support she received....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/growing-support-for-pet-loss-grief-in-canada/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Boxing Day (Dec 26) What's Open Barrie and area",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1956,
-    "buzzScore": 91,
-    "summary": "Open many major retailers and shopping malls, some with modified hours many grocery and drug stores some restaurants Barrie - Anne St, Bayfield St, Mapleview Ave, Yonge St Alcona - Innisfil Beach Rd Alliston - Young St Collingwood - First S...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boxing-day-barrie/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1955,
-    "buzzScore": 81,
-    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -2229,24 +2427,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-5",
-    "title": "Catholic board&#39;s Christmas campaign supports families in region",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1935,
-    "buzzScore": 90,
-    "summary": "Annual Christmas Wish initiative raised $26,857.85 this year, supporting 47 families with gifts, food and essential items...",
-    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13150556",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
