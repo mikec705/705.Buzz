@@ -1,6 +1,384 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 2000,
+    "buzzScore": 90,
+    "summary": "VICTORIA — British Columbia's governing Conservatives say changes to provincial energy policy will make the system more reliable and protect taxpayers, but an energy policy expert has warned that changes should not be based on \"ideological ...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/bb2ef8b860a7a44602bdec0d690296b2e8e61f3aaac7e50820e5f1c12198a763.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/energy-expert-cautions-against-ideological-policy-changes-as-bc-revamps-rules-13171158",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "SERIES: &#39;I can&#39;t afford to live,&#39; says woman seeking permanent housing",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1999,
+    "buzzScore": 82,
+    "summary": "'I'm not making ends meet. I'm borrowing money to pay back the money. There is no extra money,' laments Orillia woman...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20261217hollyjones.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/series-i-cant-afford-to-live-says-woman-seeking-permanent-housing-13163443",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1998,
+    "buzzScore": 95,
+    "summary": "KINSHASA, Congo (AP) — Days of flooding in Congo's capital have killed at least 115 people, authorities said Thursday. The flooding in Kinshasa, which began on Monday and continued throughout Thursday, was caused by heavy rainfall....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/877f238df7f82522f68fc98dc48cd2e9a99666910470c16d4c4d81ce4b826823.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-13170628",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1997,
+    "buzzScore": 97,
+    "summary": "Ontario says it will temporarily extend drug coverage to a hormone-replacement vaginal cream after the previous one it covered was discontinued....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/1c352d239188541528bd64543f8eeaee8823ac0e2c71e885e636ff95a58440d9.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/ontario-adds-vaginal-cream-to-drug-plan-after-pfizer-discontinues-product-in-canada-13171328",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Woman dead, man seriously injured in downtown Toronto collision: Police",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1996,
+    "buzzScore": 97,
+    "summary": "TORONTO — Toronto police are investigating after a woman died and a man was seriously injured in a collision involving an allegedly impaired driver in the city’s downtown core....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/289dffb97751b69689459f079f2b1433dbb549b5c439ab5a3b4b5a8a468c2ee5.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/woman-dead-man-seriously-injured-in-downtown-toronto-collision-police-13171289",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Leader Emily Lowan says BC Greens will be &#39;only true opposition&#39; voice",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1995,
+    "buzzScore": 81,
+    "summary": "VICTORIA — The BC NDP may have 27 seats in the new provincial legislature compared to two for the Greens, but as far as the smaller party's leader is concerned, it's the \"only true opposition voice\" facing the Conservative government and it...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3ce3db29f71a3e3ae9721f84cfc2267f2c83bc4f3f9a63d72b5567b277e163bc.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/leader-emily-lowan-says-bc-greens-will-be-only-true-opposition-voice-13170927",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "‘Christmas dinner is not happening’: Couple left with $32 a month after bills",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1980,
+    "buzzScore": 95,
+    "summary": "With single disability income stretched to its limits, Tammy Flood's appeal for bread, milk and margarine draws both generosity and criticism...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/people/2026-12-24deanbelleghemtammyfloodmr.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/waubaushene-couple-struggles-to-afford-groceries-at-christmas-13169589",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "COLUMN: Even the gaudy Christmas decorations brighten up my night",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1978,
+    "buzzScore": 94,
+    "summary": "Taking a tour of the neighbourhood scenery in the days leading up to Christmas allows columnist a chance to 'wash away worries' and reach a sense of 'catharsis'...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/lights-2026.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/column-even-the-gaudy-christmas-decorations-brighten-up-my-night-13159510",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "&#39;It&#39;s part of our identity&#39;: First Nation sign celebrates language",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1977,
+    "buzzScore": 92,
+    "summary": "With only handful of Anishinaabemowin speakers remaining, chief hopes visible greetings will encourage residents to learn the language...",
+    "image": "https://www.vmcdn.ca/f/files/timminstoday/2026-12-14-mattagami-first-nation.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/its-part-of-our-identity-first-nation-sign-celebrates-language-13164152",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Mental health, climate change, measles on the mind of Canada&#39;s top doc",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1975,
+    "buzzScore": 91,
+    "summary": "'Mental health will be a priority for the office of the chief public health officer, without a question,' Dr. Joss Reimer says in year-end interview with Canadian Press...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a88d1a51cb5d0c56742cb6d186f8e5e35471bd40d4f0d7cd9e6baa42525dcbd3.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/mental-health-climate-change-measles-on-the-mind-of-canadas-top-doc-13159189",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1959,
+    "buzzScore": 90,
+    "summary": "The Bank of Canada says there's enough cash to go around as financial institutions try to stock up to meet demand....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boc-cash-withdrawal-demand-jumping/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Death of a pet can feel like losing family. Grief support is growing",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1958,
+    "buzzScore": 96,
+    "summary": "Koryn Greenspan says Georgia, her husky-shepherd-collie mix, was her \"soul dog.\" But when her 13-year-old pet died suddenly and traumatically, she was shocked at how little support she received....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/growing-support-for-pet-loss-grief-in-canada/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Boxing Day (Dec 26) What's Open Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1957,
+    "buzzScore": 82,
+    "summary": "Open many major retailers and shopping malls, some with modified hours many grocery and drug stores some restaurants Barrie - Anne St, Bayfield St, Mapleview Ave, Yonge St Alcona - Innisfil Beach Rd Alliston - Young St Collingwood - First S...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "How cold is too cold for your dog? A winter safety guide",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1955,
+    "buzzScore": 92,
+    "summary": "Some dogs see the first snowfall and can't wait to get outside....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/how-cold-is-too-cold-for-dogs/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Discarded Christmas gift boxes can advertise valuables to thieves: OPP",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1940,
+    "buzzScore": 82,
+    "summary": "Police urge people to break down and conceal packaging from expensive gifts...",
+    "image": "https://www.vmcdn.ca/f/files/elorafergustoday/images/police-and-crime/20220725oppstockphotorv.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/discarded-christmas-gift-boxes-can-advertise-valuables-to-thieves-opp-13159431",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "‘Bit out of whack’: How wildlife is being harmed — and helped — by warmer temps, no snowfall",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1937,
+    "buzzScore": 89,
+    "summary": "‘Organisms are reacting to it in different ways. Some are benefiting from it. Some are losing out from it,’ a biology professor says of Toronto weather...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/parks/trinity-bellwoods/trinitybellwoodsparkfilephoto-af-02.JPG;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/bit-out-of-whack-how-torontos-wildlife-harmed-helped-warmer-temps-snowfalls-13155549",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Local shortbread queen, 102, still uses pre-Second World War recipe",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1918,
+    "buzzScore": 93,
+    "summary": "'It's the only thing I bake,' says centenarian whose cookies are welcome treats at area hospital...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/collprimeisabelle102dec2026.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/local-shortbread-queen-102-still-uses-pre-second-world-war-recipe-13157897",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "FRACKLETON, Helen Elizabeth (nee Avery)",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1917,
+    "buzzScore": 80,
+    "summary": "Helen Elizabeth Frackleton (nee Avery) Passed away peacefully at the Orillia Soldiers' Memorial Hospital, Orillia, on December 17, 2026, at the age of 92 years. We hope that she is dancing in heaven....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/20261224-picture-frackleton-helen.jpg;w=960",
+    "url": "https://www.orilliamatters.com/obituaries/frackleton-helen-elizabeth-nee-avery-13171345",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "Autistic man loses 165 pounds, becomes world bodybuilding champ",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1915,
+    "buzzScore": 86,
+    "summary": "From 360 pounds to the top of the podium: How autism became Carter Gallant’s superpower...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/20261220-carter-gallant.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/autistic-man-loses-165-pounds-becomes-world-bodybuilding-champ-13162599",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "Mental health, climate change, measles on the mind of Canada&#39;s top doctor",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1899,
+    "buzzScore": 80,
+    "summary": "TORONTO — Just weeks into Dr....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a88d1a51cb5d0c56742cb6d186f8e5e35471bd40d4f0d7cd9e6baa42525dcbd3.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/mental-health-climate-change-measles-on-the-mind-of-canadas-top-doctor-13170556",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Simcoe County paramedic drive collects 7,656 toys for families",
     "category": "News",
     "source": "MidlandToday",
@@ -29,24 +407,6 @@
     "summary": "Documents reveal how a cost-cutting merger led to palliative patients dying without medication or nutrition...",
     "image": "https://www.vmcdn.ca/f/files/trillium/cp17113317.jpg;w=960",
     "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-pain-crisis-inside-the-supply-shortage-that-devastated-ontarios-home-care-system-13164572",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-2",
-    "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1998,
-    "buzzScore": 94,
-    "summary": "VICTORIA — An energy policy expert in British Columbia says changes to provincial strategies should not be based on \"ideological objectives\" or they risk an impact on power bills....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/bb2ef8b860a7a44602bdec0d690296b2e8e61f3aaac7e50820e5f1c12198a763.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/energy-expert-cautions-against-ideological-policy-changes-as-bc-revamps-rules-13171158",
     "tags": [
       "Midland",
       "News",
@@ -177,96 +537,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1960,
-    "buzzScore": 86,
-    "summary": "The Bank of Canada says there's enough cash to go around as financial institutions try to stock up to meet demand....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boc-cash-withdrawal-demand-jumping/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Death of a pet can feel like losing family. Grief support is growing",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1959,
-    "buzzScore": 87,
-    "summary": "Koryn Greenspan says Georgia, her husky-shepherd-collie mix, was her \"soul dog.\" But when her 13-year-old pet died suddenly and traumatically, she was shocked at how little support she received....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/growing-support-for-pet-loss-grief-in-canada/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Boxing Day (Dec 26) What's Open Barrie and area",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1958,
-    "buzzScore": 91,
-    "summary": "Open many major retailers and shopping malls, some with modified hours many grocery and drug stores some restaurants Barrie - Anne St, Bayfield St, Mapleview Ave, Yonge St Alcona - Innisfil Beach Rd Alliston - Young St Collingwood - First S...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boxing-day-barrie/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1957,
-    "buzzScore": 95,
-    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "How cold is too cold for your dog? A winter safety guide",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1956,
-    "buzzScore": 92,
-    "summary": "Some dogs see the first snowfall and can't wait to get outside....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/how-cold-is-too-cold-for-dogs/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -1386,24 +1656,6 @@
     ]
   },
   {
-    "id": "orilliamatters-2",
-    "title": "Discarded Christmas gift boxes can advertise valuables to thieves: OPP",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1918,
-    "buzzScore": 94,
-    "summary": "Police urge people to break down and conceal packaging from expensive gifts...",
-    "image": "https://www.vmcdn.ca/f/files/elorafergustoday/images/police-and-crime/20220725oppstockphotorv.jpg;w=960",
-    "url": "https://www.orilliamatters.com/police-beat/discarded-christmas-gift-boxes-can-advertise-valuables-to-thieves-opp-13159828",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
     "id": "orilliamatters-3",
     "title": "Impaired driving charges laid after pedestrian nearly hit in parking lot",
     "category": "News",
@@ -1689,24 +1941,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-5",
-    "title": "SERIES: &#39;I can&#39;t afford to live,&#39; says woman seeking permanent housing",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1975,
-    "buzzScore": 83,
-    "summary": "'I'm not making ends meet. I'm borrowing money to pay back the money. There is no extra money,' laments Orillia woman...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20261217hollyjones.jpeg;w=960",
-    "url": "https://www.barrietoday.com/local-news/series-i-cant-afford-to-live-says-woman-seeking-permanent-housing-13158513",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
