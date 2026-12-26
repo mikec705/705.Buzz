@@ -7,7 +7,7 @@
     "location": "Midland, ON",
     "timestamp": "Dec 26",
     "sortOrder": 2000,
-    "buzzScore": 93,
+    "buzzScore": 90,
     "summary": "It was a dark and stormy Christmas morning for many Canadians on the East Coast....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/783912d6c762367c6a5c168e190cf97087b0de022dc94f9fd4cd7110a28eb80e.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/stormy-christmas-day-for-parts-of-canada-thousands-regain-power-in-the-maritimes-13171651",
@@ -19,13 +19,31 @@
   },
   {
     "id": "midlandtoday-1",
-    "title": "Wind gusts up to 80 km/h possible in Midland area",
+    "title": "BEYOND LOCAL: Human rights champion remembered for his humour, mentorship and drive",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 26",
     "sortOrder": 1999,
-    "buzzScore": 82,
+    "buzzScore": 83,
+    "summary": "The former University of Guelph professor and Ontario education official died at 76 following a stroke, leaving a legacy spanning law, education and public service...",
+    "image": "https://www.vmcdn.ca/f/files/guelphtoday/images/20261217patrickcase.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/beyond-local-human-rights-champion-remembered-for-his-humour-mentorship-and-drive-13167229",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Wind gusts up to 80 km/h possible in Midland area",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1998,
+    "buzzScore": 85,
     "summary": "Environment Canada says isolated utility outages are possible...",
     "image": "https://www.vmcdn.ca/f/files/shared/weather/windy-scarf-adobestock_91066.jpeg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/wind-gusts-up-to-80-kmh-possible-in-midland-area-13172047",
@@ -36,14 +54,14 @@
     ]
   },
   {
-    "id": "midlandtoday-2",
+    "id": "midlandtoday-3",
     "title": "SERIES: Area family turns to multi-generational living to survive",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 25",
-    "sortOrder": 1998,
-    "buzzScore": 87,
+    "sortOrder": 1997,
+    "buzzScore": 93,
     "summary": "'I would say we are not making ends meet in all honesty. We live penny to penny. It's robbing Peter to pay Paul sort of thing,' local resident says...",
     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20261217alicekeith.jpeg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/series-area-family-turns-to-multi-generational-living-to-survive-13163467",
@@ -54,13 +72,13 @@
     ]
   },
   {
-    "id": "midlandtoday-3",
+    "id": "midlandtoday-4",
     "title": "Photo Gallery: Canada&#39;s Juniors Christmas Day Practice",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 25",
-    "sortOrder": 1997,
+    "sortOrder": 1996,
     "buzzScore": 80,
     "summary": "Canada’s world junior men’s hockey team took to the ice to practise on Christmas Day ahead of its opening game against Switzerland on Boxing Day. The 2027 world junior hockey championship is set to kick off in Edmonton and Red Deer, Alta....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/547edc44e47c7ad17bb4fb717f80865b8bea185063a4a4cb43488c8c74e596e5.jpg;w=960",
@@ -72,35 +90,17 @@
     ]
   },
   {
-    "id": "midlandtoday-4",
+    "id": "midlandtoday-5",
     "title": "HelloFresh says hackers used AI to access customer data across its brands",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 25",
-    "sortOrder": 1996,
-    "buzzScore": 91,
+    "sortOrder": 1995,
+    "buzzScore": 88,
     "summary": "HelloFresh Group says unauthorized actors used artificial intelligence to gain access to some customer information across its brands....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/894ad4b954cd226dad2dee4be6c530915136dd7fe0b7e59ef29ed4eb7a4c1d1c.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands-13171984",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-5",
-    "title": "Catholic board&#39;s Christmas campaign supports families in region",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1995,
-    "buzzScore": 80,
-    "summary": "Annual Christmas Wish initiative raised $26,860 this year, supporting 47 families with gifts, food and essential items...",
-    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13159320",
     "tags": [
       "Midland",
       "News",
@@ -115,7 +115,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 26",
     "sortOrder": 1979,
-    "buzzScore": 96,
+    "buzzScore": 88,
     "summary": "Stefania Pede creates special collections, chocolate sculptures, gluten-free bonbons at her store, Cocoa40 Inc., on Main Street in Newmarket...",
     "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/business/20221103cocoa401.jpg;w=960",
     "url": "https://www.barrietoday.com/local-news/this-chocolatier-shapes-local-ingredients-into-seasonal-confections-13153343",
@@ -133,7 +133,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 25",
     "sortOrder": 1978,
-    "buzzScore": 89,
+    "buzzScore": 88,
     "summary": "Nigerian dwarf goats Lucian and Gabriel celebrate first Christmas with edible ornaments, festive lights and very different prospects for Santa’s nice list...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/holidays/2026-12-18christmasgoatsmr.png;w=960",
     "url": "https://www.barrietoday.com/local-news/column-naughty-or-nice-two-goats-greet-christmas-their-way-13170638",
@@ -151,7 +151,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 25",
     "sortOrder": 1976,
-    "buzzScore": 81,
+    "buzzScore": 97,
     "summary": "There's probably never been a bigger and more talented cast assembled for any blockbuster...",
     "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/avengersdoomsdaypic1.jpg;w=960",
     "url": "https://www.barrietoday.com/local-entertainment/movie-review-marvel-disappoints-with-its-depressing-avengers-doomsday-13153322",
@@ -187,7 +187,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 24",
     "sortOrder": 1959,
-    "buzzScore": 91,
+    "buzzScore": 96,
     "summary": "Ontario says it will temporarily extend drug coverage to a hormone-replacement vaginal cream after the previous one it covered was discontinued....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/ontario-drug-plan-vaginal-cream-coverage/",
@@ -205,7 +205,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 24",
     "sortOrder": 1958,
-    "buzzScore": 85,
+    "buzzScore": 86,
     "summary": "The Bank of Canada says there's enough cash to go around as financial institutions try to stock up to meet demand....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/boc-cash-withdrawal-demand-jumping/",
@@ -223,7 +223,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 24",
     "sortOrder": 1957,
-    "buzzScore": 90,
+    "buzzScore": 82,
     "summary": "Koryn Greenspan says Georgia, her husky-shepherd-collie mix, was her \"soul dog.\" But when her 13-year-old pet died suddenly and traumatically, she was shocked at how little support she received....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/growing-support-for-pet-loss-grief-in-canada/",
@@ -231,6 +231,168 @@
       "Barrie",
       "Community",
       "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1956,
+    "buzzScore": 81,
+    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "How cold is too cold for your dog? A winter safety guide",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 24",
+    "sortOrder": 1955,
+    "buzzScore": 96,
+    "summary": "Some dogs see the first snowfall and can't wait to get outside....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/how-cold-is-too-cold-for-dogs/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "LETTER: Canada can take advantage of &#39;middle-power&#39; status",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1938,
+    "buzzScore": 92,
+    "summary": "'We live next door to a rather large, temperamental sibling who seems to think the entire backyard belongs to him,' says writer...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/federal/02282025markcarneyflyingmonkeys7.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/letters-to-the-editor/letter-canada-can-take-advantage-of-middle-power-status-13165646",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "Christmas shines bright at Magic of Lights in Simcoe County (12 photos)",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1936,
+    "buzzScore": 97,
+    "summary": "Popular light display open seven nights a week until Jan. 2...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holiday-lights/21122026ncmagicoflights4.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/christmas-shines-bright-at-magic-of-lights-in-simcoe-county-12-photos-13166866",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "COLUMN: Gingerbread tied deeply to Christmas season, popular German tale",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1918,
+    "buzzScore": 80,
+    "summary": "Timeless and cherished tradition of making gingerbread cookies can trace its roots back to the Middle Ages, columnist writes...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/columns/2026-12-14-gingerbread-column.png;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-gingerbread-tied-deeply-to-christmas-season-popular-german-tale-13171245",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Goodbye Jaxon, hello Lainey: A deeper look at Ontario baby name trends",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1916,
+    "buzzScore": 86,
+    "summary": "Once-popular names like Aiden, Brayden and Jackson are falling out of favour, while Lainey has climbed nearly 1,000 spots in the provincial rankings in five years...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/5c50bba25241473fa72fe982.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/goodbye-jaxon-hello-lainey-a-deeper-look-at-ontario-baby-name-trends-13169666",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "Trillium’s Top 26: Ford government’s FOI changes block release of 219 Greenbelt &#39;investment-opportunity meeting&#39; records",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1896,
+    "buzzScore": 88,
+    "summary": "One email chain among the hundreds of records being withheld from The Trillium concerns a meeting between ‘Mr. X’ and Minister David Piccini about land that was later removed from the Greenbelt...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/cp168408124.JPG;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-trillium/trilliums-top-26-ford-governments-foi-changes-block-release-of-219-greenbelt-investment-opportunity-meeting-records-13164597",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Lack of snow in southern Ontario doesn&#39;t mean you should skip winter tires: expert",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1895,
+    "buzzScore": 93,
+    "summary": "TORONTO — If you've delayed putting winter tires on your vehicle because of scant snow across parts of southern Ontario, experts warn an unusually balmy December is no reason to skimp on road safety....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9694e0bf3c163d7c4728b61c3bf317f358ef741cf226266a31872b9a30b1f010.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/ontario-news/lack-of-snow-in-southern-ontario-doesnt-mean-you-should-skip-winter-tires-expert-13171672",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Catholic board&#39;s Christmas campaign supports families in region",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1995,
+    "buzzScore": 80,
+    "summary": "Annual Christmas Wish initiative raised $26,860 this year, supporting 47 families with gifts, food and essential items...",
+    "image": "https://www.vmcdn.ca/f/files/shared/holidays/christmas/adobestock_220081564.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/catholic-boards-christmas-campaign-supports-families-in-region-13159320",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
     ]
   },
   {
@@ -249,132 +411,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Housing market under pressure from Bank of Canada rate hikes in 2027",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1955,
-    "buzzScore": 80,
-    "summary": "Recent strides in housing affordability could be under threat now that mortgage costs are expected to take a bigger chunk of homeowners' budgets in 2027....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-housing-affordability-rate-hikes-2027/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-1",
-    "title": "LETTER: Canada can take advantage of &#39;middle-power&#39; status",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1939,
-    "buzzScore": 81,
-    "summary": "'We live next door to a rather large, temperamental sibling who seems to think the entire backyard belongs to him,' says writer...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/federal/02282025markcarneyflyingmonkeys7.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/letters-to-the-editor/letter-canada-can-take-advantage-of-middle-power-status-13165646",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-3",
-    "title": "Christmas shines bright at Magic of Lights in Simcoe County (12 photos)",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1937,
-    "buzzScore": 97,
-    "summary": "Popular light display open seven nights a week until Jan. 2...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/holiday-lights/21122026ncmagicoflights4.jpeg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/christmas-shines-bright-at-magic-of-lights-in-simcoe-county-12-photos-13166866",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-5",
-    "title": "Trillium’s Top 26: Ford government’s FOI changes block release of 219 Greenbelt &#39;investment-opportunity meeting&#39; records",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1935,
-    "buzzScore": 87,
-    "summary": "One email chain among the hundreds of records being withheld from The Trillium concerns a meeting between ‘Mr. X’ and Minister David Piccini about land that was later removed from the Greenbelt...",
-    "image": "https://www.vmcdn.ca/f/files/trillium/cp168408124.JPG;w=960",
-    "url": "https://www.innisfiltoday.ca/the-trillium/trilliums-top-26-ford-governments-foi-changes-block-release-of-219-greenbelt-investment-opportunity-meeting-records-13164597",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-2",
-    "title": "COLUMN: Gingerbread tied deeply to Christmas season, popular German tale",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1918,
-    "buzzScore": 85,
-    "summary": "Timeless and cherished tradition of making gingerbread cookies can trace its roots back to the Middle Ages, columnist writes...",
-    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/columns/2026-12-14-gingerbread-column.png;w=960",
-    "url": "https://www.orilliamatters.com/local-news/column-gingerbread-tied-deeply-to-christmas-season-popular-german-tale-13171245",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-4",
-    "title": "Goodbye Jaxon, hello Lainey: A deeper look at Ontario baby name trends",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1916,
-    "buzzScore": 84,
-    "summary": "Once-popular names like Aiden, Brayden and Jackson are falling out of favour, while Lainey has climbed nearly 1,000 spots in the provincial rankings in five years...",
-    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/5c50bba25241473fa72fe982.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/goodbye-jaxon-hello-lainey-a-deeper-look-at-ontario-baby-name-trends-13169666",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-5",
-    "title": "Lack of snow in southern Ontario doesn&#39;t mean you should skip winter tires: expert",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1895,
-    "buzzScore": 82,
-    "summary": "TORONTO — If you've delayed putting winter tires on your vehicle because of scant snow across parts of southern Ontario, experts warn an unusually balmy December is no reason to skimp on road safety....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9694e0bf3c163d7c4728b61c3bf317f358ef741cf226266a31872b9a30b1f010.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/ontario-news/lack-of-snow-in-southern-ontario-doesnt-mean-you-should-skip-winter-tires-expert-13171672",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
@@ -1005,24 +1041,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "How cold is too cold for your dog? A winter safety guide",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 24",
-    "sortOrder": 1955,
-    "buzzScore": 92,
-    "summary": "Some dogs see the first snowfall and can't wait to get outside....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/how-cold-is-too-cold-for-dogs/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
