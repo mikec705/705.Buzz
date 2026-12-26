@@ -1,6 +1,222 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 2000,
+    "buzzScore": 95,
+    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/96b35ff79b663c23f5a6cc790feb61d41e2b03531eadc71300a8c40930903a1b.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed-13172278",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "The Ontario city that’s 11 people away from solving homelessness",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1999,
+    "buzzScore": 87,
+    "summary": "How St. Thomas retooled its main street to house almost every person in town...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/bg1226-ft-st-thomas_st-thomas-drone-1.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/the-ontario-city-thats-11-people-away-from-solving-homelessness-13172126",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "LETTER: Canada can take advantage of &#39;middle-power&#39; status",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1998,
+    "buzzScore": 94,
+    "summary": "'We live next door to a rather large, temperamental sibling who seems to think the entire backyard belongs to him,' says letter writer...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/federal/02282025markcarneyflyingmonkeys7.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/letters-to-the-editor/letter-canada-can-take-advantage-of-middle-power-status-13163463",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "BEYOND LOCAL: Ontario student presents research at Harvard Medical School",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1997,
+    "buzzScore": 92,
+    "summary": "Carson Barnes was the youngest presenter at the Technology in Psychiatry Summit in Boston, where the 23-year-old discussed his research on AI in psychiatry...",
+    "image": "https://www.vmcdn.ca/f/files/sootoday/2026-12-20-barnes.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/beyond-local-ontario-student-presents-research-at-harvard-medical-school-13167281",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1996,
+    "buzzScore": 80,
+    "summary": "ABUJA, Nigeria (AP) — At least 20 women have been killed in a new stampede in the northeastern Nigerian state of Bauchi, the state governor and police said on Saturday....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-13172293",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "THE PAIKIN PODCAST: Why Carney is urging Canadians to keep cash on hand",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1995,
+    "buzzScore": 84,
+    "summary": "Hosted by one of Canada's most respected journalists, Steve Paikin's podcast is featured here every Saturday morning in cooperation with Village Media...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/paikinpodcast_canadaatrisk_2000x1333.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/the-paikin-podcast-why-carney-is-urging-canadians-to-keep-cash-on-hand-13168620",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "LOOKING BACK: Coughlin survived tumultuous road to re-election",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1978,
+    "buzzScore": 92,
+    "summary": "Springwater Township's mayor dealt with lawsuits, integrity commissioner reports and criticism for using strong mayor powers this year...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/pxl_20261119_001031121.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/looking-back-coughlin-survived-tumultuous-road-to-re-election-13156609",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "COLUMN: Local loyalists&#39; march against 1837 rebels ended in hangovers",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1975,
+    "buzzScore": 82,
+    "summary": "About 50 loyalists from Bradford and Bond Head set out to defend York in 1837, but night of revelry delayed their advance until rebellion was over...",
+    "image": "https://www.vmcdn.ca/f/files/bradfordtoday/images/columns/20261207-postcard-memories-bradford.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/column-local-loyalists-march-against-1837-rebels-ended-in-hangovers-13126064",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Barrie wants county to ante up $1.6M to cover court costs",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1935,
+    "buzzScore": 95,
+    "summary": "City's police service board projects a total 2027 budget of $87 million...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/03132024goodmorningbarriepolice.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/barrie-wants-county-to-ante-up-16m-to-cover-court-costs-13155522",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "COLUMN: Christmas ferns reward winter walks through local forests",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1918,
+    "buzzScore": 85,
+    "summary": "'Ferns are remarkably ancient plants. Their ancestors were flourishing some 360 million years ago, long before flowering plants, and well before dinosaurs,' writer notes...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/environment/20261224-1000084598.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-christmas-ferns-reward-winter-walks-through-local-forests-13170162",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "146-year-old Lake Superior shipwreck found in &#39;remarkable&#39; condition",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1915,
+    "buzzScore": 82,
+    "summary": "A wooden schooner that sank in a storm in 1880 is still intact and sitting upright, the Great Lakes Shipwreck Historical Society reports...",
+    "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/tom-boy-extra.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/146-year-old-lake-superior-shipwreck-found-in-remarkable-condition-13151911",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "A wave of local moratoriums is testing Ontario&#39;s AI data centre push",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1895,
+    "buzzScore": 85,
+    "summary": "HAMILTON — Nick Tsergas came home with his asthma flaring, took off the N95 face mask he'd worn against the wildfire smoke turning Hamilton's sky orange and opened his inbox....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/4548ce0228ef35cb3858bed3e6befda8dde013eea78de4ca093c2fe69ed040f7.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/ontario-news/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push-13172222",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
     "category": "News",
     "source": "MidlandToday",
@@ -270,24 +486,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-2",
-    "title": "LETTER: Canada can take advantage of &#39;middle-power&#39; status",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1938,
-    "buzzScore": 92,
-    "summary": "'We live next door to a rather large, temperamental sibling who seems to think the entire backyard belongs to him,' says writer...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/politics/federal/02282025markcarneyflyingmonkeys7.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/letters-to-the-editor/letter-canada-can-take-advantage-of-middle-power-status-13165646",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-4",
     "title": "Christmas shines bright at Magic of Lights in Simcoe County (12 photos)",
     "category": "News",
@@ -447,24 +645,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-0",
-    "title": "146-year-old Lake Superior shipwreck found in &#39;remarkable&#39; condition",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1980,
-    "buzzScore": 96,
-    "summary": "Wooden schooner that sank in a storm in 1880 is still intact and sitting upright, the Great Lakes Shipwreck Historical Society reports...",
-    "image": "https://www.vmcdn.ca/f/files/tbnewswatch/images/local-news/2026/december/tom-boy-extra.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-news/146-year-old-lake-superior-shipwreck-found-in-remarkable-condition-13153334",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
@@ -4079,24 +4259,6 @@
     "summary": "To secure physicians, township moving forward with pricing for Elmvale Community Hall/Knox Building renovations on Queen Street West...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/health/20261218elmvaledocsrender.jpg;w=960",
     "url": "https://www.orilliamatters.com/local-news/township-writing-its-own-prescription-for-elmvale-medical-services-13151150",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-5",
-    "title": "Barrie wants county to ante up $1.6M to cover court costs",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1915,
-    "buzzScore": 80,
-    "summary": "Barrie Police Service Board is seeking a total 2027 budget just shy of $87 million, an increase of more than 10 per cent over this year’s budget...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/03132024goodmorningbarriepolice.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/barrie-wants-county-to-ante-up-16m-to-cover-court-costs-13146065",
     "tags": [
       "Orillia",
       "News",
