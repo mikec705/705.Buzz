@@ -1,16 +1,16 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Is Canada&#39;s Boxing Day losing momentum and consumers?",
+    "title": "Feds pumping nearly $31M into Craighurst development",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 26",
     "sortOrder": 2000,
-    "buzzScore": 80,
-    "summary": "TORONTO — Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic. At Toronto’s Eaton Centre on Saturday, customers wandered into stores, often coming back out with their hands empty....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b49694b44f9c9b60c9a3d0c38a8e631e0a2a3c2725731a1240f9f5fbed7807a6.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/is-canadas-boxing-day-losing-momentum-and-consumers-13172566",
+    "buzzScore": 84,
+    "summary": "Money to be used to build water and wastewater infrastructure to service about 700 residences at Oro-Medonte site...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/933598457_1556544139627814_6900311113358347586_n.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/feds-pumping-nearly-31m-into-craighurst-development-13166651",
     "tags": [
       "Midland",
       "News",
@@ -19,13 +19,67 @@
   },
   {
     "id": "midlandtoday-1",
-    "title": "102-year-old shortbread queen still using pre-WWII recipe",
+    "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 26",
     "sortOrder": 1999,
-    "buzzScore": 94,
+    "buzzScore": 85,
+    "summary": "BEIRUT (AP) — The Israeli military said it struck a senior member of Hezbollah ’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/41303e8332dac36d12aecbec508bdb67406f3c1db39fcb6590d07dab0ea84586.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months-13172659",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Is Boxing Day still popular? Here&#39;s what shoppers across Canada have to say",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1998,
+    "buzzScore": 85,
+    "summary": "Every year, shoppers across Canada brace for a hectic Boxing Day, hoping to catch some of the year's greatest deals. But for some, it’s starting to lose its magic....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cc165e08012ed720cd6a82d5aebbeb066d43c2cc31eeecb3fe3734cf88698ab3.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/is-boxing-day-still-popular-heres-what-shoppers-across-canada-have-to-say-13172566",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Trillium’s Top 26: 40% of OSAP grants went to private career college students in 2024-25: data",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1997,
+    "buzzScore": 87,
+    "summary": "Data obtained by FOI request shows private career college OSAP recipients received on average over $15K in grants in 2024-25...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/images/osap-protest.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-40-of-osap-grants-went-to-private-career-college-students-in-2024-25-data-13164676",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "102-year-old shortbread queen still using pre-WWII recipe",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1996,
+    "buzzScore": 83,
     "summary": "“It’s the only thing I bake,' area resident says of cookies she makes for Hospice Georgian Triangle...",
     "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/collprimeisabelle102dec2026.jpeg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/102-year-old-shortbread-queen-still-using-pre-wwii-recipe-13168267",
@@ -36,17 +90,305 @@
     ]
   },
   {
-    "id": "midlandtoday-2",
+    "id": "midlandtoday-5",
     "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 26",
-    "sortOrder": 1998,
-    "buzzScore": 86,
+    "sortOrder": 1995,
+    "buzzScore": 97,
     "summary": "ABUJA, Nigeria (AP) — A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said Saturday....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c5907f0df18019f6ea29a5dd74ea640bb25d7a39c1da5cfc0decb27e5a9fed07.jpg;w=960",
     "url": "https://www.midlandtoday.ca/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-officials-say-13172293",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "‘It just kind of snowballed’: Local writer’s online novel makes leap to print",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1978,
+    "buzzScore": 82,
+    "summary": "Jules Arlidge’s ‘Duplicity’ being released by Wattpad Books as four-part series...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/arts/2026-12-11-jules-arlidge-duplicity.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/it-just-kind-of-snowballed-local-writers-online-novel-makes-leap-to-print-13159479",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "ORANGE, Stacy Lee",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1977,
+    "buzzScore": 86,
+    "summary": "After a fierce and courageous battle with cancer for last 2 years, Stacy Lee Orange, 51 years young, passed away peacefully in her sleep on December 20, 2026, with her loving husband and mom by her side at the Hospice Simcoe in Barrie, Onta...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/picture-orange-stacy.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/orange-stacy-lee-13172711",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Community rallies behind toddler with ultra-rare genetic disorder",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1975,
+    "buzzScore": 91,
+    "summary": "Family of one-year-old Rylee Harding has raised more than $150,000 toward life-changing gene therapy treatment...",
+    "image": "https://www.vmcdn.ca/f/files/cambridgetoday/images/img_2471.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/community-rallies-behind-toddler-with-ultra-rare-genetic-disorder-13165264",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1960,
+    "buzzScore": 84,
+    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/rogers-cyber-security-breach-customer-data-eastern-canada/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "(Update) Alpine skiing has begun in Simcoe County",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1959,
+    "buzzScore": 82,
+    "summary": "Mount St....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/alpine-skiing-simcoe-county/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "How a father-daughter gardening project bears tropical fruit in Angus",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1958,
+    "buzzScore": 87,
+    "summary": "Giovanni Ferri's daughter didn't believe they could grow a pineapple in central Ontario....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/angus-father-daughter-grow-pineapple-ontario-greenhouse-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "As some AI creators seek legitimacy, Canadian musicians fight for their livelihoods",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1957,
+    "buzzScore": 84,
+    "summary": "With his smouldering gaze, perpetually wet locks and power ballads of romantic anguish, Novael-X seems tailor-made to make certain listeners swoon....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canadian-musicians-livelihoods-ai-created-music/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Boxing Day - What's Open Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1956,
+    "buzzScore": 81,
+    "summary": "Open many major retailers and shopping malls, some with modified hours Drug Stores: Click below for which locations are open and hours Shoppers Drug Mart Rexall Guardian GROCERY STORES: Click below for which locations are open and their hou...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 25",
+    "sortOrder": 1955,
+    "buzzScore": 97,
+    "summary": "If you've delayed putting winter tires on your vehicle because of scant snow across parts of southern Ontario, experts warn an unusually balmy December is no reason to skimp on road safety....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ont-min-snow-skipping-winter-tires/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "LETTER: Teachers need answers on how college fees are spent",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1938,
+    "buzzScore": 84,
+    "summary": "'They also deserve a real voice in how their own professional college is run,' writer says of Ontario College of Teachers...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/miscellaneous-stock-images/20261221classroom.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/letters-to-the-editor/letter-teachers-deserve-answers-on-how-college-fees-are-spent-13159427",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "‘It just kind of snowballed’: Writer’s online novel makes leap to print",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1936,
+    "buzzScore": 97,
+    "summary": "Jules Arlidge’s ‘Duplicity’ being released by Wattpad Books as four-part series...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/arts/2026-12-11-jules-arlidge-duplicity.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/it-just-kind-of-snowballed-writers-online-novel-makes-leap-to-print-13165662",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Friday Harbour to ring in 2027 with fireworks, music and more",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1920,
+    "buzzScore": 84,
+    "summary": "Holiday offerings include festive menus, shopping and recreation, followed by New Year's Eve parties and midnight fireworks display...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/images/misc/20261217-friday-harbour.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/friday-harbour-to-ring-in-2027-with-fireworks-music-and-more-13152534",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "COLUMN: Deep Canadian squad going for gold at world juniors",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1917,
+    "buzzScore": 85,
+    "summary": "Landon DuPont, the presumptive No. 1 pick in this year’s NHL Draft, will be patrolling the blueline for red and white as they face off against Switzerland tonight...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/20261222calebmalhotrans.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/column-deep-canadian-squad-going-for-gold-at-world-juniors-13171529",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Demand for long-term care in Collingwood even with Ontario average: report",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1898,
+    "buzzScore": 97,
+    "summary": "Waiting lists for Collingwood's three long-term care homes range from 240-386 entries, though some may be duplicates...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/health/2022-06-27-sunset-jo-001.JPG;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/demand-for-long-term-care-in-collingwood-even-with-ontario-average-report-13166020",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "COLUMN: Here are five stories I liked, and five stories you liked in 2026",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1896,
+    "buzzScore": 89,
+    "summary": "CollingwoodToday reporter Jessica Owen runs through 10 stories that made an impact this year...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/2026-12-18snowplowjo-001.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/column-here-are-five-stories-i-liked-and-five-stories-you-liked-in-2026-13149201",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
+    "title": "Is Canada&#39;s Boxing Day losing momentum and consumers?",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 2000,
+    "buzzScore": 80,
+    "summary": "TORONTO — Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic. At Toronto’s Eaton Centre on Saturday, customers wandered into stores, often coming back out with their hands empty....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/b49694b44f9c9b60c9a3d0c38a8e631e0a2a3c2725731a1240f9f5fbed7807a6.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/is-canadas-boxing-day-losing-momentum-and-consumers-13172566",
     "tags": [
       "Midland",
       "News",
@@ -180,132 +522,6 @@
     ]
   },
   {
-    "id": "barrie-360-0",
-    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1960,
-    "buzzScore": 80,
-    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/rogers-cyber-security-breach-customer-data-eastern-canada/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "(Update) Alpine skiing has begun in Simcoe County",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1959,
-    "buzzScore": 80,
-    "summary": "Mount St....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/alpine-skiing-simcoe-county/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "How a father-daughter gardening project bears tropical fruit in Angus",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1958,
-    "buzzScore": 86,
-    "summary": "Giovanni Ferri's daughter didn't believe they could grow a pineapple in central Ontario....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/angus-father-daughter-grow-pineapple-ontario-greenhouse-26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "As some AI creators seek legitimacy, Canadian musicians fight for their livelihoods",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1957,
-    "buzzScore": 91,
-    "summary": "With his smouldering gaze, perpetually wet locks and power ballads of romantic anguish, Novael-X seems tailor-made to make certain listeners swoon....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canadian-musicians-livelihoods-ai-created-music/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Boxing Day - What's Open Barrie and area",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1956,
-    "buzzScore": 97,
-    "summary": "Open many major retailers and shopping malls, some with modified hours Drug Stores: Click below for which locations are open and hours Shoppers Drug Mart Rexall Guardian GROCERY STORES: Click below for which locations are open and their hou...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boxing-day-barrie/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Lack of snow in southern Ontario doesn't mean you should skip winter tires: expert",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 25",
-    "sortOrder": 1955,
-    "buzzScore": 84,
-    "summary": "If you've delayed putting winter tires on your vehicle because of scant snow across parts of southern Ontario, experts warn an unusually balmy December is no reason to skimp on road safety....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ont-min-snow-skipping-winter-tires/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-1",
-    "title": "‘It just kind of snowballed’: Writer’s online novel makes leap to print",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1939,
-    "buzzScore": 86,
-    "summary": "Jules Arlidge’s ‘Duplicity’ being released by Wattpad Books as four-part series...",
-    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/arts/2026-12-11-jules-arlidge-duplicity.jpeg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/it-just-kind-of-snowballed-writers-online-novel-makes-leap-to-print-13165662",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-3",
     "title": "COLUMN: My favourite Christmas plot twist didn&#39;t happen on screen",
     "category": "News",
@@ -393,24 +609,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-0",
-    "title": "COLUMN: Here are five stories I liked, and five stories you liked in 2026",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1900,
-    "buzzScore": 81,
-    "summary": "CollingwoodToday reporter Jessica Owen runs through 10 stories that made an impact this year...",
-    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/2026-12-18snowplowjo-001.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/column-here-are-five-stories-i-liked-and-five-stories-you-liked-in-2026-13149201",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
@@ -2916,24 +3114,6 @@
     ]
   },
   {
-    "id": "collingwoodtoday-5",
-    "title": "LETTER: Teachers need answers on how college fees are spent",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1895,
-    "buzzScore": 93,
-    "summary": "'They also deserve a real voice in how their own professional college is run,' letter writer says of Ontario College of Teachers...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/miscellaneous-stock-images/20261221classroom.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/letters-to-the-editor/letter-teachers-deserve-answers-on-how-college-fees-are-spent-13161732",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
     "id": "midlandtoday-0",
     "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
     "category": "News",
@@ -3183,24 +3363,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "orilliamatters-5",
-    "title": "‘It just kind of snowballed’: Local writer’s online novel makes leap to print",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 23",
-    "sortOrder": 1915,
-    "buzzScore": 92,
-    "summary": "Jules Arlidge’s ‘Duplicity’ being released by Wattpad Books as four-part series...",
-    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/arts/2026-12-11-jules-arlidge-duplicity.jpeg;w=960",
-    "url": "https://www.orilliamatters.com/arts-and-entertainment/it-just-kind-of-snowballed-local-writers-online-novel-makes-leap-to-print-13152691",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
@@ -4781,24 +4943,6 @@
     "summary": "'Whimsy State (or the Principality of Outer Baldonia)' will be performed in the Orillia Opera House's Studio Theatre in February...",
     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/entertainment/20261215-1-mat_whimsy-rehearsal1_sh-19.jpg;w=960",
     "url": "https://www.barrietoday.com/local-entertainment/uniquely-canadian-story-comedy-brings-quirky-bit-of-local-history-to-the-stage-13143255",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrietoday-1",
-    "title": "Friday Harbour to ring in 2027 with fireworks, music and more",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1979,
-    "buzzScore": 97,
-    "summary": "Holiday offerings include festive menus, shopping and recreation, followed by New Year's Eve parties and midnight fireworks display...",
-    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/images/misc/20261217-friday-harbour.jpeg;w=960",
-    "url": "https://www.barrietoday.com/local-entertainment/friday-harbour-to-ring-in-2027-with-fireworks-music-and-more-13144122",
     "tags": [
       "Barrie",
       "News",
