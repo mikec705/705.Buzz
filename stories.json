@@ -1,6 +1,438 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Trillium’s Top 26: Ford government freezes FOI requests amid controversy",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 2000,
+    "buzzScore": 85,
+    "summary": "Ministries’ FOI coordinators were instructed not to issue decisions, contact program areas...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/cp175186846.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-ford-government-freezes-foi-requests-amid-controversy-13172954",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Firefighters say recent incident exposes insufficient staffing",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1999,
+    "buzzScore": 96,
+    "summary": "'We have more tasks than we have people,' says Collingwood firefighters' union rep...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/landmarks/2026-12-17cwoodfirejo-001.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/firefighters-say-recent-incident-exposes-insufficient-staffing-13166642",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Serbia votes in presidential election as students remove parts of Vucic&#39;s power structure",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1998,
+    "buzzScore": 85,
+    "summary": "BELGRADE, Serbia (AP) — Voting was underway in Serbia 's early presidential election Sunday that is seen as important for Serbia’s student movement as it assumes control over the country’s administration after recently toppling the governme...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c69cf683008fbdfd3e1ad6b8c345b59c5c94a68b0b1a3a4a241fa0658e5ff480.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure-13173073",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "The quantum threat to your data is getting closer. Canada’s working on a defence",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1997,
+    "buzzScore": 82,
+    "summary": "Canadian researchers are developing ways to keep encryption one step ahead of oncoming danger...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/screenshot-2026-12-26-at-12631-am.png;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/the-quantum-threat-to-your-data-is-getting-closer-canadas-working-on-a-defence-13172157",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Barrie leads central Ontario with over $400M in new property assessment",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1996,
+    "buzzScore": 97,
+    "summary": "‘Barrie's numbers show that residential development is a significant contributor to the city's new assessment,' says MPAC official...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/city-of-barrie/08222024kfeltbaybarrie.png;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/barrie-leads-central-ontario-with-over-400m-in-new-property-assessment-13163427",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "BEYOND LOCAL: ‘It’s part of our identity’ - Mattagami sign celebrates language",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1995,
+    "buzzScore": 93,
+    "summary": "With only a handful of Anishinaabemowin speakers remaining, Chief Jennifer Constant hopes the visible greetings encourage members to learn the language and seek preservation resources...",
+    "image": "https://www.vmcdn.ca/f/files/timminstoday/2026-12-14-mattagami-first-nation.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/beyond-local-its-part-of-our-identity-mattagami-sign-celebrates-language-13167397",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "THEN AND NOW: Memoir captures hockey, hardship and a holiday scare",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1980,
+    "buzzScore": 96,
+    "summary": "Now 93, Mary Piette continues documenting memories that offer a window into Barrie's bygone routines...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/historical-images/barrie-historical-archive-group/bt-then-now-374-then-144-bradford-st-1977.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/then-and-now-memoir-captures-hockey-hardship-and-a-holiday-scare-13173267",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "ALFRED, Alan \"Joe\"",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1979,
+    "buzzScore": 81,
+    "summary": "Alan “Joe” Alfred June 21, 1956 – December 24, 2026 Passed away at the Royal Victoria Regional Health Centre on Thursday, December 24th, 2026 at the age of 70 years. Beloved husband of Cheryl (née Fess) for 45 years....",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261227-photo-5.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/alfred-alan-joe-13173399",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "SUNDAY SEVEN: BarrieToday&#39;s top stories of the past week",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1977,
+    "buzzScore": 87,
+    "summary": "Barrie entrepreneur named to Dutch hockey hall of fame, high-tech Christmas display and man found guilty of murder in wife's shooting death among top headlines...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/barriepursuitleokoomansfamilydec2026.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/sunday-seven-barrietodays-top-stories-of-the-past-week-13164092",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "DORELLA, Franca",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1976,
+    "buzzScore": 96,
+    "summary": "In Loving Memory of Franca Dorella It is with heavy hearts that we said our final goodbyes to Franca Dorella, who sadly and unexpectedly passed away on Friday, December 11th....",
+    "image": "https://www.vmcdn.ca/f/files/sudbury/obituaries/candle.jpeg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/dorella-franca-13173318",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Williamson weighs fair value versus playoff push as OHL trade deadline nears for Colts",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1960,
+    "buzzScore": 95,
+    "summary": "Marty Williamson is listening, but he’s keeping his options open ahead of this year’s OHL trade deadline....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-trade-deadline27-williamson-asset-balance/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "As tariff hike looms over auto market, experts advise against rushing to buy new cars",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1959,
+    "buzzScore": 87,
+    "summary": "Tariffs on vehicles and their parts could be days away from doubling if a last-minute trade deal between Canada and the United States isn't reached, but automotive sector experts say that doesn't mean those looking for their next ride shoul...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/cda-new-auto-buying-tariff-hike/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1958,
+    "buzzScore": 97,
+    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/rogers-cyber-security-customer-data/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Boxing Day (Dec 28), What's Open and Closed Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1957,
+    "buzzScore": 80,
+    "summary": "CLOSED government offices many banks Canada Post (main locations), some sub-postal stations (i.e....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-dec-28-barrie-area/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1956,
+    "buzzScore": 82,
+    "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/pelvic-floor-problems-help-available/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Is Boxing Day still popular? Here's what shoppers across Canada have to say",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1955,
+    "buzzScore": 97,
+    "summary": "Every year, shoppers across Canada brace for a hectic Boxing Day, hoping to catch some of the year's greatest deals....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-popularity-canada-reax/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-0",
+    "title": "Autistic man loses 165 pounds, becomes world bodybuilding champion",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1940,
+    "buzzScore": 94,
+    "summary": "From 360 pounds to the top of the podium: How autism became Carter Gallant’s bodybuilding superpower...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/20261220-carter-gallant.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/autistic-man-loses-165-pounds-becomes-world-bodybuilding-champion-13166980",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Premier Danielle Smith and Alberta gear up for 2027 election after tumultuous year",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1935,
+    "buzzScore": 82,
+    "summary": "EDMONTON — Alberta Premier Danielle Smith is up for re-election next year, running on four years that saw her deliver hope for a future pipeline, a tax cut, and a big budget surplus – alongside stuff nobody saw coming, including opening the...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/37ce7a4a90886e987d28b5113c1d51a28a025cd25762558156f7e25cda2c0abb.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/national-news/premier-danielle-smith-and-alberta-gear-up-for-2027-election-after-tumultuous-year-13173169",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Large power outage leaves parts of Orillia dark Sunday",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1920,
+    "buzzScore": 87,
+    "summary": "The cause of Sunday's widespread Orillia outage remains unclear, and Hydro One has not provided an estimated time for restoration...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/emergency/2026-12-27-hydro-one-worker-at-walmart-area-facility.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/large-power-outage-leaves-parts-of-orillia-dark-sunday-13173419",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "COLUMN: Feeding deer in winter can do more harm than good",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1919,
+    "buzzScore": 92,
+    "summary": "Well-intentioned winter feeding can kill white-tailed deer whose complex digestive systems change with their seasonal diets, warns columnist...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/outdoors/2026-12-24-grants-woods_deer-in-winter-hawke-6.JPG;w=960",
+    "url": "https://www.orilliamatters.com/outdoors/column-feeding-deer-in-winter-can-do-more-harm-than-good-13169627",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Time running out to nominate Orillia&#39;s 2026 Athlete of the Year",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1917,
+    "buzzScore": 89,
+    "summary": "'It’s very important to support and recognize local athletes who work hard, who show sportsmanship ... and who represent Orillia with class,' says official...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/spencershropshire-2-18-26.JPG;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/time-running-out-to-nominate-orillias-2026-athlete-of-the-year-13172491",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-0",
+    "title": "Goodbye Jaxon, hello Lainey: a deeper look at the latest Ontario baby name trends",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1900,
+    "buzzScore": 95,
+    "summary": "Once-popular names like Aiden, Brayden and Jackson are falling out of favour in Ontario, while Lainey has climbed nearly 1,000 spots in the provincial rankings in just five years...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/5c50bba25241473fa72fe982.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/goodbye-jaxon-hello-lainey-a-deeper-look-at-the-latest-ontario-baby-name-trends-13173238",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "COLUMN: Christmas ferns reward winter walks through local forests",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1896,
+    "buzzScore": 80,
+    "summary": "'Ferns are remarkably ancient plants. Their ancestors were flourishing some 360 million years ago, long before flowering plants, and well before dinosaurs,' writer notes...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/environment/20261224-1000084598.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/column-christmas-ferns-reward-winter-walks-through-local-forests-13170941",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "2026 Newsmakers: Talisman to be restored to its natural state",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1895,
+    "buzzScore": 90,
+    "summary": "The past year included many twists and turns for the former Talisman ski resort property...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/talisman-tour-1.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/2026-newsmakers-talisman-to-be-restored-to-its-natural-state-13110762",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
     "category": "News",
     "source": "MidlandToday",
@@ -87,96 +519,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-5",
-    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1995,
-    "buzzScore": 94,
-    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/96b35ff79b663c23f5a6cc790feb61d41e2b03531eadc71300a8c40930903a1b.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed-13172278",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "As tariff hike looms over auto market, experts advise against rushing to buy new cars",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1960,
-    "buzzScore": 95,
-    "summary": "Tariffs on vehicles and their parts could be days away from doubling if a last-minute trade deal between Canada and the United States isn't reached, but automotive sector experts say that doesn't mean those looking for their next ride shoul...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/cda-new-auto-buying-tariff-hike/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Boxing Day (Dec 28), What's Open and Closed Barrie and area",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1959,
-    "buzzScore": 80,
-    "summary": "CLOSED government offices many banks Canada Post (main locations), some sub-postal stations (i.e....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boxing-day-dec-28-barrie-area/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "(Update) Rogers reports cyber security incident, warns customer data may have been accessed",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1958,
-    "buzzScore": 85,
-    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/rogers-cyber-security-customer-data/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1957,
-    "buzzScore": 87,
-    "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/pelvic-floor-problems-help-available/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -357,24 +699,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-2",
-    "title": "Goodbye Jaxon, hello Lainey: a deeper look at the latest Ontario baby name trends",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1938,
-    "buzzScore": 96,
-    "summary": "Once-popular names like Aiden, Brayden and Jackson are falling out of favour in Ontario, while Lainey has climbed nearly 1,000 spots in the provincial rankings in just five years...",
-    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/arts-and-culture/5c50bba25241473fa72fe982.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/goodbye-jaxon-hello-lainey-a-deeper-look-at-the-latest-ontario-baby-name-trends-13162156",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
     ]
   },
   {
@@ -641,24 +965,6 @@
     "summary": "Stefania Pede creates special collections, chocolate sculptures, gluten-free bonbons at her store Cocoa40 Inc....",
     "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/business/20221103cocoa401.jpg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/chocolatier-shapes-local-ingredients-into-seasonal-confections-13155679",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-4",
-    "title": "COLUMN: Christmas ferns reward winter walks through local forests",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1996,
-    "buzzScore": 81,
-    "summary": "'Ferns are remarkably ancient plants. Their ancestors were flourishing some 360 million years ago, long before flowering plants, and well before dinosaurs,' writer notes...",
-    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/environment/20261224-1000084598.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/column-christmas-ferns-reward-winter-walks-through-local-forests-13169969",
     "tags": [
       "Midland",
       "News",
@@ -5357,24 +5663,6 @@
     "summary": "Barrie Historical Archive revisits Christmas memories from downtown shops, classrooms, churches and city hall in its latest collection of historic images...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/images/historical-images/barrie-historical-archive-group/bt-then-now-373-barrie-tannery-1973.jpg;w=960",
     "url": "https://www.barrietoday.com/local-news/then-and-now-old-photos-unwrap-decades-of-christmas-memories-13152631",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrietoday-5",
-    "title": "SUNDAY SEVEN: BarrieToday&#39;s top stories of the past week",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1975,
-    "buzzScore": 95,
-    "summary": "Red-light cameras in Barrie, south-end police standoff, Kempenfelt Cup and report on Lake Simcoe's health among top headlines...",
-    "image": "https://www.vmcdn.ca/f/files/guelphtoday/images/city-of-guelph/20230724redlightcameraswellingtonatwyndhamrv.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-news/sunday-seven-barrietodays-top-stories-of-the-past-week-13127524",
     "tags": [
       "Barrie",
       "News",
