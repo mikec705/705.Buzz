@@ -1,13 +1,103 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+    "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 27",
     "sortOrder": 2000,
-    "buzzScore": 88,
+    "buzzScore": 96,
+    "summary": "Canadian astronaut Joshua Kutryk is scheduled to go on his fourth spacewalk today, three days after setting a Canadian record for time spent walking in space....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-13173123",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1999,
+    "buzzScore": 97,
+    "summary": "OTTAWA — Prime Minister Mark Carney says artificial intelligence company Cohere gives Canada a \"seat at the table\" when international rules for AI are set, and will help boost Canada’s digital sovereignty....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags-13173124",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1998,
+    "buzzScore": 96,
+    "summary": "BELGRADE, Serbia (AP) — Voting was underway in Serbia 's presidential election Sunday that is expected to hand another victory to a student movement as authorities probe deadly blasts at an explosives factory that triggered speculation abou...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c69cf683008fbdfd3e1ad6b8c345b59c5c94a68b0b1a3a4a241fa0658e5ff480.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts-13173073",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1997,
+    "buzzScore": 95,
+    "summary": "BEIRUT (AP) — The Israeli military said it struck a senior member of Hezbollah ’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/41303e8332dac36d12aecbec508bdb67406f3c1db39fcb6590d07dab0ea84586.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months-13172659",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1996,
+    "buzzScore": 95,
+    "summary": "Nelson Skalbania, the Vancouver businessman who signed Wayne Gretzky to his first professional hockey contract and brought the Flames to Calgary, has died at the age of 88....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/255280aa0d165a27c2bc5cc01873a2159367ab64570d066949cd51a89e438c75.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88-13172977",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1995,
+    "buzzScore": 94,
     "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/96b35ff79b663c23f5a6cc790feb61d41e2b03531eadc71300a8c40930903a1b.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed-13172278",
@@ -15,6 +105,114 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "As tariff hike looms over auto market, experts advise against rushing to buy new cars",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1960,
+    "buzzScore": 95,
+    "summary": "Tariffs on vehicles and their parts could be days away from doubling if a last-minute trade deal between Canada and the United States isn't reached, but automotive sector experts say that doesn't mean those looking for their next ride shoul...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/cda-new-auto-buying-tariff-hike/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Boxing Day (Dec 28), What's Open and Closed Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1959,
+    "buzzScore": 80,
+    "summary": "CLOSED government offices many banks Canada Post (main locations), some sub-postal stations (i.e....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-dec-28-barrie-area/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "(Update) Rogers reports cyber security incident, warns customer data may have been accessed",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1958,
+    "buzzScore": 85,
+    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/rogers-cyber-security-customer-data/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1957,
+    "buzzScore": 87,
+    "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/pelvic-floor-problems-help-available/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "(Update) Alpine skiing has begun in Simcoe County",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1956,
+    "buzzScore": 86,
+    "summary": "Mount St....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/alpine-skiing-simcoe-county/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "How a father-daughter gardening project bears tropical fruit in Angus",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 26",
+    "sortOrder": 1955,
+    "buzzScore": 86,
+    "summary": "Giovanni Ferri's daughter didn't believe they could grow a pineapple in central Ontario....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/angus-father-daughter-grow-pineapple-ontario-greenhouse-26/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
     ]
   },
   {
@@ -47,24 +245,6 @@
     "summary": "Money to be used to build water and wastewater infrastructure to service about 700 residences at Oro-Medonte site...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/933598457_1556544139627814_6900311113358347586_n.jpg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/feds-pumping-nearly-31m-into-craighurst-development-13166651",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-3",
-    "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1997,
-    "buzzScore": 96,
-    "summary": "BEIRUT (AP) — The Israeli military said it struck a senior member of Hezbollah ’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/41303e8332dac36d12aecbec508bdb67406f3c1db39fcb6590d07dab0ea84586.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/world-news/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months-13172659",
     "tags": [
       "Midland",
       "News",
@@ -159,96 +339,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Boxing Day (Dec 28), What's Open and Closed Barrie and area",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1960,
-    "buzzScore": 86,
-    "summary": "CLOSED government offices many banks Canada Post (main locations), some sub-postal stations (i.e....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boxing-day-dec-28-barrie-area/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "(Update) Rogers reports cyber security incident, warns customer data may have been accessed",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1959,
-    "buzzScore": 80,
-    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/rogers-cyber-security-customer-data/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1958,
-    "buzzScore": 92,
-    "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/pelvic-floor-problems-help-available/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "(Update) Alpine skiing has begun in Simcoe County",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1957,
-    "buzzScore": 83,
-    "summary": "Mount St....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/alpine-skiing-simcoe-county/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "How a father-daughter gardening project bears tropical fruit in Angus",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1956,
-    "buzzScore": 85,
-    "summary": "Giovanni Ferri's daughter didn't believe they could grow a pineapple in central Ontario....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/angus-father-daughter-grow-pineapple-ontario-greenhouse-26/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
