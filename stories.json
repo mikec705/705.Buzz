@@ -1,6 +1,366 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Japan executes 2 death row inmates including 2016 care home killer",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 2000,
+    "buzzScore": 92,
+    "summary": "TOKYO (AP) — Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care center near Tokyo, justice officials said....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/japan-executes-2-death-row-inmates-including-2016-care-home-killer-13173810",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Serbia&#39;s student movement says its candidate Radomir Saicic won the presidential election",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1999,
+    "buzzScore": 90,
+    "summary": "BELGRADE, Serbia (AP) — The student movement in Serbia declared a sweeping victory for its candidate Radomir Saicic in the country's presidential election on Sunday, held two months after students toppled former long-ruling strongman Aleksa...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c69cf683008fbdfd3e1ad6b8c345b59c5c94a68b0b1a3a4a241fa0658e5ff480.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election-13173073",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Bob Rae urges Ottawa to take stronger stance against U.S. intervention in Cuba",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1998,
+    "buzzScore": 93,
+    "summary": "OTTAWA — Bob Rae, Canada's former ambassador to the United Nations, says Prime Minister Mark Carney's government should work with allies to convince the United States to end its blockade on Cuba and refrain from military intervention....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/823faa39fe8da060f93b17a2385c0ab68066eea5a6f46ad983a1b5a3f52584a4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bob-rae-urges-ottawa-to-take-stronger-stance-against-us-intervention-in-cuba-13173720",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Developer proposes 38 apartment units in old Markdale hospital",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1997,
+    "buzzScore": 93,
+    "summary": "Public meeting on zoning amendment draws no concerns from residents...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/gh-old-markdale-hospital.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/developer-proposes-38-apartment-units-in-old-markdale-hospital-13154098",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Canadian astronaut Joshua Kutryk tackles space station repairs on fourth spacewalk",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1996,
+    "buzzScore": 85,
+    "summary": "MONTREAL — Canadian astronaut Joshua Kutryk was back at work outside the International Space Station on Sunday, three days after spending much of Christmas Eve repairing its cooling system....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk-13173123",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "More than 200 youths involved in Boxing Day disturbances at Mississauga mall",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1995,
+    "buzzScore": 92,
+    "summary": "Peel police say more than 200 youths were involved in hours-long disturbances at the Square One Shopping Centre in Mississauga, prompting the mall's early closure on Boxing Day....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cc865fcdb3f8a6be6c5afb682666605c3ae433950c1103a02a1e72a3858f9604.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/more-than-200-youths-involved-in-boxing-day-disturbances-at-mississauga-mall-13173634",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Autistic man loses 165 pounds, becomes world bodybuilding champion",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1977,
+    "buzzScore": 85,
+    "summary": "From 360 pounds to the top of the podium: How autism became Carter Gallant’s superpower...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/20261220-carter-gallant.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/autistic-man-loses-165-pounds-becomes-world-bodybuilding-champion-13165344",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "Students help build projects that push boundaries at Hack Western",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1976,
+    "buzzScore": 94,
+    "summary": "Student innovators in London recently turned ambitious ideas into working technology...",
+    "image": "https://www.vmcdn.ca/f/files/aurora/20261222-hack-western.JPG;w=960",
+    "url": "https://www.barrietoday.com/local-news/aurora-student-helps-build-projects-that-push-boundaries-at-hack-western-13-13165215",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Drop the apps: Baycats' Jaco's new business hopes to connect people IRL on NYE",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1960,
+    "buzzScore": 90,
+    "summary": "When the calendar flips to a new year, many see it as a fresh slate or a new beginning....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/baycats-jaco-irl-events-business-launch-nye/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Williamson weighs fair value versus playoff push as OHL trade deadline nears for Colts",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1959,
+    "buzzScore": 94,
+    "summary": "Marty Williamson is listening, but he’s keeping his options open ahead of this year’s OHL trade deadline....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-trade-deadline27-williamson-asset-balance/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "As tariff hike looms over auto market, experts advise against rushing to buy new cars",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1958,
+    "buzzScore": 86,
+    "summary": "Tariffs on vehicles and their parts could be days away from doubling if a last-minute trade deal between Canada and the United States isn't reached, but automotive sector experts say that doesn't mean those looking for their next ride shoul...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/cda-new-auto-buying-tariff-hike/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1957,
+    "buzzScore": 95,
+    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/rogers-cyber-security-customer-data/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Boxing Day (Dec 28), What's Open and Closed Barrie and area",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1956,
+    "buzzScore": 88,
+    "summary": "CLOSED government offices many banks Canada Post (main locations), some sub-postal stations (i.e....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/boxing-day-dec-28-barrie-area/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1955,
+    "buzzScore": 90,
+    "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/pelvic-floor-problems-help-available/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "Demand for long-term care in Barrie outpaces Ontario average: report",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1937,
+    "buzzScore": 95,
+    "summary": "New analysis found city's median long-term care waiting list had 542 entries, although people can appear on multiple lists...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/2020-04-26-owen-hill-care-community-rb-2.png;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/demand-for-long-term-care-in-barrie-outpaces-ontario-average-report-13169064",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "COLUMN: Christmas shopping trip in 1900 became near-death experience for worker lost in blizzard",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1936,
+    "buzzScore": 81,
+    "summary": "This Christmas night long ago could have been deadly if not for the keen ears of camp cook at Ragged Rapids, who rallied workmen to rescue their colleague...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/columns/david-town/raggedrapids-v2.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/column-christmas-shopping-trip-in-1900-became-near-death-experience-for-worker-lost-in-blizzard-13166856",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "&#39;Christmas miracle&#39;: Orillia baby born on side of road Christmas Eve",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1917,
+    "buzzScore": 83,
+    "summary": "Local family grateful for those who lent a helping hand after baby came early during 'incredibly frightening experience'...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/emergency/20261217-orillia-baby.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/christmas-miracle-orillia-baby-born-on-side-of-road-christmas-eve-13173435",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Memoir captures hockey, hardship and a holiday scare",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1916,
+    "buzzScore": 96,
+    "summary": "Now 93, Mary Piette continues documenting memories that offer a window into bygone routines from Simcoe County's past...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/historical-images/barrie-historical-archive-group/bt-then-now-374-then-144-bradford-st-1977.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/memoir-captures-hockey-hardship-and-a-holiday-scare-13173288",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "UPDATE: Equipment failure behind Orillia power outage",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1915,
+    "buzzScore": 84,
+    "summary": "Officials say hydro for vast majority of local customers was restored at around 5 p.m....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/emergency/2026-12-27-hydro-one-worker-at-walmart-area-facility.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/large-power-outage-leaves-parts-of-orillia-dark-sunday-13173419",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "COLUMN: Malhotra leads deep Canadian squad at world juniors",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1897,
+    "buzzScore": 81,
+    "summary": "Landon DuPont, the presumptive No. 1 pick in this year’s NHL Draft, will be patrolling the blue line for red and white as they face off against Switzerland tonight...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/20261222calebmalhotrans.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/column-malhotra-leads-deep-canadian-squad-at-world-juniors-13173253",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
     "category": "News",
     "source": "MidlandToday",
@@ -29,42 +389,6 @@
     "summary": "The premier’s calendars show he trended away from taking commercial fights after the OPP bought a plane that Ford could use in 2023...",
     "image": "https://www.vmcdn.ca/f/files/trillium/images/cp176026542.JPG;w=960",
     "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-doug-fords-penchant-for-flying-private-took-off-before-jet-purchase-records-show-13172962",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-2",
-    "title": "Serbia&#39;s student movement says its candidate Radomir Saicic won the presidential election",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1998,
-    "buzzScore": 86,
-    "summary": "BELGRADE, Serbia (AP) — The student movement in Serbia declared a sweeping victory for its candidate Radomir Saicic in the country's presidential election on Sunday, held two months after students toppled former long-ruling strongman Aleksa...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c69cf683008fbdfd3e1ad6b8c345b59c5c94a68b0b1a3a4a241fa0658e5ff480.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election-13173073",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-3",
-    "title": "Canadian astronaut Joshua Kutryk tackles space station repairs on fourth spacewalk",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1997,
-    "buzzScore": 84,
-    "summary": "MONTREAL — Canadian astronaut Joshua Kutryk was back at work outside the International Space Station on Sunday, three days after spending much of Christmas Eve repairing its cooling system....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk-13173123",
     "tags": [
       "Midland",
       "News",
@@ -141,114 +465,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Drop the apps: Baycats' Jaco's new business hopes to connect people IRL on NYE",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1960,
-    "buzzScore": 83,
-    "summary": "When the calendar flips to a new year, many see it as a fresh slate or a new beginning....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/baycats-jaco-irl-events-business-launch-nye/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Williamson weighs fair value versus playoff push as OHL trade deadline nears for Colts",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1959,
-    "buzzScore": 97,
-    "summary": "Marty Williamson is listening, but he’s keeping his options open ahead of this year’s OHL trade deadline....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/colts-trade-deadline27-williamson-asset-balance/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "As tariff hike looms over auto market, experts advise against rushing to buy new cars",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1958,
-    "buzzScore": 84,
-    "summary": "Tariffs on vehicles and their parts could be days away from doubling if a last-minute trade deal between Canada and the United States isn't reached, but automotive sector experts say that doesn't mean those looking for their next ride shoul...",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/cda-new-auto-buying-tariff-hike/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1957,
-    "buzzScore": 94,
-    "summary": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/rogers-cyber-security-customer-data/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "Boxing Day (Dec 28), What's Open and Closed Barrie and area",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1956,
-    "buzzScore": 92,
-    "summary": "CLOSED government offices many banks Canada Post (main locations), some sub-postal stations (i.e....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/boxing-day-dec-28-barrie-area/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-5",
-    "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1955,
-    "buzzScore": 97,
-    "summary": "Sherrie Palm wants to end the culture of shame and secrecy around a common condition affecting millions of women worldwide....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/pelvic-floor-problems-help-available/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -540,24 +756,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-0",
-    "title": "Autistic man loses 165 pounds, becomes world bodybuilding champion",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1940,
-    "buzzScore": 94,
-    "summary": "From 360 pounds to the top of the podium: How autism became Carter Gallant’s bodybuilding superpower...",
-    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/20261220-carter-gallant.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/autistic-man-loses-165-pounds-becomes-world-bodybuilding-champion-13166980",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-5",
     "title": "Premier Danielle Smith and Alberta gear up for 2027 election after tumultuous year",
     "category": "News",
@@ -573,24 +771,6 @@
       "Innisfil",
       "News",
       "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-0",
-    "title": "Large power outage leaves parts of Orillia dark Sunday",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1920,
-    "buzzScore": 87,
-    "summary": "The cause of Sunday's widespread Orillia outage remains unclear, and Hydro One has not provided an estimated time for restoration...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/emergency/2026-12-27-hydro-one-worker-at-walmart-area-facility.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/large-power-outage-leaves-parts-of-orillia-dark-sunday-13173419",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
@@ -1221,24 +1401,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-2",
-    "title": "COLUMN: Malhotra leads deep Canadian squad at world juniors",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 26",
-    "sortOrder": 1978,
-    "buzzScore": 86,
-    "summary": "Landon DuPont, the presumptive No. 1 pick in this year’s NHL Draft, will be patrolling the blue line for red and white as they face off against Switzerland tonight...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/20261222calebmalhotrans.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-sports/column-malhotra-leads-deep-canadian-squad-at-world-juniors-13169676",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
@@ -7017,24 +7179,6 @@
       "Innisfil",
       "News",
       "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-0",
-    "title": "COLUMN: Christmas shopping trip in 1900 became near-death experience for worker lost in blizzard",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 19",
-    "sortOrder": 1920,
-    "buzzScore": 82,
-    "summary": "This Christmas night long ago could have been deadly if not for the keen ears of camp cook at Ragged Rapids, who rallied workmen to rescue their colleague...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/columns/david-town/raggedrapids-v2.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/column-christmas-shopping-trip-in-1900-became-near-death-experience-for-worker-lost-in-blizzard-13143546",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
