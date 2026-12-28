@@ -1,16 +1,16 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Japan executes 2 death row inmates including 2016 care home killer",
+    "title": "Trump says US has launched strikes on Cuba in a major escalation",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 28",
     "sortOrder": 2000,
-    "buzzScore": 92,
-    "summary": "TOKYO (AP) — Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care center near Tokyo, justice officials said....",
-    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
-    "url": "https://www.midlandtoday.ca/world-news/japan-executes-2-death-row-inmates-including-2016-care-home-killer-13173810",
+    "buzzScore": 81,
+    "summary": "HAVANA (AP) — President Donald Trump said Monday that the U.S....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cccb635b0b76c6fffc81594b7a673545d01f5fac8215727b7fe0fa58eb3982e3.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/trump-says-us-has-launched-strikes-on-cuba-in-a-major-escalation-13173924",
     "tags": [
       "Midland",
       "News",
@@ -19,16 +19,16 @@
   },
   {
     "id": "midlandtoday-1",
-    "title": "Serbia&#39;s student movement says its candidate Radomir Saicic won the presidential election",
+    "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 28",
     "sortOrder": 1999,
-    "buzzScore": 90,
-    "summary": "BELGRADE, Serbia (AP) — The student movement in Serbia declared a sweeping victory for its candidate Radomir Saicic in the country's presidential election on Sunday, held two months after students toppled former long-ruling strongman Aleksa...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c69cf683008fbdfd3e1ad6b8c345b59c5c94a68b0b1a3a4a241fa0658e5ff480.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election-13173073",
+    "buzzScore": 97,
+    "summary": "NEW DELHI (AP) — Ousted former Prime Minister Sheikh Hasina Monday said she was turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years following her removal from power in a ma...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/3fdd3cf05d4ca4e5ca81959e2ead957f0d13320e88f532e446aad050fd77d077.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/ousted-bangladesh-prime-minister-sheikh-hasina-says-she-was-turned-back-from-border-crossing-13173907",
     "tags": [
       "Midland",
       "News",
@@ -37,13 +37,67 @@
   },
   {
     "id": "midlandtoday-2",
-    "title": "Bob Rae urges Ottawa to take stronger stance against U.S. intervention in Cuba",
+    "title": "Serbia&#39;s student movement says its candidate Radomir Saicic won the presidential election",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 28",
     "sortOrder": 1998,
-    "buzzScore": 93,
+    "buzzScore": 87,
+    "summary": "BELGRADE, Serbia (AP) — The student movement in Serbia declared a sweeping victory for its candidate Radomir Saicic in the country's presidential election on Sunday, held two months after students toppled former long-ruling strongman Aleksa...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ac95e1ddb9e9799dbb553c496e30c3b11b76891e6d0f27d97a29e3820622c447.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election-13173073",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Japan executes 2 death row inmates including 2016 care home killer",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1997,
+    "buzzScore": 96,
+    "summary": "TOKYO (AP) — Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care center near Tokyo, justice officials said....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/1a8e795207b4bf29c54f3a52d254b7efd5f4694e6a826ba02660fdf8ef793baf.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/japan-executes-2-death-row-inmates-including-2016-care-home-killer-13173810",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "BEYOND LOCAL: 102-year-old shortbread queen still using pre-WWII recipe",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1996,
+    "buzzScore": 82,
+    "summary": "Collingwood centenarian bakes her cookies for Hospice Georgian Triangle these days...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/collprimeisabelle102dec2026.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/beyond-local-102-year-old-shortbread-queen-still-using-pre-wwii-recipe-13167407",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Bob Rae urges Ottawa to take stronger stance against U.S. intervention in Cuba",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1995,
+    "buzzScore": 86,
     "summary": "OTTAWA — Bob Rae, Canada's former ambassador to the United Nations, says Prime Minister Mark Carney's government should work with allies to convince the United States to end its blockade on Cuba and refrain from military intervention....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/823faa39fe8da060f93b17a2385c0ab68066eea5a6f46ad983a1b5a3f52584a4.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/bob-rae-urges-ottawa-to-take-stronger-stance-against-us-intervention-in-cuba-13173720",
@@ -51,6 +105,78 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Autistic man loses 165 pounds, becomes world bodybuilding champion",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1975,
+    "buzzScore": 87,
+    "summary": "From 360 pounds to the top of the podium: How autism became Carter Gallant’s superpower...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/20261220-carter-gallant.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/autistic-man-loses-165-pounds-becomes-world-bodybuilding-champion-13165344",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Demand for long-term care in Barrie outpaces Ontario average: report",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1935,
+    "buzzScore": 95,
+    "summary": "New analysis found city's median long-term care waiting list had 542 entries, although people can appear on multiple lists...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/2020-04-26-owen-hill-care-community-rb-2.png;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/demand-for-long-term-care-in-barrie-outpaces-ontario-average-report-13169064",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "&#39;Christmas miracle&#39;: Orillia baby born on side of road Christmas Eve",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1915,
+    "buzzScore": 92,
+    "summary": "Local family grateful for those who lent a helping hand after baby came early during 'incredibly frightening experience'...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/emergency/20261217-orillia-baby.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/christmas-miracle-orillia-baby-born-on-side-of-road-christmas-eve-13173435",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "COLUMN: Malhotra leads deep Canadian squad at world juniors",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 27",
+    "sortOrder": 1895,
+    "buzzScore": 93,
+    "summary": "Landon DuPont, the presumptive No. 1 pick in this year’s NHL Draft, will be patrolling the blue line for red and white as they face off against Switzerland tonight...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/20261222calebmalhotrans.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/column-malhotra-leads-deep-canadian-squad-at-world-juniors-13173253",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -105,24 +231,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-3",
-    "title": "Autistic man loses 165 pounds, becomes world bodybuilding champion",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1977,
-    "buzzScore": 85,
-    "summary": "From 360 pounds to the top of the podium: How autism became Carter Gallant’s superpower...",
-    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/20261220-carter-gallant.jpg;w=960",
-    "url": "https://www.barrietoday.com/local-sports/autistic-man-loses-165-pounds-becomes-world-bodybuilding-champion-13165344",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
     ]
   },
   {
@@ -252,24 +360,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-3",
-    "title": "Demand for long-term care in Barrie outpaces Ontario average: report",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1937,
-    "buzzScore": 95,
-    "summary": "New analysis found city's median long-term care waiting list had 542 entries, although people can appear on multiple lists...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/2020-04-26-owen-hill-care-community-rb-2.png;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/demand-for-long-term-care-in-barrie-outpaces-ontario-average-report-13169064",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-4",
     "title": "COLUMN: Christmas shopping trip in 1900 became near-death experience for worker lost in blizzard",
     "category": "News",
@@ -285,24 +375,6 @@
       "Innisfil",
       "News",
       "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-3",
-    "title": "&#39;Christmas miracle&#39;: Orillia baby born on side of road Christmas Eve",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1917,
-    "buzzScore": 83,
-    "summary": "Local family grateful for those who lent a helping hand after baby came early during 'incredibly frightening experience'...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/emergency/20261217-orillia-baby.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/christmas-miracle-orillia-baby-born-on-side-of-road-christmas-eve-13173435",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
@@ -339,24 +411,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-3",
-    "title": "COLUMN: Malhotra leads deep Canadian squad at world juniors",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 27",
-    "sortOrder": 1897,
-    "buzzScore": 81,
-    "summary": "Landon DuPont, the presumptive No. 1 pick in this year’s NHL Draft, will be patrolling the blue line for red and white as they face off against Switzerland tonight...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/20261222calebmalhotrans.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/column-malhotra-leads-deep-canadian-squad-at-world-juniors-13173253",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
