@@ -1,20 +1,290 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "BEYOND LOCAL: Terry Fox Monument sculptor living the quiet life in Cambridge",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 2000,
+    "buzzScore": 96,
+    "summary": "'It's my life, it's my dream, my living:' says Manfred Henkel on his decades as a sculptor...",
+    "image": "https://www.vmcdn.ca/f/files/cambridgetoday/images/arts/20261215henkelkk4.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/beyond-local-terry-fox-monument-sculptor-living-the-quiet-life-in-cambridge-13172671",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
     "title": "Canada &#39;deeply concerned&#39; by U.S. airstrikes on Cuba: Carney",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 2000,
-    "buzzScore": 96,
-    "summary": "OTTAWA — Prime Minister Mark Carney says Canada is \"deeply concerned\" by U.S. airstrikes launched Monday against Cuba, while many peer countries are calling Washington's attack a clear violation of international law. The U.S....",
+    "timestamp": "Dec 29",
+    "sortOrder": 1999,
+    "buzzScore": 81,
+    "summary": "OTTAWA — Prime Minister Mark Carney said Monday Canada was \"deeply concerned\" by U.S. airstrikes on Cuba but did not join with leaders of many peer countries who called Washington's attack a clear violation of international law. The U.S....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ae982129652274a5b1bb9b7322426b4f0f33e57d02e5bd2c1bf672e83e7db3df.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/canada-deeply-concerned-by-us-airstrikes-on-cuba-carney-13174239",
     "tags": [
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1998,
+    "buzzScore": 85,
+    "summary": "HAVANA (AP) — The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/805b6dd5052c1791cc0492d1fcdff398b315f65493a27df31a080af22ed07cb7.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture-13173924",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Environment Canada says an &#39;intense&#39; Pacific storm is tracking toward Haida Gwaii",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1997,
+    "buzzScore": 97,
+    "summary": "VICTORIA — Environment Canada says an \"intense Pacific storm\" will track west of Haida Gwaii by Tuesday evening, as British Columbia deals with a range of weather warnings....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cdc3a4e92fd62f4d130b4bf6545ce478a7b2f0e3973ce252d87e8a0891eb2d56.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/environment-canada-says-an-intense-pacific-storm-is-tracking-toward-haida-gwaii-13174813",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1996,
+    "buzzScore": 89,
+    "summary": "A shooting that killed a man and wounded five others at a Sikh temple in Northern California over the weekend was not motivated by “anti-religious sentiment,” authorities said Monday....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/f916ab938cedd80f518ed4a7b8e3dcebeb2772e5c6406cb3d88990459f16153c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/man-dies-after-california-sikh-temple-shooting-police-say-no-evidence-of-faith-based-hate-crime-13175588",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Nanaimo RCMP investigate suspicious fire in vehicle left unattended on roadside",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1995,
+    "buzzScore": 96,
+    "summary": "VICTORIA — Police in Nanaimo on Vancouver Island say they are investigating a suspicious vehicle fire along a major highway. Local RCMP say they consider the Dec....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0bcc1ef66b69fe0f87200e31b1a1b83f46b17443cb9e2099baf3670e07aae6ed.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/nanaimo-rcmp-investigate-suspicious-fire-in-vehicle-left-unattended-on-roadside-13175745",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "COLUMN: 20 years of Canadian music photography comes into focus",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1977,
+    "buzzScore": 94,
+    "summary": "BarrieToday reporter Kevin Lamb is turning two decades of concert photography into a planned 370-page book featuring more than 240 artists and their road stories...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/columns/honeymoonsuite-barrie-15-better-web.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/column-20-years-of-canadian-music-photography-comes-into-focus-13172093",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Family displaced after fire guts Alcona home",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1960,
+    "buzzScore": 92,
+    "summary": "A family has been displaced after a fire destroyed a home in Alcona....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/family-displaced-fire-guts-alcona-home/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Canada 'deeply concerned' by U.S. airstrikes on Cuba: Carney",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1959,
+    "buzzScore": 82,
+    "summary": "Prime Minister Mark Carney said Monday Canada was \"deeply concerned\" by U.S....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-carney-deeply-concerned-us-airstrikes-cuba/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "U.S. strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1958,
+    "buzzScore": 94,
+    "summary": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the U.S....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/us-strikes-cuba-major-escalation-diplomatic-rupture/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Dutch court bans sales of Meta glasses",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1957,
+    "buzzScore": 93,
+    "summary": "A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/dutch-court-bans-meta-glasses/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Canadians in Cuba told to shelter in place after U.S. airstrikes",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1955,
+    "buzzScore": 92,
+    "summary": "Canadians in Cuba are being told to shelter in place until further notice following U.S....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-cuba-travel-warning/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "&#39;The entire home is lost&#39;: Family displaced but no injuries reported from Alcona house fire",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1936,
+    "buzzScore": 93,
+    "summary": "Innisfil mayor says fire marshal will be called in to look at Monday's incident; town fire chief says blaze broke through attic and partially collapsed roof...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-12-28-kellough-fire-2.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/no-injuries-reported-in-alcona-house-fire-13175785",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "&#39;Bigger than I ever imagined&#39;: Ontario purse campaign continues to grow",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1935,
+    "buzzScore": 90,
+    "summary": "The Fill a Purse for a Sister Campaign gathered 7,167 purses across the province this year, pushing its 12-year total beyond 92,000 and prompting a search for warehouse space...",
+    "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/charity/fill-a-purse-for-a-sister/2021-10-02-angel-freedman.JPG;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/bigger-than-i-ever-imagined-ontario-purse-campaign-continues-to-grow-13169074",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "‘You’ll love it’: Free dodgeball program rolling into Orillia",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1917,
+    "buzzScore": 96,
+    "summary": "Free program would give local children who may not enjoy traditional sports another way to stay active and learn important skills...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/clp/bold/20261223_strong_futures_dodgeball.jpg;w=960",
+    "url": "https://www.orilliamatters.com/bold/youll-love-it-free-dodgeball-program-rolling-into-orillia-13166273",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Canadian Blood Services makes urgent appeal for donors amid cybersecurity incident",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1895,
+    "buzzScore": 90,
+    "summary": "OTTAWA — Canadian Blood Services is making an urgent appeal for walk-in blood donations as a cybersecurity incident disrupts its operations during the holiday season....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/adb4478cf544b7ae9e1cb3661f983d5edbdf492cddcb6340904013c48fe54b77.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/national-news/canadian-blood-services-makes-urgent-appeal-for-donors-amid-cybersecurity-incident-13175638",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -72,24 +342,6 @@
     ]
   },
   {
-    "id": "midlandtoday-4",
-    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1996,
-    "buzzScore": 84,
-    "summary": "HAVANA (AP) — The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/805b6dd5052c1791cc0492d1fcdff398b315f65493a27df31a080af22ed07cb7.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/world-news/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture-13173924",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
     "id": "midlandtoday-5",
     "title": "Canadian tourist found dead and three Canadians arrested in Mexico: Global Affairs",
     "category": "News",
@@ -105,60 +357,6 @@
       "Midland",
       "News",
       "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "U.S. strikes Cuba in a major escalation leading to a diplomatic rupture",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1960,
-    "buzzScore": 97,
-    "summary": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the U.S....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/us-strikes-cuba-major-escalation-diplomatic-rupture/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Dutch court bans sales of Meta glasses",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1959,
-    "buzzScore": 80,
-    "summary": "A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/dutch-court-bans-meta-glasses/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Canadians in Cuba told to shelter in place after U.S. airstrikes",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1957,
-    "buzzScore": 96,
-    "summary": "Canadians in Cuba are being told to shelter in place until further notice following U.S....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canada-cuba-travel-warning/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
