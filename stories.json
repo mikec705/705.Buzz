@@ -1,6 +1,384 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "DUCAIRE, Martin Donald",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 2000,
+    "buzzScore": 92,
+    "summary": "26-May-1937 - 15-Dec-2026 With heavy hearts, we announce the sudden passing of Martin Ducaire on December 15, 2026, at the age of 89....",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/announcements/obits/20261229martin-ducaire.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/obituaries/ducaire-martin-donald-13178124",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1999,
+    "buzzScore": 93,
+    "summary": "UNITED NATIONS (AP) — A top Cuban diplomat on Tuesday forcefully rejected claims that his country posed a direct threat to the U.S....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/92e0a64a2ca764e053e066f65be0cf50a64240fe14e04c3c3fc025578a1749ef.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes-13177909",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "LADOUCEUR, Aaron William",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1998,
+    "buzzScore": 88,
+    "summary": "21-Feb-1990 - 16-Dec-2026 It is with great sadness and heavy hearts that we announce the passing of Aaron William Ladouceur on December 16, 2026, at Hospice Huronia at the age of 36....",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/announcements/obits/20261229aaron-ladouceur.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/obituaries/ladouceur-aaron-william-13178064",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "&#39;We need a country of freedom&#39;: Area Cubans voice hope, concern after U.S. strikes",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1997,
+    "buzzScore": 86,
+    "summary": "Cuban diaspora expresses hope for political change and fear for relatives after U.S. forces bombed a naval shipyard in Cuba overnight...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/people/pexels-tkirkgoz-11769033.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/we-need-a-country-of-freedom-area-cubans-voice-hope-concern-after-us-strikes-13176634",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "B.C. government defends student loan freeze, citing $30M lost to fraud last year",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1996,
+    "buzzScore": 88,
+    "summary": "VANCOUVER — The British Columbia government is defending its freeze on student loans for private post-secondary institutions, saying in a response to a legal challenge that there appears to be \"significant fraud\" in the order of $30 million...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/46d8986b92a5e4135fd5c3b9017ef0ae8a3478e377f7a523ba2b3ef4376d1be7.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/bc-government-defends-student-loan-freeze-citing-30m-lost-to-fraud-last-year-13177196",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "SIU called in after man required hospital care in police custody",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1995,
+    "buzzScore": 85,
+    "summary": "Ontario’s police watchdog is investigating after a man was diagnosed with a 'serious injury' while in custody following a Dec. 23 arrest at Simcoe County home...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/2021-05-20-opp-cruiser.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/police-beat/siu-called-in-after-man-required-hospital-care-in-police-custody-13177905",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "GOUGH, Elsie &#39;Lillian&#39;",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1980,
+    "buzzScore": 93,
+    "summary": "Forever remembered for her kind heart, humour and inclusiveness, Elsie “Lillian” Gough left us peacefully on Saturday, December 26, 2026, at the age of 101...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261229-elsie-gough-pic.jpg;w=960",
+    "url": "https://www.barrietoday.com/obituaries/gough-elsie-lillian-13178255",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-1",
+    "title": "CHAMPAGNE, Lorri-Ann",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1979,
+    "buzzScore": 88,
+    "summary": "Lorri-Ann is survived by her partner Bill Loiselle, her daughter Beverlee Lachine (Jason) and grandchildren Keira and River. She is also survived by her parents Alfred Champagne (Sharon) and Barbara Lang...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261229-lorri-ann-champagne.png;w=960",
+    "url": "https://www.barrietoday.com/obituaries/champagne-lorri-ann-13178148",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "Rare birds make surprise appearances at local Christmas bird count",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1978,
+    "buzzScore": 96,
+    "summary": "Fifty-two field observers and feeder watchers recorded 66 species during the annual count, aided by mild weather that made surveying the region more comfortable...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/animals/2026-onc-cbc-pics-2.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-news/rare-birds-make-surprise-appearances-at-local-christmas-bird-count-13177012",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Conservative MP&#39;s bill strengthens Canada&#39;s sanctions on those abusing human rights",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1975,
+    "buzzScore": 91,
+    "summary": "OTTAWA — A Conservative MP's private member's bill has strengthened Ottawa’s sanctions regime for people committing human rights abuses abroad, including those targeting diaspora groups in Canada....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/d954211e14b787802c8882ac2bf0ea7222f63da65ad1853ee784f4f5a96c7bfa.jpg;w=960",
+    "url": "https://www.barrietoday.com/national-news/conservative-mps-bill-strengthens-canadas-sanctions-on-those-abusing-human-rights-13177787",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Bracebridge man charged with stunt driving after vehicle spotted sparking on Highway 11",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1960,
+    "buzzScore": 86,
+    "summary": "Ontario Provincial Police have charged a 20-year-old Bracebridge man after they responded to reports of a vehicle travelling at a \"very high rate of speed\" on Highway 11 South in Gravenhurst shortly before midnight on Monday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/bracebridge-man-charged-stunt-driving-highway-11-gravenhurst/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Two teens charged with stunt driving after burnouts in busy Bracebridge parking lot",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1959,
+    "buzzScore": 80,
+    "summary": "Two 18-year-old men have been charged with stunt driving after Ontario Provincial Police responded to public concerns around 845 p.m....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/bracebridge-teens-charged-stunt-driving-parking-lot-burnouts/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "'Slow-speed pursuit' by OPP in Gravenhurst leads to slew of charges against Bala man",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1958,
+    "buzzScore": 90,
+    "summary": "A Bala man is facing numerous charges after provincial police say officers patrolling in Gravenhurst around 1:30 a.m....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/bala-man-charges-slow-speed-pursuit-gravenhurst/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Barrie man charged after leaving Christmas crash scene with two-year-old child: police",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1957,
+    "buzzScore": 97,
+    "summary": "Police say a two-year-old child was in a vehicle with a 38-year-old man who allegedly fled the scene of a Christmas night collision in south Barrie....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-man-charged-christmas-collision-two-year-old-passenger/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Midland driver charged with stunt driving after OPP stop in Mildmay",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1956,
+    "buzzScore": 89,
+    "summary": "South Bruce OPP have charged a 29-year-old from Midland with stunt driving....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/midland-driver-charged-stunt-driving-south-bruce/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Birthday freebies in Barrie: 10 places to get free stuff on your birthday",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1955,
+    "buzzScore": 88,
+    "summary": "If you're the kind of person who celebrates their birthday for an entire week (or month), you'll be happy to know there are plenty of businesses in Barrie willing to support your cause....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/free-stuff-on-your-birthday-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-2",
+    "title": "Santa fills his sack with 3,400 pounds of donations for Innisfil Food Bank",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1938,
+    "buzzScore": 94,
+    "summary": "Annual 'Santa Walks' returned to communities throughout the town in the days leading up to Christmas, with help from volunteer firefighters...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-12-29-santa-walks-donations-2.png;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/santa-fills-his-sack-with-3400-pounds-of-donations-for-innisfil-food-bank-13177630",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "Trillium’s Top 26: Lecce says AI data centres must deliver ‘community benefits’ to operate in Ontario, but formal rules have yet to be unveiled",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1936,
+    "buzzScore": 82,
+    "summary": "Ford government still building broader framework for AI data centres as municipalities grapple with wave of proposals...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/images/stephen-lecce.png;w=960",
+    "url": "https://www.innisfiltoday.ca/the-trillium/trilliums-top-26-lecce-says-ai-data-centres-must-deliver-community-benefits-to-operate-in-ontario-but-formal-rules-have-yet-to-be-unveiled-13172975",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Storm whips B.C. coast with winds in excess of 100 km/h as another approaches",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1935,
+    "buzzScore": 92,
+    "summary": "VANCOUVER — Powerful winds, coastal flooding and avalanche risks plague parts of British Columbia, with more storms in the forecast....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c685f1595c04b48483e3816f9fe8e465d618d241e735ddf3831641ebb0417e57.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/national-news/storm-whips-bc-coast-with-winds-in-excess-of-100-kmh-as-another-approaches-13177556",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "&#39;Chill&#39; Orillia group turns annual polar plunge into first fundraiser",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1919,
+    "buzzScore": 86,
+    "summary": "'It's a huge honour to cold plunge with people and give back to the community and support men with addiction,' says Couchiching Cold Community co-founder...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/20261226newyearsplungebillybrown.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/chill-orillia-group-turns-annual-polar-plunge-into-first-fundraiser-13165078",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "‘This is going to ruin the whole street’: Minnesota St. residents argue against apartments",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1895,
+    "buzzScore": 80,
+    "summary": "Collingwood committee of adjustment approved minor variance on Dec. 17 to make way for 1.5-storey accessory building to go up behind Minnesota St. bungalow...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/development/2026-12-18minnjo-001.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/this-is-going-to-ruin-the-whole-street-minnesota-st-residents-argue-against-apartments-13177024",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "A road crash in northern Nigeria leaves at least 41 people dead and 71 injured",
     "category": "News",
     "source": "MidlandToday",
