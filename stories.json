@@ -1,13 +1,103 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "BEYOND LOCAL: Terry Fox Monument sculptor living the quiet life in Cambridge",
+    "title": "A road crash in northern Nigeria leaves at least 41 people dead and 71 injured",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 29",
     "sortOrder": 2000,
-    "buzzScore": 96,
+    "buzzScore": 83,
+    "summary": "ABUJA, Nigeria (AP) — At least 41 people have been killed and 71 injured in a road accident in northern Nigeria, authorities said Tuesday....",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "url": "https://www.midlandtoday.ca/world-news/a-road-crash-in-northern-nigeria-leaves-at-least-41-people-dead-and-71-injured-13176190",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1999,
+    "buzzScore": 95,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-10-0018-rotary-park-penetang.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13169979",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "In the news today: immigration limbo, Scott Moe on 2027, Schultz hat trick at juniors",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1998,
+    "buzzScore": 80,
+    "summary": "Here is a roundup of stories from The Canadian Press designed to bring you up to speed … With immigration surge coming, some permanent resident applicants are still in limbo The federal government plans to approve nearly 662,000 permanent r...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/55e9586ba1e470c8c074d451f371a99479b81a043ab631c3b9c61f8c23a8d743.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/in-the-news-today-immigration-limbo-scott-moe-on-2027-schultz-hat-trick-at-juniors-13176174",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Quebec community groups hope holiday volunteers will return throughout the year",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1997,
+    "buzzScore": 92,
+    "summary": "MONTREAL — From food drives and Christmas baskets to holiday dinners, community organizations in Quebec see a surge in volunteers eager to give back during the holiday season....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/0ec4c829c78f711ceaf4533a984c535d87ea5452dd61b25265efd57d16ca7464.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/quebec-community-groups-hope-holiday-volunteers-will-return-throughout-the-year-13176175",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "With immigration surge coming, some permanent resident applicants are still in limbo",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1996,
+    "buzzScore": 85,
+    "summary": "OTTAWA — The federal government is heading into 2027 with a goal of clearing much of its backlog of permanent residency applications through a handful of \"one-time\" measures aimed at granting permanent status to longtime visa holders and pr...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6acdbc3a7753f98ca3fe6da58942f111501903f63d196c3410f39fa15c4dade0.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo-13176176",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "BEYOND LOCAL: Terry Fox Monument sculptor living the quiet life in Cambridge",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1995,
+    "buzzScore": 91,
     "summary": "'It's my life, it's my dream, my living:' says Manfred Henkel on his decades as a sculptor...",
     "image": "https://www.vmcdn.ca/f/files/cambridgetoday/images/arts/20261215henkelkk4.jpg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/beyond-local-terry-fox-monument-sculptor-living-the-quiet-life-in-cambridge-13172671",
@@ -18,39 +108,201 @@
     ]
   },
   {
-    "id": "midlandtoday-1",
-    "title": "Canada &#39;deeply concerned&#39; by U.S. airstrikes on Cuba: Carney",
+    "id": "barrietoday-1",
+    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
     "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
     "timestamp": "Dec 29",
-    "sortOrder": 1999,
-    "buzzScore": 81,
-    "summary": "OTTAWA — Prime Minister Mark Carney said Monday Canada was \"deeply concerned\" by U.S. airstrikes on Cuba but did not join with leaders of many peer countries who called Washington's attack a clear violation of international law. The U.S....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ae982129652274a5b1bb9b7322426b4f0f33e57d02e5bd2c1bf672e83e7db3df.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/canada-deeply-concerned-by-us-airstrikes-on-cuba-carney-13174239",
+    "sortOrder": 1979,
+    "buzzScore": 82,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/12232026ncgoodmorningbarrie.jpeg;w=960",
+    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13170131",
     "tags": [
-      "Midland",
+      "Barrie",
       "News",
-      "MidlandToday"
+      "BarrieToday"
     ]
   },
   {
-    "id": "midlandtoday-2",
-    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "id": "barrietoday-5",
+    "title": "Canada &#39;deeply concerned&#39; by U.S. airstrikes on Cuba: Carney",
     "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
     "timestamp": "Dec 29",
-    "sortOrder": 1998,
-    "buzzScore": 85,
-    "summary": "HAVANA (AP) — The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/805b6dd5052c1791cc0492d1fcdff398b315f65493a27df31a080af22ed07cb7.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/world-news/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture-13173924",
+    "sortOrder": 1975,
+    "buzzScore": 90,
+    "summary": "OTTAWA — Prime Minister Mark Carney said Monday Canada was \"deeply concerned\" by U.S. airstrikes on Cuba but did not join with leaders of many peer countries who called Washington's attack a clear violation of international law. The U.S....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ae982129652274a5b1bb9b7322426b4f0f33e57d02e5bd2c1bf672e83e7db3df.jpg;w=960",
+    "url": "https://www.barrietoday.com/national-news/canada-deeply-concerned-by-us-airstrikes-on-cuba-carney-13174239",
     "tags": [
-      "Midland",
+      "Barrie",
       "News",
-      "MidlandToday"
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Holiday rust fades as Nikonovich and Colts battle back for a shootout point in Owen Sound",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1960,
+    "buzzScore": 86,
+    "summary": "In a game that started as if they were still on holiday break, the Barrie Colts dug in and battled back to salvage an important point against the Owen Sound Attack on Monday night at the Harry Lumley Bayshore Community Centre....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/colts-shooutout-owen-sound/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Family displaced after fire guts Alcona home",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1959,
+    "buzzScore": 83,
+    "summary": "A family has been displaced after a fire destroyed a home in Alcona....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/family-displaced-fire-guts-alcona-home/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Canada 'deeply concerned' by U.S. airstrikes on Cuba: Carney",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1958,
+    "buzzScore": 86,
+    "summary": "Prime Minister Mark Carney said Monday Canada was \"deeply concerned\" by U.S....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/canada-carney-deeply-concerned-us-airstrikes-cuba/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "U.S. strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1957,
+    "buzzScore": 90,
+    "summary": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the U.S....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/us-strikes-cuba-major-escalation-diplomatic-rupture/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Dutch court bans sales of Meta glasses",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1956,
+    "buzzScore": 97,
+    "summary": "A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/dutch-court-bans-meta-glasses/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 28",
+    "sortOrder": 1955,
+    "buzzScore": 85,
+    "summary": "The U.S....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/america-strikes-cuba/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1939,
+    "buzzScore": 95,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-12-21-good-morning-innisfil-20.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13169986",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "&#39;Home is lost&#39;: Family displaced after Alcona house fire",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1920,
+    "buzzScore": 91,
+    "summary": "Innisfil mayor says fire marshal will be called in to look at Monday's incident; town fire chief says blaze broke through attic and partially collapsed roof...",
+    "image": "https://www.vmcdn.ca/f/files/innisfiltoday/2026-12-28-kellough-fire-2.jpg;w=960",
+    "url": "https://www.orilliamatters.com/police-beat/no-injuries-reported-in-alcona-house-fire-13176128",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1918,
+    "buzzScore": 96,
+    "summary": "Here's a look at the current local weather and gas prices...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-12-21-gm-snowy-bench-at-homewood-dd.jpg;w=960",
+    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13169886",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
     ]
   },
   {
@@ -123,78 +375,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Family displaced after fire guts Alcona home",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1960,
-    "buzzScore": 92,
-    "summary": "A family has been displaced after a fire destroyed a home in Alcona....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/family-displaced-fire-guts-alcona-home/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Canada 'deeply concerned' by U.S. airstrikes on Cuba: Carney",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1959,
-    "buzzScore": 82,
-    "summary": "Prime Minister Mark Carney said Monday Canada was \"deeply concerned\" by U.S....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/canada-carney-deeply-concerned-us-airstrikes-cuba/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "U.S. strikes Cuba in a major escalation leading to a diplomatic rupture",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1958,
-    "buzzScore": 94,
-    "summary": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the U.S....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/us-strikes-cuba-major-escalation-diplomatic-rupture/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Dutch court bans sales of Meta glasses",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 28",
-    "sortOrder": 1957,
-    "buzzScore": 93,
-    "summary": "A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/dutch-court-bans-meta-glasses/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -6660,24 +6840,6 @@
     ]
   },
   {
-    "id": "midlandtoday-3",
-    "title": "Good morning, Midland! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1997,
-    "buzzScore": 86,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/midland/2026-11-18-0034-wye-marsh.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13138274",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
     "id": "midlandtoday-4",
     "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
     "category": "News",
@@ -6732,24 +6894,6 @@
     ]
   },
   {
-    "id": "barrietoday-3",
-    "title": "Good morning, Barrie! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1977,
-    "buzzScore": 96,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/barrie/20260413goodmorningbarriebirdrobin.jpg;w=960",
-    "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13143060",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrietoday-4",
     "title": "In memory of Sandra Beryl Bingham",
     "category": "News",
@@ -6786,24 +6930,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-3",
-    "title": "Good morning, Innisfil! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1937,
-    "buzzScore": 80,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-12-14-good-morning-innisfil-7.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13138326",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "orilliamatters-0",
     "title": "Highway 11 southbound closed in Gravenhurst following incident",
     "category": "News",
@@ -6833,24 +6959,6 @@
     "summary": "Years in the making, partnership aims to ease the family doctor shortage while encouraging a new generation of physicians to put down roots in north Simcoe...",
     "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/health/2026-12-16doctorsmr(1)g.png;w=960",
     "url": "https://www.orilliamatters.com/local-news/midland-teaching-clinic-family-doctors-13144419",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "orilliamatters-4",
-    "title": "Good morning, Orillia! Here&#39;s today&#39;s weather!",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 20",
-    "sortOrder": 1916,
-    "buzzScore": 89,
-    "summary": "Here's a look at the current local weather and gas prices...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/orillia/2026-12-14-gm-upper-millen-trail-after-rain-behind-poly-dd.jpg;w=960",
-    "url": "https://www.orilliamatters.com/good-morning-orillia/good-morning-orillia-heres-todays-weather-13133352",
     "tags": [
       "Orillia",
       "News",
