@@ -1,16 +1,16 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "Quite the pitch: $26M soccer stadium rolling into downtown Barrie",
+    "title": "US and Cuban diplomats spar at United Nations over airstrikes",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
-    "timestamp": "Dec 29",
+    "timestamp": "Dec 30",
     "sortOrder": 2000,
-    "buzzScore": 93,
-    "summary": "'This outdoor sports stadium ... will be the spark needed to help revitalize the west end of the downtown,' city councillor says...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/29122026soccerstadium.jpeg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/quite-the-pitch-26m-soccer-stadium-rolling-into-downtown-barrie-13179242",
+    "buzzScore": 83,
+    "summary": "UNITED NATIONS (AP) — A top Cuban diplomat on Tuesday forcefully rejected claims that his country posed a direct threat to the U.S....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8307a23d4b610fbba9dacf74a097479c5427b9a0680d592a9dd5471db25bf6c2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes-13177909",
     "tags": [
       "Midland",
       "News",
@@ -19,16 +19,16 @@
   },
   {
     "id": "midlandtoday-1",
-    "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+    "title": "Quite the pitch: $26M soccer stadium rolling into downtown Barrie",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 29",
     "sortOrder": 1999,
-    "buzzScore": 96,
-    "summary": "UNITED NATIONS (AP) — A top Cuban diplomat on Tuesday forcefully rejected claims that his country posed a direct threat to the U.S....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/8307a23d4b610fbba9dacf74a097479c5427b9a0680d592a9dd5471db25bf6c2.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/world-news/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes-13177909",
+    "buzzScore": 81,
+    "summary": "'This outdoor sports stadium ... will be the spark needed to help revitalize the west end of the downtown,' city councillor says...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/29122026soccerstadium.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/quite-the-pitch-26m-soccer-stadium-rolling-into-downtown-barrie-13179242",
     "tags": [
       "Midland",
       "News",
@@ -43,7 +43,7 @@
     "location": "Midland, ON",
     "timestamp": "Dec 29",
     "sortOrder": 1998,
-    "buzzScore": 81,
+    "buzzScore": 91,
     "summary": "The three-year pilot would prioritize Mushkegowuk communities while offering its specialized survey technology to First Nations elsewhere in Ontario and across Canada...",
     "image": "https://www.vmcdn.ca/f/files/timminstoday/2026-12-18-mushkegowuk-council-drone.jpg;w=960",
     "url": "https://www.midlandtoday.ca/local-news/chiefs-back-drone-radar-service-for-residential-school-searches-13177326",
@@ -61,7 +61,7 @@
     "location": "Midland, ON",
     "timestamp": "Dec 29",
     "sortOrder": 1997,
-    "buzzScore": 92,
+    "buzzScore": 95,
     "summary": "VANCOUVER — Court documents defending the B.C....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/46d8986b92a5e4135fd5c3b9017ef0ae8a3478e377f7a523ba2b3ef4376d1be7.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/new-details-on-bc-student-loan-freeze-revealed-in-court-documents-13177196",
@@ -79,7 +79,7 @@
     "location": "Midland, ON",
     "timestamp": "Dec 29",
     "sortOrder": 1996,
-    "buzzScore": 88,
+    "buzzScore": 90,
     "summary": "Orillia OPP says the 36-year-old woman is known to frequent the Sudbury area...",
     "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/police/missing-person/2026-12-29-missing-orillia-woman.png;w=960",
     "url": "https://www.midlandtoday.ca/police-beat/opp-seek-help-locating-woman-last-seen-in-orillia-on-dec-23-13179231",
@@ -97,7 +97,7 @@
     "location": "Midland, ON",
     "timestamp": "Dec 29",
     "sortOrder": 1995,
-    "buzzScore": 93,
+    "buzzScore": 86,
     "summary": "VANCOUVER — Powerful winds, coastal flooding and avalanche risks plague parts of British Columbia, with more storms in the forecast....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/c685f1595c04b48483e3816f9fe8e465d618d241e735ddf3831641ebb0417e57.jpg;w=960",
     "url": "https://www.midlandtoday.ca/national-news/storm-whips-bc-coast-with-winds-in-excess-of-100-kmh-as-another-approaches-13177556",
@@ -108,14 +108,14 @@
     ]
   },
   {
-    "id": "barrietoday-0",
+    "id": "barrietoday-1",
     "title": "No snow? No problem! Local ski hills are hopping",
     "category": "News",
     "source": "BarrieToday",
     "location": "Barrie, ON",
     "timestamp": "Dec 30",
-    "sortOrder": 1980,
-    "buzzScore": 86,
+    "sortOrder": 1979,
+    "buzzScore": 89,
     "summary": "'It’s like going from one world to another,' says skier of lack of snow everywhere but on the Oro-Medonte ski hill...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/pxl_20261229_154700773.jpg;w=960",
     "url": "https://www.barrietoday.com/local-news/no-snow-no-problem-local-ski-hills-are-hopping-13178525",
@@ -133,7 +133,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 29",
     "sortOrder": 1978,
-    "buzzScore": 84,
+    "buzzScore": 91,
     "summary": "'The tenant has failed to pay rent and other amounts due under the lease,' says sign posted at McFinn’s Traditional Irish Pub...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/pxl_20261229_144002234.jpg;w=960",
     "url": "https://www.barrietoday.com/local-news/citing-unpaid-rent-lease-of-downtown-barrie-restaurant-teminated-13177841",
@@ -151,7 +151,7 @@
     "location": "Barrie, ON",
     "timestamp": "Dec 29",
     "sortOrder": 1976,
-    "buzzScore": 86,
+    "buzzScore": 83,
     "summary": "Proposed increase would add 24 neighbourhood officers, seven retail theft officers and eight civilian community support officers, alongside specialized investigators...",
     "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/police/yrp-district-one2.jpeg;w=960",
     "url": "https://www.barrietoday.com/local-news/york-regional-police-seeks-75-new-positions-102-budget-hike-13179146",
@@ -163,13 +163,49 @@
   },
   {
     "id": "barrie-360-0",
+    "title": "Nurse fatally stabbed at Ottawa mental health hospital, one person in custody",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1960,
+    "buzzScore": 94,
+    "summary": "A staff member was fatally stabbed at the Royal Ottawa Mental Health Centre on Tuesday and police say one person is in custody as they continue to investigate....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ottawa-nurse-fatally-stabbed-royal-ottawa-hospital/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "SIU investigating sexual assault allegation involving Barrie police",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1959,
+    "buzzScore": 91,
+    "summary": "Ontario's Special Investigations Unit (SIU) has opened an investigation into a sexual assault allegation involving the Barrie Police Service....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/siu-investigating-sexual-assault-allegation-barrie-police/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
     "title": "Blue Mountain launches ski/snowboard season New Year's Day for select guests",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 29",
-    "sortOrder": 1960,
-    "buzzScore": 83,
+    "sortOrder": 1958,
+    "buzzScore": 90,
     "summary": "Blue Mountain Resort will launch the ski and snowboard season on Friday, New Year's Day....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/blue-mountain-ski-season-opens-new-years-day/",
@@ -180,14 +216,14 @@
     ]
   },
   {
-    "id": "barrie-360-1",
+    "id": "barrie-360-3",
     "title": "City of Barrie invites residents to try recreation for free in January",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 29",
-    "sortOrder": 1959,
-    "buzzScore": 96,
+    "sortOrder": 1957,
+    "buzzScore": 86,
     "summary": "Start the new year with free fitness!...",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/barrie-free-recreation-fitness-january-2027/",
@@ -198,14 +234,14 @@
     ]
   },
   {
-    "id": "barrie-360-2",
+    "id": "barrie-360-4",
     "title": "(Update) Family displaced after fire guts Alcona home",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 29",
-    "sortOrder": 1958,
-    "buzzScore": 94,
+    "sortOrder": 1956,
+    "buzzScore": 86,
     "summary": "Innisfil's fire chief says a blaze that gutted a Kellough Street home in Alcona on Monday afternoon started on the back deck, but Brent Thomas tells Barrie 360 that the extent of the damage makes a cause hard to determine....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/family-displaced-fire-guts-alcona-home/",
@@ -216,14 +252,14 @@
     ]
   },
   {
-    "id": "barrie-360-3",
+    "id": "barrie-360-5",
     "title": "Bracebridge man charged with stunt driving after vehicle spotted sparking on Highway 11",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 29",
-    "sortOrder": 1957,
-    "buzzScore": 95,
+    "sortOrder": 1955,
+    "buzzScore": 88,
     "summary": "Ontario Provincial Police have charged a 20-year-old Bracebridge man after they responded to reports of a vehicle travelling at a \"very high rate of speed\" on Highway 11 South in Gravenhurst shortly before midnight on Monday....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/bracebridge-man-charged-stunt-driving-highway-11-gravenhurst/",
@@ -231,6 +267,132 @@
       "Barrie",
       "Community",
       "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Lack of snow doesn&#39;t mean you should skip winter tires, expert says",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1939,
+    "buzzScore": 81,
+    "summary": "While this winter is predicted to be milder, thanks to a record-breaking El Nino, the recommendation to put on winter tires once temperatures drop to 7 C or below still stands...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9694e0bf3c163d7c4728b61c3bf317f358ef741cf226266a31872b9a30b1f010.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/lack-of-snow-doesnt-mean-you-should-skip-winter-tires-expert-says-13176514",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "Alcona house fire &#39;does not appear to be suspicious&#39;: South Simcoe police",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1937,
+    "buzzScore": 92,
+    "summary": "No one was home at the time of the Monday afternoon blaze, which broke through the attic and partially collapsed the roof...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-03-06-good-morning-innisfil-9.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/police-beat/alcona-house-fire-does-not-appear-to-be-suspicious-south-simcoe-police-13179195",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "Blood donors &#39;urgently&#39; needed amid cybersecurity incident",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1935,
+    "buzzScore": 86,
+    "summary": "Donor centres and mobile events remain open, but Canadian Blood Services says booking disruption has made it harder to plan collections...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/blood-donor-adobestock_201346429.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/blood-donors-urgently-needed-amid-cybersecurity-incident-13175696",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Downchild founder Donnie Walsh leaves an enduring blues legacy",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1916,
+    "buzzScore": 83,
+    "summary": "Comedian Dan Aykroyd once credited Downchild as the inspiration for him and John Belushi to create the Blues Brothers...",
+    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/2022-donnie-walsh-downchild-blues-band.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/downchild-founder-donnie-walsh-leaves-an-enduring-blues-legacy-13177737",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "What the flock? Porch goose craze takes flight in Simcoe County",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1897,
+    "buzzScore": 81,
+    "summary": "“I didn't realize how popular and crazy they are and now I have a little obsession with them and I am kind of hooked,\" says Midhurst woman after purchasing her first Porch Goose earlier this year...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12242026ncporchgoose2.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/what-the-flock-porch-goose-craze-takes-flight-in-simcoe-county-13174771",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dies at 79",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1896,
+    "buzzScore": 89,
+    "summary": "Donnie Walsh, the co-founder and longtime leader of the Downchild Blues Band, has died at 79, his publicist says. Walsh died peacefully on Saturday in Peterborough, Ont....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a4b95a7cdfe4f62bb6e9017c869e8267e3342d557ae305c8e1e1b8bbdf5c7e1b.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/national-news/donnie-walsh-downchild-co-founder-who-inspired-the-blues-brothers-dies-at-79-13174009",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "Ex-Trudeau adviser says Canada should review defence ties with U.S. Southern Command",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1895,
+    "buzzScore": 85,
+    "summary": "OTTAWA — A former top foreign policy adviser to Justin Trudeau says Prime Minister Mark Carney's government should review its military co-operation with U.S. Southern Command after President Donald Trump's airstrikes on Cuba....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e25ebf5d9d0b0f54ddbc3b2e8a2a5fa59f4705c17ffa0c67b968be5596000317.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/national-news/ex-trudeau-adviser-says-canada-should-review-defence-ties-with-us-southern-command-13178603",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -267,132 +429,6 @@
       "Barrie",
       "Community",
       "Barrie 360"
-    ]
-  },
-  {
-    "id": "innisfiltoday-0",
-    "title": "Lack of snow doesn&#39;t mean you should skip winter tires, expert says",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1940,
-    "buzzScore": 87,
-    "summary": "While this winter is predicted to be milder, thanks to a record-breaking El Nino, the recommendation to put on winter tires once temperatures drop to 7 C or below still stands...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9694e0bf3c163d7c4728b61c3bf317f358ef741cf226266a31872b9a30b1f010.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/lack-of-snow-doesnt-mean-you-should-skip-winter-tires-expert-says-13176514",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-3",
-    "title": "Alcona house fire &#39;does not appear to be suspicious&#39;: South Simcoe police",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1937,
-    "buzzScore": 88,
-    "summary": "No one was home at the time of the Monday afternoon blaze, which broke through the attic and partially collapsed the roof...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/innisfil/2026-03-06-good-morning-innisfil-9.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/police-beat/alcona-house-fire-does-not-appear-to-be-suspicious-south-simcoe-police-13179195",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-5",
-    "title": "Blood donors &#39;urgently&#39; needed amid cybersecurity incident",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1935,
-    "buzzScore": 90,
-    "summary": "Donor centres and mobile events remain open, but Canadian Blood Services says booking disruption has made it harder to plan collections...",
-    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/blood-donor-adobestock_201346429.jpeg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/blood-donors-urgently-needed-amid-cybersecurity-incident-13175696",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-4",
-    "title": "Downchild founder Donnie Walsh leaves an enduring blues legacy",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1916,
-    "buzzScore": 86,
-    "summary": "Comedian Dan Aykroyd once credited Downchild as the inspiration for him and John Belushi to create the Blues Brothers...",
-    "image": "https://www.vmcdn.ca/f/files/baytoday/images/people/2022-donnie-walsh-downchild-blues-band.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/downchild-founder-donnie-walsh-leaves-an-enduring-blues-legacy-13177737",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-3",
-    "title": "What the flock? Porch goose craze takes flight in Simcoe County",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1897,
-    "buzzScore": 94,
-    "summary": "“I didn't realize how popular and crazy they are and now I have a little obsession with them and I am kind of hooked,\" says Midhurst woman after purchasing her first Porch Goose earlier this year...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/12242026ncporchgoose2.jpeg;w=960",
-    "url": "https://www.collingwoodtoday.ca/local-news/what-the-flock-porch-goose-craze-takes-flight-in-simcoe-county-13174771",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-4",
-    "title": "Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dies at 79",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1896,
-    "buzzScore": 92,
-    "summary": "Donnie Walsh, the co-founder and longtime leader of the Downchild Blues Band, has died at 79, his publicist says. Walsh died peacefully on Saturday in Peterborough, Ont....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/a4b95a7cdfe4f62bb6e9017c869e8267e3342d557ae305c8e1e1b8bbdf5c7e1b.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/national-news/donnie-walsh-downchild-co-founder-who-inspired-the-blues-brothers-dies-at-79-13174009",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-5",
-    "title": "Ex-Trudeau adviser says Canada should review defence ties with U.S. Southern Command",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1895,
-    "buzzScore": 92,
-    "summary": "OTTAWA — A former top foreign policy adviser to Justin Trudeau says Prime Minister Mark Carney's government should review its military co-operation with U.S. Southern Command after President Donald Trump's airstrikes on Cuba....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/e25ebf5d9d0b0f54ddbc3b2e8a2a5fa59f4705c17ffa0c67b968be5596000317.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/national-news/ex-trudeau-adviser-says-canada-should-review-defence-ties-with-us-southern-command-13178603",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
