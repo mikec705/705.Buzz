@@ -1,6 +1,348 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Alleged hacker with local ties indicted in U.S. in elaborate computer hacking scheme",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 2000,
+    "buzzScore": 93,
+    "summary": "Operating from a computer associated with an IP address linked to his mom's home, he is accused of 'secretly mining cryptocurrency for financial gain'...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/img_5063.jpeg;w=960",
+    "url": "https://www.midlandtoday.ca/court/alleged-hacker-with-local-ties-indicted-in-us-in-elaborate-computer-hacking-scheme-13180301",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1999,
+    "buzzScore": 81,
+    "summary": "KYIV, Ukraine (AP) — Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, officials said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasef...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/72365e54942455c7d0a36a38043b7fbfbe901f488e674c340d75d5478d3ad03c.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/russia-and-ukraine-swap-more-prisoners-despite-mutual-attacks-and-before-brief-ceasefire-begins-13179988",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "BERTRAM, Lois Ruth",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1998,
+    "buzzScore": 95,
+    "summary": "Longtime Elmvale resident and Community supporter through the Flos Agricultural Society, Elmvale Figure Skating Club, Centre Flos Women’s Institute, Simcoe County Quilters Guild, 4H, St. John’s United Church, and a friend to all...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/announcements/obituaries/20261230-lois-bertram.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/obituaries/bertram-lois-ruth-13180859",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Liberal MP Bardish Chagger tables petition to end aid to Ukraine and probe corruption",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1997,
+    "buzzScore": 94,
+    "summary": "OTTAWA — A Liberal MP has tabled a petition that calls on Canada to stop all financial and military support for Ukraine and to audit billions of dollars in aid over corruption claims....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ce433a455314b2bf6550962eef98a719144873a335ee7b735fe5b8ced4bd9ace.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/liberal-mp-bardish-chagger-tables-petition-to-end-aid-to-ukraine-and-probe-corruption-13180837",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Renting out a Severn property? New rules kick in Jan. 1",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1996,
+    "buzzScore": 93,
+    "summary": "'The licensing program will help make sure short-term-rental operators understand their responsibilities and renters know the rules that apply,' says mayor...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/severn-township/2026-12-29-severn-str-licensing-program.png;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/renting-out-a-severn-property-new-rules-kick-in-jan-1-13177255",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Canada imports most of its lettuce. Hands-free farms are changing that",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1995,
+    "buzzScore": 92,
+    "summary": "Most of Canada’s lettuce travels for up to two weeks. Automated greenhouses can get it to plates within 48 hours...",
+    "image": "https://www.vmcdn.ca/f/files/closerlook/343_begiant_havengreens_202.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/canada-imports-most-of-its-lettuce-hands-free-farms-are-changing-that-13179678",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Driver and passenger get criminal charges after OPP pull over vehicle",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1977,
+    "buzzScore": 94,
+    "summary": "A Grey Highlands resident is accused of violating release conditions, and an Erin resident faces impaired driving charges...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/22060326-opp3.jpg;w=960",
+    "url": "https://www.barrietoday.com/police-beat/driver-and-passenger-get-criminal-charges-after-opp-pull-over-vehicle-13180344",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-5",
+    "title": "Trillium’s Top 26: ‘Could’ve been catastrophic’: Metrolinx construction near-misses prompt safety questions",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1975,
+    "buzzScore": 80,
+    "summary": "Workers nearly crushed by massive loads, struck underground power lines: leaked reports...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/mx-safety-incidents-feature-1.png;w=960",
+    "url": "https://www.barrietoday.com/the-trillium/trilliums-top-26-couldve-been-catastrophic-metrolinx-construction-near-misses-prompt-safety-questions-13172989",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "New Year's Eve: What's open and closed, celebrations",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1960,
+    "buzzScore": 95,
+    "summary": "Plan Ahead...",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/new-years-eve-simcoe-county/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Barrie police confirm SIU investigation after family dispute",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1959,
+    "buzzScore": 83,
+    "summary": "The Special Investigations Unit (SIU) has invoked its mandate and is investigating an incident involving a 28-year-old man in Barrie's south end on Christmas Eve....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/siu-investigating-christmas-eve-incident-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Medications didn't help a Barrie woman's depression. Magnetic stimulation of her brain finally did",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1958,
+    "buzzScore": 90,
+    "summary": "About once a year, Shelley Roberts spends a few days looking out the window at Toronto's Centre for Addiction and Mental Health as a technician holds a magnetic coil up to her head....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-depression-magnetic-stimulation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Nurse fatally stabbed at Ottawa mental health hospital, one person in custody",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1957,
+    "buzzScore": 81,
+    "summary": "A staff member was fatally stabbed at the Royal Ottawa Mental Health Centre on Tuesday and police say one person is in custody as they continue to investigate....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ottawa-nurse-fatally-stabbed-royal-ottawa-hospital/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "SIU investigating sexual assault allegation involving Barrie police",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1956,
+    "buzzScore": 90,
+    "summary": "Ontario's Special Investigations Unit (SIU) has opened an investigation into a sexual assault allegation involving the Barrie Police Service....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/siu-investigating-sexual-assault-allegation-barrie-police/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "Blue Mountain launches ski/snowboard season New Year's Day for select guests",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 29",
+    "sortOrder": 1955,
+    "buzzScore": 81,
+    "summary": "Blue Mountain Resort will launch the ski and snowboard season on Friday, New Year's Day....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/blue-mountain-ski-season-opens-new-years-day/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "From sandworms to Angry Birds: Here&#39;s your holiday movie guide",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1939,
+    "buzzScore": 82,
+    "summary": "With so many new movies now playing in cinemas, our movie critic is here to help you choose what to see this season...",
+    "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/holidaymovies2026.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/from-sandworms-to-angry-birds-heres-your-holiday-movie-guide-13178427",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "Worthy nominees sought for Orillia Sports Hall of Fame",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1920,
+    "buzzScore": 91,
+    "summary": "'One of our primary mandates is to recognize those from our past who have helped put this city on the map,' says official who welcomes nominations...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/traceyzwiers-5-9-26-1.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/worthy-nominees-sought-for-orillia-sports-hall-of-fame-13172489",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "BOWMAN, Barbara",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1917,
+    "buzzScore": 88,
+    "summary": "In Loving Memory of Barbara Bowman It is with great sadness that we announce the passing of our beloved Barbara. Barb was known to many for her warmth, outgoing nature, and her deep compassion for those around her....",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/announcements/obituaries/20261230barb-bowman.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/obituaries/bowman-barbara-13180622",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "11 Sports and Social Club urges Orillia to get active in 2027",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1916,
+    "buzzScore": 84,
+    "summary": "New 10-week co-ed dodgeball league for adults will run Saturdays, while the club is also offering beginner pickleball instruction throughout January...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/sports/11-pickleball-group.png;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/11-sports-and-social-club-urges-orillia-to-get-active-in-2027-13176796",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-2",
+    "title": "Blue plans limited opening on New Year&#39;s Day",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1898,
+    "buzzScore": 97,
+    "summary": "Starting Jan. 1, passholders, beginners and guests will get access to the slopes...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/bluemountainresort-firstchair.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/blue-plans-limited-opening-on-new-years-day-13180321",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "US and Cuban diplomats spar at United Nations over airstrikes",
     "category": "News",
     "source": "MidlandToday",
@@ -159,60 +501,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "Nurse fatally stabbed at Ottawa mental health hospital, one person in custody",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1960,
-    "buzzScore": 94,
-    "summary": "A staff member was fatally stabbed at the Royal Ottawa Mental Health Centre on Tuesday and police say one person is in custody as they continue to investigate....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ottawa-nurse-fatally-stabbed-royal-ottawa-hospital/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "SIU investigating sexual assault allegation involving Barrie police",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1959,
-    "buzzScore": 91,
-    "summary": "Ontario's Special Investigations Unit (SIU) has opened an investigation into a sexual assault allegation involving the Barrie Police Service....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/siu-investigating-sexual-assault-allegation-barrie-police/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Blue Mountain launches ski/snowboard season New Year's Day for select guests",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 29",
-    "sortOrder": 1958,
-    "buzzScore": 90,
-    "summary": "Blue Mountain Resort will launch the ski and snowboard season on Friday, New Year's Day....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/blue-mountain-ski-season-opens-new-years-day/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
