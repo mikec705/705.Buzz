@@ -1,12 +1,84 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "New Mexico report faults &#39;societal failures&#39; for not investigating abuse at Epstein’s Zorro Ranch",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 31",
+    "sortOrder": 2000,
+    "buzzScore": 86,
+    "summary": "ALBUQUERQUE, N.M....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2375714a09ca1f6f5b2396e9a8ef155c65c1d5ace06f8e5950821e897590a702.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/new-mexico-report-faults-societal-failures-for-not-investigating-abuse-at-epsteins-zorro-ranch-13183085",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Group backs B.C.&#39;s new terms to prevent student loan fraud at private institutions",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 31",
+    "sortOrder": 1999,
+    "buzzScore": 89,
+    "summary": "The group that speaks for British Columbia’s private post-secondary institutions is backing provincial changes to weed out fraud in the student loan system, though it says there are some kinks to work out....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/581708eee804cbd8fff4a6482693e11eeaabddcf7ade292a5fbe416f841cccb3.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/group-backs-bcs-new-terms-to-prevent-student-loan-fraud-at-private-institutions-13181433",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Liberal MP tables constituent&#39;s petition to end aid to Ukraine, probe corruption",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 31",
+    "sortOrder": 1998,
+    "buzzScore": 88,
+    "summary": "OTTAWA — A Liberal MP has tabled a constituent's petition that calls on Canada to stop all financial and military support for Ukraine and to audit billions of dollars in aid over corruption claims....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/ce433a455314b2bf6550962eef98a719144873a335ee7b735fe5b8ced4bd9ace.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/liberal-mp-tables-constituents-petition-to-end-aid-to-ukraine-probe-corruption-13180837",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "&#39;Fortunate to represent Canada&#39;: Midland&#39;s Adam Dixon retires from national para hockey team",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1997,
+    "buzzScore": 82,
+    "summary": "Hockey Canada to recognize Dixon prior to New Year's Eve game at world junior championships...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/clp/20260225_paralympic_adam_dixon(1).png;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/fortunate-to-represent-canada-midlands-adam-dixon-retires-from-national-para-hockey-team-13181960",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
     "title": "Groups demand action on workplace violence after nurse killed at Ottawa hospital",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 30",
-    "sortOrder": 2000,
+    "sortOrder": 1996,
     "buzzScore": 83,
     "summary": "Nursing associations have demanded action against workplace violence after a nurse was fatally stabbed at an Ottawa mental health hospital, in a case the police chief said highlights the risks health-care professionals face on the job....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9b79f16ba824dc29bba65890f3166ba2b61fd45eabaecad5667f9beee2035132.jpg;w=960",
@@ -15,6 +87,312 @@
       "Midland",
       "News",
       "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Rising respiratory illness prompts stricter masking rules at OSMH",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1995,
+    "buzzScore": 86,
+    "summary": "Patients, visitors and hospital team members must wear surgical masks in patient rooms and treatment areas, officials say...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20240307-osmh-dh2.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/rising-respiratory-illness-prompts-stricter-masking-rules-at-osmh-13183036",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-3",
+    "title": "Local families with Cuban ties divided over U.S. bombing",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 31",
+    "sortOrder": 1977,
+    "buzzScore": 88,
+    "summary": "'Canadians in general do not want to see Cuba attacked and believe Cuba has a right to sovereignty,' says Orillia woman who organized rally in Toronto...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/military/20261230bethzyandpedroescalonahavana.jpeg;w=960",
+    "url": "https://www.barrietoday.com/local-news/local-families-with-cuban-ties-divided-over-us-bombing-13182130",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-4",
+    "title": "17-year-old charged with impaired driving after crash on Highway 26",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1976,
+    "buzzScore": 95,
+    "summary": "Four drivers arrested and charged over the last two weeks...",
+    "image": "https://www.vmcdn.ca/f/files/shared/police/22060326-opp.jpg;w=960",
+    "url": "https://www.barrietoday.com/police-beat/17-year-old-charged-with-impaired-driving-after-crash-on-highway-26-13182142",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Barrie swimmer preparing for 18th annual New Year's Day polar plunge",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1960,
+    "buzzScore": 96,
+    "summary": "A Barrie swimmer is getting ready to welcome the new year with a tradition that has grown into a sizeable community event, while collecting food and donations for the local food bank....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-new-years-day-polar-bear-plunge-18th-year/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "'Where are the parents?' Doug Ford asks after Boxing Day fights at Square One mall",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1959,
+    "buzzScore": 80,
+    "summary": "Ontario Premier Doug Ford is pointing the finger at parents after a series of Boxing Day disturbances involving more than 200 youths at a Mississauga, Ont., mall....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/doug-ford-parents-boxing-day-youth-fights-square-one/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "(Update) Groups demand action on workplace violence after nurse killed at Ottawa hospital",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1958,
+    "buzzScore": 96,
+    "summary": "Nursing associations have demanded action against workplace violence after a nurse was fatally stabbed at an Ottawa mental health hospital, in a case the police chief said highlights the risks health-care professionals face on the job....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/nurse-killed-ottawa-hospital-workplace-violence/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Increased masking requirements in place at Orillia hospital",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1957,
+    "buzzScore": 81,
+    "summary": "In an effort to curb the spread of rising respiratory illness, Orillia Soldiers’ Memorial Hospital (OSMH) is stepping up masking requirements for patients, visitors and OSMH team members....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/orillia-hospital-increases-masking-requirements-respiratory-illness/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Midland's Adam Dixon retires from Para hockey after Canadian-record 277 international games",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1956,
+    "buzzScore": 87,
+    "summary": "Adam Dixon has announced his retirement from international Para hockey after a 20-year career that saw him set a Canadian record for international games played....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/midland-adam-dixon-retires-para-hockey-277-international-games/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "(Video) Barrie woman charged after stolen vehicle twice flees police",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1955,
+    "buzzScore": 96,
+    "summary": "Barrie police have charged a woman after a driver in a stolen vehicle twice fled officers on Saturday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-woman-charged-stolen-vehicle-flees-police/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-3",
+    "title": "Focus on healthy habits, not the scale, kinesiology professor says",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 31",
+    "sortOrder": 1937,
+    "buzzScore": 84,
+    "summary": "Rest and recovery can help resolutions stick in 2027...",
+    "image": "https://www.vmcdn.ca/f/files/stratfordtoday/images/events/fireworks.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/focus-on-healthy-habits-not-the-scale-kinesiology-professor-says-13176502",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "COLUMN: Why &#39;wing it&#39; may be the best 2027 motto",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1935,
+    "buzzScore": 90,
+    "summary": "With Christmas barely over, reporter Nikki Cole is resisting the annual pressure to self-improve and choosing family time, television and a gentler start to 2027...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/stock-images/12272026newyearsresolutionsstock.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/column-why-wing-it-may-be-the-best-2027-motto-13177780",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-3",
+    "title": "Provincial ban on cosmetic pet procedures takes effect Friday",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 31",
+    "sortOrder": 1917,
+    "buzzScore": 97,
+    "summary": "'Our work is not done,' veterinary association official says, adding group encouraged by canine ear cropping and devocalization, feline declawing ban...",
+    "image": "https://www.vmcdn.ca/f/files/midlandtoday/images/animals/20240628_102a751.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/provincial-ban-on-cosmetic-pet-procedures-takes-effect-friday-13181793",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-4",
+    "title": "Local veteran&#39;s unity flag gains support at city hall",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1916,
+    "buzzScore": 81,
+    "summary": "'There’s no single, unifying symbol that a veteran could wear in public that would identify himself or herself as such to the public at large. I think this is a deficiency that needed rectifying,' says RCAF veteran...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/29122026penshot.png;w=960",
+    "url": "https://www.orilliamatters.com/local-news/local-veterans-unity-flag-gains-support-at-city-hall-13182002",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "REVIEW: The Debut tops a crowded Christmas movie season",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1915,
+    "buzzScore": 90,
+    "summary": "Our critic reviews six holiday releases, ranging from the spectacular Dune: Part Three to the disappointing and joke-starved Angry Birds Movie 3...",
+    "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/holidaymovies2026.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/review-the-debut-tops-a-crowded-christmas-movie-season-13178289",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-3",
+    "title": "Alleged hacker with local ties indicted in U.S. in elaborate computer hacking scheme",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1897,
+    "buzzScore": 96,
+    "summary": "Operating from a computer associated with an IP address linked to his mom's home, he is accused of 'secretly mining cryptocurrency for financial gain'...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/img_5063.jpeg;w=960",
+    "url": "https://www.collingwoodtoday.ca/court/alleged-hacker-with-local-ties-indicted-in-us-in-elaborate-computer-hacking-scheme-13182722",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-4",
+    "title": "JACKSON, David Anthony",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1896,
+    "buzzScore": 95,
+    "summary": "Passed away peacefully on Sunday December 27, 2026 at Campbell House Hospice, Collingwood at the age of 82. Dave of Wasaga Beach, beloved husband of the late Carol (2013)...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/announcements/obituaries/20261230-david-jackson.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/obituaries/jackson-david-anthony-13183125",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "COSE, Emerson Wayne",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 30",
+    "sortOrder": 1895,
+    "buzzScore": 83,
+    "summary": "The family of Wayne are heartbroken to announce the sudden and unexpected passing on Wednesday December 23rd at the General & Marine Hospital, Collingwood at the age of 82...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/announcements/obituaries/20261230-emerson-cose.png;w=960",
+    "url": "https://www.collingwoodtoday.ca/obituaries/cose-emerson-wayne-13183111",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -29,24 +407,6 @@
     "summary": "ALBUQUERQUE, N.M....",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/2375714a09ca1f6f5b2396e9a8ef155c65c1d5ace06f8e5950821e897590a702.jpg;w=960",
     "url": "https://www.midlandtoday.ca/world-news/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says-13183085",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-2",
-    "title": "Rising respiratory illness prompts stricter masking rules at OSMH",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1998,
-    "buzzScore": 96,
-    "summary": "Patients, visitors and hospital team members must wear surgical masks in patient rooms and treatment areas, officials say...",
-    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/health/20240307-osmh-dh2.JPG;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/rising-respiratory-illness-prompts-stricter-masking-rules-at-osmh-13183036",
     "tags": [
       "Midland",
       "News",
@@ -108,24 +468,6 @@
     ]
   },
   {
-    "id": "barrietoday-1",
-    "title": "COSE, Emerson Wayne",
-    "category": "News",
-    "source": "BarrieToday",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1979,
-    "buzzScore": 83,
-    "summary": "The family of Wayne are heartbroken to announce the sudden and unexpected passing on Wednesday December 23rd at the General & Marine Hospital, Collingwood at the age of 82...",
-    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/announcements/obituaries/20261230-emerson-cose.png;w=960",
-    "url": "https://www.barrietoday.com/obituaries/cose-emerson-wayne-13183111",
-    "tags": [
-      "Barrie",
-      "News",
-      "BarrieToday"
-    ]
-  },
-  {
     "id": "barrietoday-3",
     "title": "Blue Mountain plans limited opening on New Year&#39;s Day",
     "category": "News",
@@ -141,96 +483,6 @@
       "Barrie",
       "News",
       "BarrieToday"
-    ]
-  },
-  {
-    "id": "barrie-360-0",
-    "title": "'Where are the parents?' Doug Ford asks after Boxing Day fights at Square One mall",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1960,
-    "buzzScore": 83,
-    "summary": "Ontario Premier Doug Ford is pointing the finger at parents after a series of Boxing Day disturbances involving more than 200 youths at a Mississauga, Ont., mall....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/doug-ford-parents-boxing-day-youth-fights-square-one/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "(Update) Groups demand action on workplace violence after nurse killed at Ottawa hospital",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1959,
-    "buzzScore": 97,
-    "summary": "Nursing associations have demanded action against workplace violence after a nurse was fatally stabbed at an Ottawa mental health hospital, in a case the police chief said highlights the risks health-care professionals face on the job....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/nurse-killed-ottawa-hospital-workplace-violence/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Increased masking requirements in place at Orillia hospital",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1958,
-    "buzzScore": 97,
-    "summary": "In an effort to curb the spread of rising respiratory illness, Orillia Soldiers’ Memorial Hospital (OSMH) is stepping up masking requirements for patients, visitors and OSMH team members....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/orillia-hospital-increases-masking-requirements-respiratory-illness/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Midland's Adam Dixon retires from Para hockey after Canadian-record 277 international games",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1957,
-    "buzzScore": 93,
-    "summary": "Adam Dixon has announced his retirement from international Para hockey after a 20-year career that saw him set a Canadian record for international games played....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/midland-adam-dixon-retires-para-hockey-277-international-games/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "(Video) Barrie woman charged after stolen vehicle twice flees police",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1956,
-    "buzzScore": 96,
-    "summary": "Barrie police have charged a woman after a driver in a stolen vehicle twice fled officers on Saturday....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/barrie-woman-charged-stolen-vehicle-flees-police/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
     ]
   },
   {
@@ -252,24 +504,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-1",
-    "title": "COLUMN: Why &#39;wing it&#39; may be the best 2027 motto",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1939,
-    "buzzScore": 94,
-    "summary": "With Christmas barely over, reporter Nikki Cole is resisting the annual pressure to self-improve and choosing family time, television and a gentler start to 2027...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/stock-images/12272026newyearsresolutionsstock.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/column-why-wing-it-may-be-the-best-2027-motto-13177780",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-5",
     "title": "Trillium’s Top 26: Some experts say government&#39;s food security strategy leaves them wanting more",
     "category": "News",
@@ -288,24 +522,6 @@
     ]
   },
   {
-    "id": "orilliamatters-0",
-    "title": "REVIEW: The Debut tops a crowded Christmas movie season",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1920,
-    "buzzScore": 89,
-    "summary": "Our critic reviews six holiday releases, ranging from the spectacular Dune: Part Three to the disappointing and joke-starved Angry Birds Movie 3...",
-    "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/holidaymovies2026.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-news/review-the-debut-tops-a-crowded-christmas-movie-season-13178289",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
     "id": "orilliamatters-4",
     "title": "SLOCUM, Elizabeth (Betty)",
     "category": "News",
@@ -321,42 +537,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-0",
-    "title": "Alleged hacker with local ties indicted in U.S. in elaborate computer hacking scheme",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1900,
-    "buzzScore": 82,
-    "summary": "Operating from a computer associated with an IP address linked to his mom's home, he is accused of 'secretly mining cryptocurrency for financial gain'...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/img_5063.jpeg;w=960",
-    "url": "https://www.collingwoodtoday.ca/court/alleged-hacker-with-local-ties-indicted-in-us-in-elaborate-computer-hacking-scheme-13182722",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-1",
-    "title": "JACKSON, David Anthony",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 30",
-    "sortOrder": 1899,
-    "buzzScore": 82,
-    "summary": "Passed away peacefully on Sunday December 27, 2026 at Campbell House Hospice, Collingwood at the age of 82. Dave of Wasaga Beach, beloved husband of the late Carol (2013)...",
-    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/announcements/obituaries/20261230-david-jackson.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/obituaries/jackson-david-anthony-13183125",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
