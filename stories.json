@@ -1,6 +1,330 @@
 [
   {
     "id": "midlandtoday-0",
+    "title": "Developer sues couple for breaching contract on $900K home purchase",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 2000,
+    "buzzScore": 91,
+    "summary": "River Mill Communities is seeking more than $1 million in losses, including an accruing 18 per cent interest charge detailed in purchase agreement...",
+    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/cambridge/20221101goodmorningdc09.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/developer-sues-couple-for-breaching-contract-on-900k-home-purchase-13186344",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-1",
+    "title": "Rose Bowl postponed until Saturday due to major rainstorm in Southern California",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1999,
+    "buzzScore": 82,
+    "summary": "PASADENA, Calif. (AP) — The Rose Bowl Game has been postponed for the first time, with organizers moving the game from Friday to Saturday because of the powerful rainstorm raging across Southern California ....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/83b95e0d17c58a1c955d0c4cd5c16272d7872d6a3b65e443c4dab2c1a07e47c2.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/rose-bowl-postponed-until-saturday-due-to-major-rainstorm-in-southern-california-13187206",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-2",
+    "title": "Hamilton police say escaped zebra in Flamborough has been safety recaptured",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1998,
+    "buzzScore": 82,
+    "summary": "HAMILTON — Hamilton police say a zebra that went on the lam in rural Flamborough has been safely recaptured. The force says the animal was located at around 4 p.m. today and returned to the facility where it was staying....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/99b256def4d30605433b1e3bd9661b767f3f2370ed78c92fb7682c5b449dc127.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/ontario-news/hamilton-police-say-escaped-zebra-in-flamborough-has-been-safety-recaptured-13187015",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Trump threat to boost auto tariffs on Canada has &#39;no upside&#39; for United States: Volpe",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1997,
+    "buzzScore": 84,
+    "summary": "OTTAWA — The voice of Canada's auto parts industry says the White House's plan to increase tariffs on Canadian passenger vehicles and core parts to 35 per cent has \"no upside\" for the United States....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/708503d539d5321549a2e8bfe4e6ee5fabf202aee279bee81b8a9614b7867965.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe-13187108",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-4",
+    "title": "Trillium’s Top 26: Pembina Pipeline, Trans Mountain, large banks put staff on secondment with the Major Projects Office",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1996,
+    "buzzScore": 96,
+    "summary": "Critics warn of ‘government capture’ by industry, conflicts of interest...",
+    "image": "https://www.vmcdn.ca/f/files/trillium/cp176658572.JPG;w=960",
+    "url": "https://www.midlandtoday.ca/the-trillium/trilliums-top-26-pembina-pipeline-trans-mountain-large-banks-put-staff-on-secondment-with-the-major-projects-office-13173018",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
+    "title": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1995,
+    "buzzScore": 87,
+    "summary": "MADISON, Wis. (AP) — Wisconsin Gov. Tony Evers on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series “Making a Murderer....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/4fd9f0d7b5a26504f419e43d8c1b39d2f8b3e163490a0c3869c55dcdbf85640f.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/exiting-governor-commutes-life-prison-sentence-of-making-a-murderer-subject-brendan-dassey-13187177",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "barrietoday-0",
+    "title": "COLUMN: With Barrie Colts latest (and last) big trade, the rebuild is much clearer",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1980,
+    "buzzScore": 83,
+    "summary": "'There needs to be more William Schneids (who)...came back in the fall and was the team’s best two-way player,' says columnist, after deal that lands another 2026 first-rounder to help rebuild...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/sports/barrie-colts/20260504carterlowetw2.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-sports/column-with-barrie-colts-latest-and-last-big-trade-the-rebuild-is-much-clearer-13187307",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrietoday-2",
+    "title": "What to watch: Holiday Movie Review 2026",
+    "category": "News",
+    "source": "BarrieToday",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1978,
+    "buzzScore": 90,
+    "summary": "With so many new movies now playing in cinemas, our movie critic is here to help you choose what to see this year with the annual holiday season entertainment recap...",
+    "image": "https://www.vmcdn.ca/f/files/oakville/images/movies/holidaymovies2026.jpg;w=960",
+    "url": "https://www.barrietoday.com/local-entertainment/what-to-watch-holiday-movie-review-2026-13180322",
+    "tags": [
+      "Barrie",
+      "News",
+      "BarrieToday"
+    ]
+  },
+  {
+    "id": "barrie-360-0",
+    "title": "Colts ring in 2027 with blockbuster deal, landing Roulston from Petes",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1960,
+    "buzzScore": 92,
+    "summary": "The Barrie Colts celebrated New Year’s Day by adding another “cornerstone piece” to their rebuild....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/barrie-colts-land-landon-roulston-blockbuster-trade-peterborough-petes/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1959,
+    "buzzScore": 94,
+    "summary": "Britain's effort to snuff out smoking for an entire generation — and those who follow — goes into effect on Friday....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/britain-tobacco-ban-smoke-free-generation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-2",
+    "title": "Twins for the win! Twin girls are first 2027 babies born at RVH",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1958,
+    "buzzScore": 83,
+    "summary": "A new year has brought twice the reason to celebrate for one Angus family....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/twins-first-babies-2027-rvh-barrie/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-3",
+    "title": "Here are some of the new Ontario laws and regulations now in effect as of Jan. 1",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1957,
+    "buzzScore": 83,
+    "summary": "Ontarians will see more regulatory changes in the new year, including new rules related to animal welfare and driving on provincial roads....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ontario-new-laws-regulations-january-1-2027/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-4",
+    "title": "Freeman plays party pooper in OT, ending Colts’ New Year’s Eve Run",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1956,
+    "buzzScore": 92,
+    "summary": "The Barrie Colts have shown over the last few years that they know how to ring in the New Year at home, but an old Highway 26 rival spoiled this year’s celebration....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/owen-sound-attack-end-barrie-colts-new-years-eve-winning-streak/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-5",
+    "title": "SIU called in after person injured during Orillia OPP response",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1955,
+    "buzzScore": 86,
+    "summary": "Ontario's police watchdog is investigating an incident involving OPP officers in Orillia....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/orillia-opp-incident-siu-investigation/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-1",
+    "title": "Author&#39;s boarding school years shape young adult duology",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1939,
+    "buzzScore": 91,
+    "summary": "Drawing on her own educational experience, local author hopes latest offering will encourage young readers facing isolation or bullying...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/arts/2026-12-10-jackie-bennett-author-with-books.jpeg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/authors-boarding-school-years-shape-young-adult-duology-13177901",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-0",
+    "title": "COLUMN: I had a fresh start in 2026 — it&#39;ll help me embrace change in 2027",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1920,
+    "buzzScore": 92,
+    "summary": "As the calendar flips to a new year, editor reflects on the goals and ambitions of his younger self, and how he's adapted and changed in the years since...",
+    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/fireworks.jpeg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/column-i-had-a-fresh-start-in-2026-itll-help-me-embrace-change-in-2027-13186806",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-2",
+    "title": "Town, developer tight-lipped on Terminals Point project",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1918,
+    "buzzScore": 80,
+    "summary": "‘This is a complex project, and changing economic conditions have added to the challenges,’ says project manager...",
+    "image": "https://www.vmcdn.ca/f/files/collingwoodtoday/images/terminalsparkspace3.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/town-developer-tight-lipped-on-terminals-point-project-13184863",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-1",
+    "title": "&#39;An optimistic future&#39;: Canadian astronaut reflects on 2027 from 400 km straight up",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1899,
+    "buzzScore": 80,
+    "summary": "Canadian astronaut Joshua Kutryk is entering the new year with a new challenge: shaving his beard aboard the International Space Station. \"Shaving is not easy in space. Nothing is....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/local-news/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up-13185098",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-0",
     "title": "Mobile sauna set to heat things up at Orillia park in new year",
     "category": "News",
     "source": "MidlandToday",
@@ -72,24 +396,6 @@
     ]
   },
   {
-    "id": "midlandtoday-4",
-    "title": "&#39;An optimistic future&#39;: Canadian astronaut reflects on 2027 from 400 km straight up",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1996,
-    "buzzScore": 92,
-    "summary": "'Shaving is not easy in space. Nothing is': Canadian astronaut Joshua Kutryk is entering the new year with a new challenge: shaving his beard aboard the International Space Station...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/9df5a624a64e8cd9982640ca50c73227c49d5222530ccb35ba5a5e206fb3dd55.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/an-optimistic-future-canadian-astronaut-reflects-on-2027-from-400-km-straight-up-13185141",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
     "id": "midlandtoday-5",
     "title": "Canada’s biggest port expansion in nearly 70 years is about to begin",
     "category": "News",
@@ -144,96 +450,6 @@
     ]
   },
   {
-    "id": "barrie-360-0",
-    "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1960,
-    "buzzScore": 95,
-    "summary": "Britain's effort to snuff out smoking for an entire generation — and those who follow — goes into effect on Friday....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/britain-tobacco-ban-smoke-free-generation/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-1",
-    "title": "Twins for the win! Twin girls are first 2027 babies born at RVH",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1959,
-    "buzzScore": 97,
-    "summary": "A new year has brought twice the reason to celebrate for one Angus family....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/twins-first-babies-2027-rvh-barrie/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-2",
-    "title": "Here are some of the new Ontario laws and regulations now in effect as of Jan. 1",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1958,
-    "buzzScore": 87,
-    "summary": "Ontarians will see more regulatory changes in the new year, including new rules related to animal welfare and driving on provincial roads....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/ontario-new-laws-regulations-january-1-2027/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-3",
-    "title": "Freeman plays party pooper in OT, ending Colts’ New Year’s Eve Run",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1957,
-    "buzzScore": 83,
-    "summary": "The Barrie Colts have shown over the last few years that they know how to ring in the New Year at home, but an old Highway 26 rival spoiled this year’s celebration....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/owen-sound-attack-end-barrie-colts-new-years-eve-winning-streak/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
-    "id": "barrie-360-4",
-    "title": "SIU called in after person injured during Orillia OPP response",
-    "category": "Community",
-    "source": "Barrie 360",
-    "location": "Barrie, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1956,
-    "buzzScore": 84,
-    "summary": "Ontario's police watchdog is investigating an incident involving OPP officers in Orillia....",
-    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
-    "url": "https://barrie360.com/orillia-opp-incident-siu-investigation/",
-    "tags": [
-      "Barrie",
-      "Community",
-      "Barrie 360"
-    ]
-  },
-  {
     "id": "barrie-360-5",
     "title": "OPP urges drivers to leave dangerous habits behind as 2026 comes to a close",
     "category": "Community",
@@ -263,24 +479,6 @@
     "summary": "Two-day Barrie tournament will feature round-robin games and playoffs alongside music, food and interactive activities for players and spectators...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/21122026hockeysticks.jpg;w=960",
     "url": "https://www.innisfiltoday.ca/local-sports/game-on-major-street-hockey-festival-coming-to-barrie-in-2027-13177745",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
-    "id": "innisfiltoday-4",
-    "title": "COLUMN: I had a fresh start in 2026 — it&#39;ll help me embrace change in 2027",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1936,
-    "buzzScore": 92,
-    "summary": "As the calendar flips to a new year, editor reflects on the goals and ambitions of his younger self, and how he's adapted and changed in the years since...",
-    "image": "https://www.vmcdn.ca/f/files/shared/miscellaneous-stock-images/fireworks.jpeg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/column-i-had-a-fresh-start-in-2026-itll-help-me-embrace-change-in-2027-13184441",
     "tags": [
       "Innisfil",
       "News",
@@ -717,24 +915,6 @@
       "Innisfil",
       "News",
       "InnisfilToday"
-    ]
-  },
-  {
-    "id": "orilliamatters-4",
-    "title": "Developer sues couple for breaching contract on $900K home purchase",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Dec 31",
-    "sortOrder": 1916,
-    "buzzScore": 86,
-    "summary": "River Mill Communities is seeking more than $1 million in losses, including an accruing 18 per cent interest charge detailed in purchase agreement...",
-    "image": "https://www.vmcdn.ca/f/files/shared/good-morning/cambridge/20221101goodmorningdc09.JPG;w=960",
-    "url": "https://www.orilliamatters.com/local-news/developer-sues-couple-for-breaching-contract-on-900k-home-purchase-13185187",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
     ]
   },
   {
