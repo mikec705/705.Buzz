@@ -1,16 +1,16 @@
 [
   {
     "id": "midlandtoday-0",
-    "title": "&#39;Once in a lifetime&#39;: Area duffers bundle up for rare New Year&#39;s Eve tourney",
+    "title": "California high court rejects governor&#39;s request to commute hundreds of death row sentences",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Jan 1",
     "sortOrder": 2000,
-    "buzzScore": 80,
-    "summary": "Innisbrook Golf Club sells out New Year's Eve and New Year's Day tournaments in less than three hours...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/1000010376.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/once-in-a-lifetime-area-duffers-bundle-up-for-rare-new-years-eve-tourney-13186388",
+    "buzzScore": 89,
+    "summary": "SACRAMENTO, Calif. (AP) — The California Supreme Court on Thursday rejected Gov. Gavin Newsom’s request to commute hundreds of prisoners’ death sentences to life in prison without the possibility of parole....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/b397f3094d5df49ba6d5d1a1d6b3f1a57feba5d091173a8ba3d996c55576ba50.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/world-news/california-high-court-rejects-governors-request-to-commute-hundreds-of-death-row-sentences-13186661",
     "tags": [
       "Midland",
       "News",
@@ -19,49 +19,13 @@
   },
   {
     "id": "midlandtoday-1",
-    "title": "Trump to hit Canada with 35 per cent tariff on passenger vehicles, auto parts",
+    "title": "Planning commission approves Trump&#39;s DC golf course project despite overwhelming public opposition",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Jan 1",
     "sortOrder": 1999,
-    "buzzScore": 84,
-    "summary": "OTTAWA — U.S. President Donald Trump signed an executive order Thursday promising to hit Canadian passenger vehicles and auto parts with a 35 per cent tariff....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/67656ec1246d2b4b656db66b7f5b7d5367ae6b2760360dbaef53870b3712511a.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts-13185895",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-2",
-    "title": "Surge in catalytic converter thefts in B.C., with few regulations to stop the problem",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1998,
-    "buzzScore": 91,
-    "summary": "VANCOUVER — Police have warned of a sharp spike in thefts of catalytic converters from vehicles in Metro Vancouver, but one expert says a regulated solution isn't likely to come soon. Police in Vancouver, New Westminster and Richmond, B.C....",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/f9bd0986b48b92451fa9035e6004bf6956fa0b105779bf537f751aabae2cc981.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/national-news/surge-in-catalytic-converter-thefts-in-bc-with-few-regulations-to-stop-the-problem-13185784",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "midlandtoday-3",
-    "title": "Planning commission approves Trump&#39;s DC golf course project despite overwhelming public opposition",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 31",
-    "sortOrder": 1997,
-    "buzzScore": 92,
+    "buzzScore": 86,
     "summary": "WASHINGTON (AP) — The National Capital Planning Commission on Thursday approved the plans pushed by President Donald Trump to convert a historic public park and golf courses into a championship-level golf course, despite overwhelming public...",
     "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/f5e5ef72f81d7b588adcd3cdc6cd75f815910ec1ccbacb1ffc17a470ab147ee3.jpg;w=960",
     "url": "https://www.midlandtoday.ca/world-news/planning-commission-approves-trumps-dc-golf-course-project-despite-overwhelming-public-opposition-13186364",
@@ -72,14 +36,68 @@
     ]
   },
   {
+    "id": "midlandtoday-2",
+    "title": "&#39;Once in a lifetime&#39;: Area duffers bundle up for rare New Year&#39;s Eve tourney",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1998,
+    "buzzScore": 84,
+    "summary": "Innisbrook Golf Club sells out New Year's Eve and New Year's Day tournaments in less than three hours...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/1000010376.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/local-news/once-in-a-lifetime-area-duffers-bundle-up-for-rare-new-years-eve-tourney-13186388",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-3",
+    "title": "Trump to hit Canada with 35 per cent tariff on passenger vehicles, auto parts",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1997,
+    "buzzScore": 83,
+    "summary": "OTTAWA — U.S. President Donald Trump signed an executive order Thursday promising to hit Canadian passenger vehicles and auto parts with a 35 per cent tariff....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/67656ec1246d2b4b656db66b7f5b7d5367ae6b2760360dbaef53870b3712511a.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts-13185895",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
     "id": "midlandtoday-4",
+    "title": "Surge in catalytic converter thefts in B.C., with few regulations to stop the problem",
+    "category": "News",
+    "source": "MidlandToday",
+    "location": "Midland, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1996,
+    "buzzScore": 90,
+    "summary": "VANCOUVER — Police have warned of a sharp spike in thefts of catalytic converters from vehicles in Metro Vancouver, but one expert says a regulated solution isn't likely to come soon. Police in Vancouver, New Westminster and Richmond, B.C....",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2027/01/f9bd0986b48b92451fa9035e6004bf6956fa0b105779bf537f751aabae2cc981.jpg;w=960",
+    "url": "https://www.midlandtoday.ca/national-news/surge-in-catalytic-converter-thefts-in-bc-with-few-regulations-to-stop-the-problem-13185784",
+    "tags": [
+      "Midland",
+      "News",
+      "MidlandToday"
+    ]
+  },
+  {
+    "id": "midlandtoday-5",
     "title": "SIU invokes mandate following Christmas Eve arrest in Orillia",
     "category": "News",
     "source": "MidlandToday",
     "location": "Midland, ON",
     "timestamp": "Dec 31",
-    "sortOrder": 1996,
-    "buzzScore": 80,
+    "sortOrder": 1995,
+    "buzzScore": 96,
     "summary": "Orillia OPP learned on Dec. 30 that a person arrested six days earlier had reported an injury, leading to SIU probe...",
     "image": "https://www.vmcdn.ca/f/files/newmarkettoday/images/police/2026siu.jpeg;w=960",
     "url": "https://www.midlandtoday.ca/police-beat/siu-invokes-mandiate-following-arrest-made-by-orillia-opp-13186340",
@@ -90,32 +108,14 @@
     ]
   },
   {
-    "id": "midlandtoday-5",
-    "title": "&#39;Entirely unjustified&#39; — Trump to hit Canada with 35 per cent tariff on passenger vehicles, auto parts",
-    "category": "News",
-    "source": "MidlandToday",
-    "location": "Midland, ON",
-    "timestamp": "Dec 31",
-    "sortOrder": 1995,
-    "buzzScore": 82,
-    "summary": "The new tariff falls well short of the 50 per cent levy U.S. originally threatened...",
-    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/67656ec1246d2b4b656db66b7f5b7d5367ae6b2760360dbaef53870b3712511a.jpg;w=960",
-    "url": "https://www.midlandtoday.ca/local-news/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts-13186244",
-    "tags": [
-      "Midland",
-      "News",
-      "MidlandToday"
-    ]
-  },
-  {
-    "id": "barrietoday-2",
+    "id": "barrietoday-4",
     "title": "Barrie golfers bundle up for rare New Year&#39;s Eve tournament",
     "category": "News",
     "source": "BarrieToday",
     "location": "Barrie, ON",
     "timestamp": "Jan 1",
-    "sortOrder": 1978,
-    "buzzScore": 83,
+    "sortOrder": 1976,
+    "buzzScore": 80,
     "summary": "Innisbrook Golf Club sells out New Year's Eve and New Year's Day tournaments in less than three hours...",
     "image": "https://www.vmcdn.ca/f/files/barrietoday/1000010376.jpg;w=960",
     "url": "https://www.barrietoday.com/local-news/barrie-golfers-bundle-up-for-rare-new-years-eve-tournament-13185317",
@@ -127,13 +127,31 @@
   },
   {
     "id": "barrie-360-0",
-    "title": "(Update) Premier Ford urges feds to 'hit back,' as Trump to slap Canada with 35 per cent tariff on vehicles, auto parts",
+    "title": "OPP urges drivers to leave dangerous habits behind as 2026 comes to a close",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Jan 1",
     "sortOrder": 1960,
-    "buzzScore": 85,
+    "buzzScore": 86,
+    "summary": "Driving from Barrie to Toronto at excessive speeds might shave a few minutes off your trip, but an Ontario Provincial Police officer says those minutes could come at an enormous cost....",
+    "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
+    "url": "https://barrie360.com/ontario-driving-rules-2027/",
+    "tags": [
+      "Barrie",
+      "Community",
+      "Barrie 360"
+    ]
+  },
+  {
+    "id": "barrie-360-1",
+    "title": "(Update) Premier Ford urges feds to 'hit back,' as Trump to slap Canada with 35 per cent tariff on vehicles, auto parts",
+    "category": "Community",
+    "source": "Barrie 360",
+    "location": "Barrie, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1959,
+    "buzzScore": 94,
     "summary": "U.S....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/trump-35-per-cent-tariff-canadian-vehicles-auto-parts/",
@@ -144,14 +162,14 @@
     ]
   },
   {
-    "id": "barrie-360-1",
+    "id": "barrie-360-2",
     "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 31",
-    "sortOrder": 1959,
-    "buzzScore": 84,
+    "sortOrder": 1958,
+    "buzzScore": 87,
     "summary": "U.S....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/trump-15-per-cent-tariff-refined-copper-imports-canada/",
@@ -162,14 +180,14 @@
     ]
   },
   {
-    "id": "barrie-360-2",
+    "id": "barrie-360-3",
     "title": "Rocker Carole Pope, hockey star Marie-Philip Poulin among Order of Canada appointees",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 31",
-    "sortOrder": 1958,
-    "buzzScore": 89,
+    "sortOrder": 1957,
+    "buzzScore": 83,
     "summary": "What once made Carole Pope a controversial figure in Canadian music has now earned her one of the country's highest civilian honours....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/carole-pope-marie-philip-poulin-order-of-canada/",
@@ -180,14 +198,14 @@
     ]
   },
   {
-    "id": "barrie-360-3",
+    "id": "barrie-360-4",
     "title": "(Video) (Updated) Brampton man charged in Barrie jewelry store robbery also accused in Oakville break-in",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 31",
-    "sortOrder": 1957,
-    "buzzScore": 92,
+    "sortOrder": 1956,
+    "buzzScore": 96,
     "summary": "An 18-year-old Brampton man charged in connection with a jewelry store robbery in north Barrie is also facing charges in a break-in at an Oakville jewelry store....",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/brampton-man-charged-barrie-jewelry-heist-oakville/",
@@ -198,14 +216,14 @@
     ]
   },
   {
-    "id": "barrie-360-4",
+    "id": "barrie-360-5",
     "title": "The Glorious Sons headline Barrie's New Year's Eve bash, along with fireworks and family fun activities",
     "category": "Community",
     "source": "Barrie 360",
     "location": "Barrie, ON",
     "timestamp": "Dec 31",
-    "sortOrder": 1956,
-    "buzzScore": 97,
+    "sortOrder": 1955,
+    "buzzScore": 86,
     "summary": "The countdown to 2027 is on, and Barrie has put the finishing touches on its New Year's Eve celebration, unveiling the full schedule of free entertainment, family activities and two fireworks displays, including a quieter option for those s...",
     "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80",
     "url": "https://barrie360.com/glorious-sons-barrie-new-years-fireworks-fun/",
@@ -213,6 +231,96 @@
       "Barrie",
       "Community",
       "Barrie 360"
+    ]
+  },
+  {
+    "id": "innisfiltoday-4",
+    "title": "Selling Toronto: See the 5 priciest homes sold in the Big Smoke in 2026",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1936,
+    "buzzScore": 92,
+    "summary": "The top sales include a three-bedroom Yorkville penthouse and a record-breaking mansion in Forest Hill South...",
+    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/real-estate/top-sales-2026/dunvegan-1.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/most-expensive-homes-sold-toronto-2026-13177848",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "innisfiltoday-5",
+    "title": "&#39;Entirely unjustified&#39; — Trump to hit Canada with 35 per cent tariff on passenger vehicles, auto parts",
+    "category": "News",
+    "source": "InnisfilToday",
+    "location": "Innisfil, ON",
+    "timestamp": "Dec 31",
+    "sortOrder": 1935,
+    "buzzScore": 91,
+    "summary": "The new tariff falls well short of the 50 per cent levy U.S. originally threatened...",
+    "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/67656ec1246d2b4b656db66b7f5b7d5367ae6b2760360dbaef53870b3712511a.jpg;w=960",
+    "url": "https://www.innisfiltoday.ca/local-news/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts-13186244",
+    "tags": [
+      "Innisfil",
+      "News",
+      "InnisfilToday"
+    ]
+  },
+  {
+    "id": "orilliamatters-1",
+    "title": "Orillia rings in 2027 with confetti, family fun (7 photos)",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1919,
+    "buzzScore": 93,
+    "summary": "More than 2,000 people attended Orillia's annual New Year's Eve Bash, which featured swimming, inflatables, crafts and family entertainment...",
+    "image": "https://www.vmcdn.ca/f/files/orilliamatters/images/events/2026-12-31-nye-10.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-news/orillia-rings-in-2027-with-confetti-family-fun-7-photos-13186571",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "orilliamatters-5",
+    "title": "&#39;Once-in-a-lifetime&#39;: Local golfers bundle up for New Year&#39;s Eve tourney",
+    "category": "News",
+    "source": "OrilliaMatters",
+    "location": "Orillia, ON",
+    "timestamp": "Jan 1",
+    "sortOrder": 1915,
+    "buzzScore": 96,
+    "summary": "Innisbrook Golf Club sold out New Year's Eve and New Year's Day tournaments in less than three hours; 'people are really excited,' says official...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/1000010376.jpg;w=960",
+    "url": "https://www.orilliamatters.com/local-sports/once-in-a-lifetime-local-golfers-bundle-up-for-new-years-eve-tourney-13185407",
+    "tags": [
+      "Orillia",
+      "News",
+      "OrilliaMatters"
+    ]
+  },
+  {
+    "id": "collingwoodtoday-5",
+    "title": "YEAR IN REVIEW: Murder, mayhem and sadness in the courtroom",
+    "category": "News",
+    "source": "CollingwoodToday",
+    "location": "Collingwood, ON",
+    "timestamp": "Dec 31",
+    "sortOrder": 1895,
+    "buzzScore": 94,
+    "summary": "Local courtrooms handled murder trials, kidnapping allegations, jewelry store robberies and human-trafficking cases during a year marked by cruelty and loss...",
+    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/court/20260504mooroemouluisacquittalpr.jpg;w=960",
+    "url": "https://www.collingwoodtoday.ca/court/year-in-review-murder-mayhem-and-sadness-in-the-courtroom-13184878",
+    "tags": [
+      "Collingwood",
+      "News",
+      "CollingwoodToday"
     ]
   },
   {
@@ -234,24 +342,6 @@
     ]
   },
   {
-    "id": "innisfiltoday-2",
-    "title": "Selling Toronto: See the 5 priciest homes sold in the Big Smoke in 2026",
-    "category": "News",
-    "source": "InnisfilToday",
-    "location": "Innisfil, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1938,
-    "buzzScore": 85,
-    "summary": "The top sales include a three-bedroom Yorkville penthouse and a record-breaking mansion in Forest Hill South...",
-    "image": "https://www.vmcdn.ca/f/files/torontotoday/images/real-estate/top-sales-2026/dunvegan-1.jpg;w=960",
-    "url": "https://www.innisfiltoday.ca/local-news/most-expensive-homes-sold-toronto-2026-13177848",
-    "tags": [
-      "Innisfil",
-      "News",
-      "InnisfilToday"
-    ]
-  },
-  {
     "id": "innisfiltoday-5",
     "title": "Family Day to Thanksgiving: Here are Ontario&#39;s statutory holiday dates for 2027",
     "category": "News",
@@ -270,24 +360,6 @@
     ]
   },
   {
-    "id": "orilliamatters-2",
-    "title": "&#39;Once-in-a-lifetime&#39;: Local golfers bundle up for New Year&#39;s Eve tourney",
-    "category": "News",
-    "source": "OrilliaMatters",
-    "location": "Orillia, ON",
-    "timestamp": "Jan 1",
-    "sortOrder": 1918,
-    "buzzScore": 81,
-    "summary": "Innisbrook Golf Club sold out New Year's Eve and New Year's Day tournaments in less than three hours; 'people are really excited,' says official...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/1000010376.jpg;w=960",
-    "url": "https://www.orilliamatters.com/local-sports/once-in-a-lifetime-local-golfers-bundle-up-for-new-years-eve-tourney-13185407",
-    "tags": [
-      "Orillia",
-      "News",
-      "OrilliaMatters"
-    ]
-  },
-  {
     "id": "orilliamatters-4",
     "title": "Developer sues couple for breaching contract on $900K home purchase",
     "category": "News",
@@ -303,24 +375,6 @@
       "Orillia",
       "News",
       "OrilliaMatters"
-    ]
-  },
-  {
-    "id": "collingwoodtoday-4",
-    "title": "YEAR IN REVIEW: Murder, mayhem and sadness in the courtroom",
-    "category": "News",
-    "source": "CollingwoodToday",
-    "location": "Collingwood, ON",
-    "timestamp": "Dec 31",
-    "sortOrder": 1896,
-    "buzzScore": 93,
-    "summary": "Local courtrooms handled murder trials, kidnapping allegations, jewelry store robberies and human-trafficking cases during a year marked by cruelty and loss...",
-    "image": "https://www.vmcdn.ca/f/files/barrietoday/images/court/20260504mooroemouluisacquittalpr.jpg;w=960",
-    "url": "https://www.collingwoodtoday.ca/court/year-in-review-murder-mayhem-and-sadness-in-the-courtroom-13184878",
-    "tags": [
-      "Collingwood",
-      "News",
-      "CollingwoodToday"
     ]
   },
   {
